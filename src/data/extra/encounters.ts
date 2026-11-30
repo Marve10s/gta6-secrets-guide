@@ -289,16 +289,16 @@ export const entries: Entry[] = [
     who: "Lucia",
     when: "During a story mission",
     missable: true,
-    nudge: "Missable: only during the Chapter 3 story mission The Missing Link. When the fighting starts, a pistol is left on the floor of the room you just came out of.",
+    nudge: "Easy to miss: during the Chapter 3 story mission The Missing Link, a pistol is left on the floor of the room you just came out of.",
     where: "Sloppy Molly's in Watson Bay, during The Missing Link. It's on the floor of the photo room.",
     how: [
       "Beat the first attacker.",
       "Go back into the photo room and pick the pistol up off the floor.",
-      "If you leave the room without it, it's gone for good.",
+      "Take it before you leave the room. Guides say it is gone after that.",
     ],
-    name: "Monty's 1992 Pistol",
+    name: "Monty's 1922 Pistol",
     reward: "a unique pistol",
-    note: null,
+    note: "Three Reddit players report finding it later at the construction-site pool on the Vespucci Islands after missing it. Guides still list it as gone for good.",
     sources: [
       "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
       "https://www.vice.com/en/article/gta-6-chapter-3-length-missions-missables/",
@@ -528,8 +528,8 @@ export const rewards: Record<string, Reward[]> = {
     {
       kind: "weapon",
       teaser: "A unique pistol",
-      name: "Monty's 1992 Pistol",
-      detail: "One guide writes it as 1922.",
+      name: "Monty's 1922 Pistol",
+      detail: "The in-game pickup prompt reads 1922. Some guides write 1992.",
       stats: [
         { label: "Class", value: "Pistol" },
         { label: "Damage", value: "5.5 / 10" },

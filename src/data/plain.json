@@ -12,7 +12,7 @@
   "stash-motel-door": {
     "title": "SMG in an Ocean Beach motel room",
     "steps": [
-      "From Chapter 3, go to the Sunlite Motel off Shore Drive, Ocean Beach.",
+      "Go to the Sunlite Motel off Shore Drive, Ocean Beach.",
       "Between noon and 1 PM, take the stairs under the red awning.",
       "Try the locked door on the second floor.",
       "Walk down the stairs at the far end and let the scene play out.",
@@ -109,9 +109,9 @@
     "title": "Sneaker shop safes in La Perle",
     "steps": [
       "From Chapter 3, go to the Drip Drops sneaker shop in La Perle.",
-      "Open the safe at the back of the shop.",
+      "Force open the small safe in the shop's back room.",
       "Read the notepad inside. It has the code for a second safe.",
-      "Cross the street, go upstairs and try the third door on the right.",
+      "Cross the alley behind the shop, go upstairs and try the third door from the right.",
       "Open the second safe and take the loot."
     ]
   },
@@ -297,11 +297,11 @@
     ]
   },
   "stash-community-center": {
-    "title": "Pistol at a Hamlet community center",
+    "title": "Pistol at a Southside community center",
     "steps": [
-      "Go to Kamar Devon Community Center in Hamlet.",
+      "Go to Kamar Devon Community Center in Southside, south of the airport.",
       "It's a gang robbery spot, so come armed.",
-      "Search the building for the yellow pistol pickup."
+      "Take the pistol from the weapon case on the kitchen counter."
     ]
   },
   "stash-recording-studio": {
@@ -630,7 +630,7 @@
       "Play the Chapter 3 story mission The Missing Link as Lucia.",
       "At Sloppy Molly's in Watson Bay, win the first fight.",
       "Go back into the photo room and pick the pistol up off the floor.",
-      "Don't leave that room without it. It's gone for good after."
+      "Take it before you leave the room. Guides say it is gone after that."
     ]
   },
   "safe-word-practice": {
@@ -738,7 +738,7 @@
     "title": "Night party in a Port Gellhorn garage",
     "steps": [
       "Go to Gellhorn Avenue near Draper Bay, north Port Gellhorn, around midnight.",
-      "Save first, go alone and bring plenty of ammo.",
+      "Save first and go alone. You don't need to bring weapons.",
       "Find the open garage lit red. If it's shut, try another night.",
       "Be friendly and say yes to what you're offered.",
       "Before you leave, pick up everything that drops."
@@ -913,12 +913,12 @@
     ]
   },
   "guardian": {
-    "title": "Safe in a Little Cuba shipping yard",
+    "title": "Pistol and safe in a Little Cuba shipping yard",
     "steps": [
       "In Chapter 3, go to the Balsero facility in Vice City.",
       "Find the note and read the number next to the word Botas.",
-      "Go to the back office of the Saber Shipping Yard in Little Cuba.",
-      "Open the safe with that number and take the Guardian ES18 pistol."
+      "Go to the Saber Shipping Yard in Little Cuba and open the back-office safe with that number. It holds cash.",
+      "Take the Guardian ES18 pistol from the workbench in the red-walled warehouse room."
     ]
   },
   "portal-2002": {
