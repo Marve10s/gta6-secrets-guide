@@ -17,6 +17,7 @@ const current = (href: string) => (here === href.replace(/\/+$/, "") ? "page" : 
   {
     section !== "home" && (
       <a class="top-pill top-brand" href="/">
+        <Icon name="home" />
         <Lettering text={siteTitle} />
       </a>
     )

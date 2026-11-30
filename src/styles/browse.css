@@ -125,8 +125,13 @@ html:not(.has-guide) .top-chapter {
 }
 
 .top-brand {
-  padding: 0 1.1rem;
-  font-size: 1.0625rem;
+  gap: 0.7rem;
+  padding: 0 1.1rem 0 0.9rem;
+  font-size: 0.9375rem;
+}
+
+.top-brand .icon {
+  font-size: 1rem;
 }
 
 .top-brand .lettering {
@@ -1685,8 +1690,11 @@ h1.detail-title {
   }
 
   .top-brand {
-    padding: 0 0.85rem;
-    font-size: 0.9375rem;
+    padding: 0 0.8rem;
+  }
+
+  .top-brand .lettering {
+    display: none;
   }
 
   .tiles:not(.tiles-small) {

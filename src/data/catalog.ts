@@ -6,7 +6,9 @@ import { rewardKindLabels, rewards, type RewardKind } from "./rewards";
 import type { Entry, Kind } from "./types";
 import { kindIcons } from "./visuals";
 
-export const siteTitle = "Off the Map";
+export const siteTitle = "Never Miss Information";
+
+export const siteTagline = "GTA 6 secrets guide";
 
 export const game = "GTA 6";
 

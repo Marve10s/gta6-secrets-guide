@@ -1,9 +1,7 @@
 import { defineConfig } from "astro/config";
 
-const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
-
 export default defineConfig({
-  site: host ? `https://${host}` : "http://localhost:4321",
+  site: "https://gta6-secrets-guide.vercel.app",
   redirects: {
     "/rides": "/items/cars/",
     "/rides/[slug]": "/regions/[slug]",

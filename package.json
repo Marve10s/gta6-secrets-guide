@@ -1,8 +1,8 @@
 {
-  "name": "off-the-map",
+  "name": "gta6-secrets-guide",
   "description": "Spoiler-safe GTA 6 secrets guide: hidden missions, unique cars and weapons in Leonida.",
-  "homepage": "https://off-the-map-five.vercel.app",
-  "repository": "github:Marve10s/off-the-map",
+  "homepage": "https://gta6-secrets-guide.vercel.app",
+  "repository": "github:Marve10s/gta6-secrets-guide",
   "license": "MIT",
   "type": "module",
   "private": true,

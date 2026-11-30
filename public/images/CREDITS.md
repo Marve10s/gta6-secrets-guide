@@ -1,6 +1,6 @@
 # Image and font credits
 
-Off the Map is an unofficial, non-commercial fan guide. It is not made by, endorsed by or affiliated with Rockstar Games or Take-Two Interactive. Every image here was downloaded on 2026-11-29 and is stored locally. Nothing is hotlinked.
+Never Miss Information is an unofficial, non-commercial fan guide. It is not made by, endorsed by or affiliated with Rockstar Games or Take-Two Interactive. Every image here was downloaded on 2026-11-29 and is stored locally. Nothing is hotlinked.
 
 ## Terms
 
@@ -11,7 +11,7 @@ Off the Map is an unofficial, non-commercial fan guide. It is not made by, endor
 To redraw the lettering after adding a region or a page title, download the font, then run the command below. Region names are read from `src/data/entries.ts`. Every other title is passed as an argument, so add new ones to the end:
 
 ```sh
-uv run --no-project --with fonttools --with uharfbuzz python scripts/make-lettering.py "path/to/Pricedown Bl.otf" src/data/entries.ts src/data/lettering.ts "Off the Map" "Regions" "What you can get" "Cars" "Motorcycles and bikes" "Boats and aircraft" "Weapons" "Stat boosts" "Cash" "Clothing and tattoos" "World unlocks"
+uv run --no-project --with fonttools --with uharfbuzz python scripts/make-lettering.py "path/to/Pricedown Bl.otf" src/data/entries.ts src/data/lettering.ts "Never Miss Information" "Regions" "What you can get" "Cars" "Motorcycles and bikes" "Boats and aircraft" "Weapons" "Stat boosts" "Cash" "Clothing and tattoos" "World unlocks"
 ```
 
 **Overpass.** Body text is Overpass, an open-source typeface sponsored by Red Hat, loaded from Google Fonts under the SIL Open Font License 1.1.

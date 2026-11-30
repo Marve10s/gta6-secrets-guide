@@ -1,35 +1,102 @@
-# Off the Map: a spoiler-safe GTA 6 secrets guide
+<p align="center">
+  <a href="https://gta6-secrets-guide.vercel.app">
+    <img src=".github/assets/banner.webp" alt="Never Miss Information, an unofficial GTA 6 secrets guide. The title sits over a collage of Vice City, the Leonida Keys and Mount Kalaga." width="100%" />
+  </a>
+</p>
 
-**Live site: [off-the-map-five.vercel.app](https://off-the-map-five.vercel.app)**
+<h1 align="center">Never Miss Information</h1>
 
-Off the Map is an unofficial fan guide to the things Grand Theft Auto VI never puts on your map: hidden missions, mysteries, stashes, unique cars and unique weapons across the state of Leonida. Each entry has a map pin, an in-game photo where one exists, the steps, the reward and links to players and guides that confirm it.
+<p align="center">
+  <b>The spoiler-safe GTA 6 secrets guide.</b><br />
+  Hidden missions, mysteries, stashes, unique cars and unique weapons in Leonida,<br />
+  each with a map pin, a photo, the steps and proof.
+</p>
 
-The guide only shows what you can reach at your point in the story. You pick your chapter, and everything later stays hidden.
+<p align="center">
+  <a href="https://gta6-secrets-guide.vercel.app"><img src="https://img.shields.io/badge/open_the_guide-gta6--secrets--guide.vercel.app-ff5fae?style=for-the-badge" alt="Open the guide at gta6-secrets-guide.vercel.app" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/99-hidden_secrets-ffb14d?style=flat-square&labelColor=1b0b2e" alt="99 hidden secrets" />
+  <img src="https://img.shields.io/badge/228-unique_vehicles-4fe0e6?style=flat-square&labelColor=1b0b2e" alt="228 unique vehicles" />
+  <img src="https://img.shields.io/badge/56-unique_weapons-ff6fb5?style=flat-square&labelColor=1b0b2e" alt="56 unique weapons" />
+  <img src="https://img.shields.io/badge/10-regions-c3ee6f?style=flat-square&labelColor=1b0b2e" alt="10 regions" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Astro-7-bc52ee?style=flat-square&logo=astro&logoColor=white" alt="Astro 7" />
+  <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Bun-14151a?style=flat-square&logo=bun&logoColor=fbf0df" alt="Bun" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-3da639?style=flat-square" alt="Code under the MIT licence" /></a>
+</p>
+
+<p align="center">
+  <img src=".github/assets/demo.gif" alt="Opening the Browse panel, jumping to Port Gellhorn, and opening the Defeat Satan secret in the slide-in sheet." width="760" />
+</p>
 
 ## What is in the guide
 
-- 99 hidden missions, mysteries and stashes, such as Defeat Satan, Kirk's Skunk Ape hunts, Retest Freddie's Defenses and the Scarface motel room
-- 160 unique cars, 38 motorcycles and bikes, and 30 boats and aircraft, with where each one is parked, how to take it and whether you can register and keep it
-- 56 unique weapons with their stats and where to pick them up
-- Stat boosts, cash payouts, clothing, tattoos and world unlocks, each linked to the secret that gives it
-- 10 regions: Vice City, South Vice-Dale County, Key Lento and Hamlet, Mariana County, Capri, Port Gellhorn, Lummox County, Leonard County, Out at sea and All over Leonida
+The game never puts these on your map. This guide does.
 
-Every secret and every vehicle or weapon has its own page, for example [/secrets/satan/](https://off-the-map-five.vercel.app/secrets/satan/). The [sitemap](https://off-the-map-five.vercel.app/sitemap.xml) lists all of them.
+| | |
+| --- | --- |
+| **99 hidden missions, mysteries and stashes** | Defeat Satan, Kirk's Skunk Ape hunts, Retest Freddie's Defenses, the Scarface motel room and 95 more |
+| **228 unique vehicles** | 160 cars, 38 motorcycles and bikes, 30 boats and aircraft, with where each is parked, how to take it and whether you can register and keep it |
+| **56 unique weapons** | Stats and the exact pickup spot for each |
+| **Every other reward** | Stat boosts, cash payouts, clothing, tattoos and world unlocks, each linked to the secret that gives it |
+| **10 regions** | Vice City, South Vice-Dale County, Key Lento and Hamlet, Mariana County, Capri, Port Gellhorn, Lummox County, Leonard County, Out at sea and All over Leonida |
+
+Every secret, vehicle and weapon has its own page, such as [Defeat Satan](https://gta6-secrets-guide.vercel.app/secrets/satan/). The [sitemap](https://gta6-secrets-guide.vercel.app/sitemap.xml) lists every page.
+
+## A look around
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src=".github/assets/missions.webp" alt="Vice City mission grid with a photo, kind and rewards on each card." />
+      <p align="center"><b>Pick by picture.</b> Each card shows the spot, the kind of secret and what you win.</p>
+    </td>
+    <td width="50%">
+      <img src=".github/assets/sheet.webp" alt="Detail sheet for a secret, open over the region page." />
+      <p align="center"><b>Details without leaving the page.</b> Photo, conditions, rewards, map pin and steps.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src=".github/assets/browse.webp" alt="Browse panel with region photos and item kinds." />
+      <p align="center"><b>Jump anywhere.</b> Regions and item kinds as pictures, with how many you can reach.</p>
+    </td>
+    <td width="50%">
+      <img src=".github/assets/cars.webp" alt="Unique cars grid with a score badge on each car." />
+      <p align="center"><b>Every unique car, ranked.</b> Sort by speed, handling or name, and see what you can keep.</p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src=".github/assets/phone-missions.webp" alt="Mission list on a phone." width="230" />
+  &nbsp;
+  <img src=".github/assets/phone-sheet.webp" alt="Detail sheet on a phone." width="230" />
+  &nbsp;
+  <img src=".github/assets/phone-browse.webp" alt="Browse panel on a phone." width="230" />
+</p>
+
+<p align="center">
+  <img src=".github/assets/map.webp" alt="The map of Leonida with a count of secrets on each region." width="100%" />
+</p>
+
+## Why the name
+
+"Never Miss Information" is the Weazel News slogan from Grand Theft Auto VI's billboards. It is a pun on misinformation, and it happens to describe a guide to everything you would otherwise drive past.
 
 ## How it avoids spoilers
 
-- The chapter picker hides every secret, vehicle and weapon that opens later in the story.
-- Lists use plain titles, such as "Night party in a Port Gellhorn garage". The real mission and item names, the steps and the proof links sit behind a button on each entry.
-- Progress and the chosen chapter are saved in the browser's local storage. There are no accounts and no analytics.
+- **You pick your chapter.** Every secret, vehicle and weapon that opens later in the story stays hidden.
+- **Plain titles first.** Lists say "Night party in a Port Gellhorn garage". The real mission and item names, the steps and the proof links sit behind a button on each entry.
+- **Nothing leaves your browser.** Progress and your chapter are saved in local storage. There are no accounts and no analytics.
 
 A direct link to a secret's own page shows that secret whatever chapter is set, because someone who opens it asked for it by name.
-
-## Built with
-
-- [Astro](https://astro.build) 7, as a fully static site
-- TypeScript and plain CSS, with no UI framework
-- Astro's client router for page transitions
-- Hosted on [Vercel](https://vercel.com)
 
 ## Run it locally
 
@@ -57,7 +124,7 @@ bun run dev
 | `src/scripts/` | Chapter gating, filters, sorting and the sheet |
 | `public/images/` | Screenshots, the map and item pictures, credited in `public/images/CREDITS.md` |
 
-The build stops with a clear error if a secret has no region, no reward or a chapter outside the story.
+The site is a fully static [Astro](https://astro.build) build with TypeScript and plain CSS, and no UI framework. The build stops with a clear error if a secret has no region, no reward or a chapter outside the story.
 
 ## Corrections
 
@@ -65,7 +132,7 @@ Guides disagree on some details, and the game changes with patches. If something
 
 ## Credits and legal
 
-Off the Map is an unofficial, non-commercial fan project. It is not made by, endorsed by or affiliated with Rockstar Games or Take-Two Interactive. Grand Theft Auto, Grand Theft Auto VI and Rockstar Games are trademarks of Take-Two Interactive Software, Inc.
+Never Miss Information is an unofficial, non-commercial fan project. It is not made by, endorsed by or affiliated with Rockstar Games or Take-Two Interactive. Grand Theft Auto, Grand Theft Auto VI and Rockstar Games are trademarks of Take-Two Interactive Software, Inc.
 
 All screenshots, the map of Leonida and the Grand Theft Auto VI logo are © Rockstar Games. Location photos were taken by GTABase contributors, Reddit players and guide sites, and each one is credited under the photo and in [public/images/CREDITS.md](public/images/CREDITS.md). None of them has granted a licence. If you own an image and want it removed, open an issue and it will be taken down.
 
@@ -75,4 +142,4 @@ Each secret lists the guides it was checked against.
 
 The code and the guide's own text are released under the [MIT licence](LICENSE).
 
-That licence does not cover the images in `public/images/`, the map, the logo, or the title lettering in `src/data/lettering.ts`, which is drawn from the Pricedown typeface by Typodermic Fonts. Those stay with their owners.
+That licence does not cover the images in `public/images/` and `.github/assets/`, the map, the logo, or the title lettering in `src/data/lettering.ts`, which is drawn from the Pricedown typeface by Typodermic Fonts. Those stay with their owners.

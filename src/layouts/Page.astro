@@ -5,7 +5,7 @@ import LetteringSprite from "../components/LetteringSprite.astro";
 import MapLightbox from "../components/MapLightbox.astro";
 import Sheet from "../components/Sheet.astro";
 import SiteNav from "../components/SiteNav.astro";
-import { siteTitle, type Section } from "../data/catalog";
+import { siteTagline, siteTitle, type Section } from "../data/catalog";
 import "../styles/global.css";
 import "../styles/items.css";
 import "../styles/maps.css";
@@ -31,6 +31,7 @@ const structured = [
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: siteTitle,
+    alternateName: siteTagline,
     url: address("/"),
     description: "Unofficial, spoiler-safe fan guide to the secrets of Grand Theft Auto VI.",
   },
@@ -63,7 +64,7 @@ const structured = [
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap.xml" />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content={siteTitle} />
+    <meta property="og:site_name" content={`${siteTitle}: ${siteTagline}`} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
