@@ -1,0 +1,87 @@
+---
+import Icon from "./Icon.astro";
+import { cropAround, cropStyle, fullMap, pointStyle, nearCluster, regionPins, short, spreadAspect } from "../data/locations";
+import type { RegionGuide } from "../data/regions";
+import type { Entry } from "../data/types";
+import { startChapter } from "../scripts/guide";
+
+type Props = { guide: RegionGuide; entries: Entry[] };
+
+const { guide, entries } = Astro.props;
+const allPins = regionPins(guide, entries);
+const pins = nearCluster(allPins);
+const outside = allPins.length - pins.length;
+const wideAspect = spreadAspect(pins, 3 / 2, 16 / 9);
+const tallAspect = spreadAspect(pins, 4 / 5, 4 / 3);
+const wide = pins.length > 0 ? cropAround(pins, wideAspect, 0.3) : null;
+const tall = pins.length > 0 ? cropAround(pins, tallAspect, 0.2) : null;
+const aspects = `--wide-aspect:${short(wideAspect)};--tall-aspect:${short(tallAspect)}`;
+const keys = [
+  { kind: "secret", label: "Secrets", icon: "mystery" },
+  { kind: "vehicle", label: "Parked vehicles", icon: "vehicle" },
+] as const;
+const shownKeys = keys.filter((key) => pins.some((pin) => pin.kind === key.kind));
+const sideOf = (x: number) => {
+  if (!wide) return "middle";
+  const across = (x - wide.x0) / wide.w;
+  return across < 0.2 ? "left" : across > 0.8 ? "right" : "middle";
+};
+---
+
+{
+  wide && tall && (
+    <section class="region-map" aria-labelledby="region-map-title">
+      <div class="region-map-head">
+        <h2 id="region-map-title">On the map</h2>
+        <div class="map-keys" role="group" aria-label="Show on the map">
+          {shownKeys.map((key) => (
+            <label class="map-key" data-pin-kind={key.kind}>
+              <input type="checkbox" checked data-pin-toggle={key.kind} />
+              <span class="map-key-dot">
+                <Icon name={key.icon} />
+              </span>
+              <span class="map-key-text">{key.label}</span>
+            </label>
+          ))}
+        </div>
+      </div>
+      <a class="skip-pins" href="#region-map-end">
+        Skip the map pins
+      </a>
+      <div class="region-map-view" style={`${cropStyle(wide, "wide-")};${cropStyle(tall, "tall-")};${aspects}`}>
+        <div class="crop">
+          <img
+            class="crop-map"
+            src={fullMap.src}
+            alt={`Map of ${guide.name} with a pin for each place.`}
+            width={fullMap.width}
+            height={fullMap.height}
+            decoding="async"
+          />
+        </div>
+        {pins.map((pin) => (
+          <a
+            class:list={["region-pin", "crop-point", { "is-approximate": pin.approximate }]}
+            href={pin.href}
+            style={pointStyle(pin)}
+            data-pin-kind={pin.kind}
+            data-side={sideOf(pin.x)}
+            data-unlock-chapter={pin.chapter}
+            hidden={pin.chapter > startChapter}
+          >
+            <Icon name={pin.icon} />
+            <span class="region-pin-label">
+              {pin.title}
+              {pin.approximate && " (approximate)"}
+            </span>
+          </a>
+        ))}
+      </div>
+      <p class="region-map-note" id="region-map-end" tabindex="-1">
+        Pick a pin to open it.
+        {pins.some((pin) => pin.approximate) && " A dashed ring means the spot is approximate."}
+        {outside > 0 && ` ${outside} more ${outside === 1 ? "pin sits" : "pins sit"} outside this area.`}
+      </p>
+    </section>
+  )
+}

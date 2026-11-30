@@ -1,0 +1,15 @@
+---
+import { iconSymbols } from "../data/icons";
+---
+
+<svg class="icon-sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    {
+      iconSymbols.map((icon) => (
+        <symbol id={`i-${icon.name}`} viewBox={icon.viewBox} fill="currentColor">
+          <Fragment set:html={icon.body} />
+        </symbol>
+      ))
+    }
+  </defs>
+</svg>

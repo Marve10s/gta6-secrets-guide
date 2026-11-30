@@ -1,0 +1,42 @@
+---
+import Icon from "./Icon.astro";
+import Lettering from "./Lettering.astro";
+import { regionPath, regions, tallyCounts } from "../data/catalog";
+import { regionPicture } from "../data/regions";
+import { tallyList, tallyNote } from "../scripts/guide";
+
+type Props = { small: boolean; skip?: string };
+
+const { small, skip } = Astro.props;
+const places = regions.map(({ guide, items }) => ({ guide, items, href: regionPath(guide.slug) }));
+---
+
+<ul class:list={["places", { "places-small": small }]}>
+  {
+    places
+      .filter(({ guide }) => guide.slug !== skip)
+      .map(({ guide, items, href }) => {
+        const counts = tallyCounts(items);
+        const picture = regionPicture(guide);
+        return (
+          <li>
+            <a
+              class:list={["place", { "is-locked": counts.open === 0 }]}
+              href={href}
+              data-tally={tallyList(items)}
+            >
+              <img src={picture.src} alt="" width={picture.width} height={picture.height} loading="lazy" />
+              <span class="place-count">
+                <Icon name="lock" />
+                <span data-tally-open>{counts.open}</span>
+              </span>
+              <span class="place-name">{small ? guide.name : <Lettering text={guide.name} />}</span>
+              <span class="place-note" data-tally-note>
+                {tallyNote(counts.open, 0, counts.later)}
+              </span>
+            </a>
+          </li>
+        );
+      })
+  }
+</ul>

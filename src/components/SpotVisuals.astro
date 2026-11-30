@@ -1,0 +1,103 @@
+---
+import Icon from "./Icon.astro";
+import MapPin from "./MapPin.astro";
+import { cropAround, cropStyle, fullMap, pointStyle, type Spot } from "../data/locations";
+import type { RegionGuide } from "../data/regions";
+
+type Props = { spot: Spot | null; place: string; guide: RegionGuide | null };
+
+const { spot, place, guide } = Astro.props;
+const pin = spot?.pin ?? null;
+const label = spot?.label ?? place;
+const crop = pin && cropAround([pin], 4 / 3, 0.17);
+const pinCredit = spot && !spot.photo ? spot.credit : null;
+---
+
+{
+  pin && crop && (
+    <figure class="spot-map">
+      <a
+        class="spot-zoom"
+        href={fullMap.src}
+        data-map-open
+        data-x={pin.x}
+        data-y={pin.y}
+        data-label={label}
+        data-approximate={spot?.approximate ? "" : undefined}
+      >
+        <span class="crop" style={cropStyle(crop)}>
+          <img
+            class="crop-map"
+            src={fullMap.src}
+            alt={`Map of Leonida with a pin at ${label}.`}
+            width={fullMap.width}
+            height={fullMap.height}
+            loading="lazy"
+            decoding="async"
+          />
+          <MapPin approximate={spot?.approximate} style={pointStyle(pin)} />
+        </span>
+        <span class="spot-zoom-hint">
+          <Icon name="map" />
+          <span>Bigger map</span>
+        </span>
+      </a>
+      <figcaption class="spot-caption">
+        <Icon name="pin" />
+        <span class="spot-label">{label}</span>
+        {spot?.approximate && <span class="spot-flag">Approximate</span>}
+        {pinCredit && (
+          <span class="spot-credit">
+            Pin:{" "}
+            {spot?.sourceUrl ? (
+              <a href={spot.sourceUrl} rel="noopener" target="_blank">
+                {pinCredit}
+              </a>
+            ) : (
+              pinCredit
+            )}
+          </span>
+        )}
+      </figcaption>
+    </figure>
+  )
+}
+{
+  !pin && guide && (
+    <figure class="spot-map spot-map-area">
+      <img
+        class="spot-tile"
+        src={guide.mapTile.src}
+        alt={guide.mapTile.alt}
+        width={guide.mapTile.width}
+        height={guide.mapTile.height}
+        loading="lazy"
+        decoding="async"
+      />
+      <figcaption class="spot-caption">
+        <Icon name="map" />
+        <span class="spot-label">{label}</span>
+        <span class="spot-flag">Spot not pinned yet</span>
+      </figcaption>
+    </figure>
+  )
+}
+{
+  spot?.photo && (
+    <figure class="spot-photo">
+      <img src={spot.photo} alt={`The spot in the game: ${label}.`} loading="lazy" decoding="async" />
+      {spot.credit && (
+        <figcaption class="spot-credit">
+          Photo:{" "}
+          {spot.sourceUrl ? (
+            <a href={spot.sourceUrl} rel="noopener" target="_blank">
+              {spot.credit}
+            </a>
+          ) : (
+            spot.credit
+          )}
+        </figcaption>
+      )}
+    </figure>
+  )
+}

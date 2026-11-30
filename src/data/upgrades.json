@@ -1,0 +1,1416 @@
+{
+  "vehicles": {
+    "where": [
+      {
+        "name": "Coastal Auto Care (retro cars)",
+        "location": "South-west Key Lento, Mariana County",
+        "unlocks": "Chapter 1 story mission Just a Scratch, which opens after Gone Fishing. The first shop you visit."
+      },
+      {
+        "name": "Capri Classic (muscle cars)",
+        "location": "Capri, south of Tortoise Lake, Mariana County",
+        "unlocks": "Appears on the map once you uncover the area."
+      },
+      {
+        "name": "Euroform Automotive (luxury cars and most supercars)",
+        "location": "Little Cuba, Vice City",
+        "unlocks": "Appears on the map once you uncover the area."
+      },
+      {
+        "name": "Vice Auto Customs (tuner and street-racing cars)",
+        "location": "South-east Balsero, Vice City",
+        "unlocks": "Appears on the map once you uncover the area. Its underglow unlocks after a top-three finish in every Hit 'n' Run VC race, which open through Dre'Quan in the Chapter 3 mission Dealer's Choice. GTABase's Penumbra guide names a western Vice City shop \"Vice City Customs\"; it is probably this one."
+      },
+      {
+        "name": "Lowballers Customs (lowriders)",
+        "location": "Balsero, near the Salton border, Vice City",
+        "unlocks": "Appears on the map once you uncover the area."
+      },
+      {
+        "name": "Vice Vinyl (wraps and liveries)",
+        "location": "South Stockyard, Vice City",
+        "unlocks": "Appears on the map once you uncover the area."
+      },
+      {
+        "name": "Stockyard Speedshop (hot rods)",
+        "location": "North Stockyard, Vice City",
+        "unlocks": "Appears on the map once you uncover the area."
+      },
+      {
+        "name": "Two Wheel Fury Motorsport (sports bikes)",
+        "location": "West of Southside, Vice City",
+        "unlocks": "Appears on the map once you uncover the area."
+      },
+      {
+        "name": "Whisler Motorsport (racing cars)",
+        "location": "Port Gellhorn, Kelly County",
+        "unlocks": "Appears on the map once you uncover the area. Some guides spell it Whistle or Whistler."
+      },
+      {
+        "name": "Dirt Merchants (dirt bikes)",
+        "location": "South of Port Gellhorn, Kelly County",
+        "unlocks": "Appears on the map once you uncover the area."
+      },
+      {
+        "name": "Wasteland Off-Road (off-road cars)",
+        "location": "North of Port Gellhorn, Kelly County",
+        "unlocks": "Appears on the map once you uncover the area."
+      },
+      {
+        "name": "Ledford Motorcycle Workshop (choppers and classic American bikes)",
+        "location": "Near Grayson, Lummox County",
+        "unlocks": "Appears on the map once you uncover the area."
+      },
+      {
+        "name": "Rideout Customs (donks)",
+        "location": "Crosstown, Vice City",
+        "unlocks": "Ultimate Edition only. Open from Chapter 1."
+      },
+      {
+        "name": "One-Eyed Willie's Auto Shop (off-road, hand-painted liveries)",
+        "location": "North Lake Leonida, Leonard County",
+        "unlocks": "Ultimate Edition only. Open from Chapter 1."
+      },
+      {
+        "name": "Moses' garage, Watkins Auto Parts (registration and respray, no parts)",
+        "location": "Port Gellhorn, Kelly County",
+        "unlocks": "Chapter 2 mission Moses, after Girls' Trip. Takes tracker-free cars only."
+      },
+      {
+        "name": "Pay 'n' Spray (repair, respray, registration, no parts)",
+        "location": "Port Gellhorn, Watson Bay, Hamlet, Southwind and Key Lento, among others",
+        "unlocks": "Repairs from the start. Registers cars with a standard tracker from early Chapter 3."
+      }
+    ],
+    "steps": [
+      "Make the car yours first. Scan it with WAiNK (hold Up) to see its tracker.",
+      "Register a tracker-free car at Moses' garage from Chapter 2. The first registration is free, later ones cost more for pricier cars.",
+      "Register a car with a standard tracker at a Pay 'n' Spray from early Chapter 3. A car with any tracker can't be modded until it's registered.",
+      "Leave advanced-tracker cars, which include many supercars, until Randy's later story work opens their registration.",
+      "Check the car's specialty type in WAiNK and head to the shop that matches it. Open Map, then Vehicles, then Mod Shops to see the ones you've found.",
+      "Lose any police first. You can't drive in while you're wanted or being chased.",
+      "Drive in and accept the free repair. Damaged cars can't be modded.",
+      "Open the Performance tab and work through Full Engine, Intakes, Transmission and Boost. Watch the stat preview before each purchase.",
+      "Pay with cash or your bank. Higher tiers ask for a BuckMe bank account.",
+      "Or open Pro Builds and buy a Full Kit or Wheel Kit to fit a set of parts in one go.",
+      "On a standout car, change only parts you're happy to lose. Its unique parts don't come back."
+    ],
+    "parts": [
+      {
+        "part": "Full Engine",
+        "effect": "Raises top speed and acceleration. Goes up to Stage 4.",
+        "cost": "Stage 1 $700 to $900, Stage 2 $1,250 to $1,800, Stage 3 $2,500 to $3,600, Stage 4 $5,000 to $7,200"
+      },
+      {
+        "part": "Intakes (air filters)",
+        "effect": "Small gain, about +0.1 speed and +0.1 acceleration",
+        "cost": "$630 to $775"
+      },
+      {
+        "part": "Transmission",
+        "effect": "Mostly acceleration, with a little speed at higher levels",
+        "cost": "Level 1 $600, Level 2 $1,500, Level 3 $3,330 to $3,700"
+      },
+      {
+        "part": "Turbo",
+        "effect": "Big speed and acceleration gain on modern cars, for example +1.1 speed and +1.3 acceleration on a Sandking XT",
+        "cost": "$4,860 to $5,400"
+      },
+      {
+        "part": "Supercharger",
+        "effect": "Big speed gain on cars that offer it, for example +1.2 speed on the '20 Impaler",
+        "cost": "$4,320 to $4,800"
+      },
+      {
+        "part": "Nitrous Boost",
+        "effect": "A short burst of speed. Offered on older cars that can't take a turbo. Needs a bank account.",
+        "cost": "$4,500 to $5,000"
+      },
+      {
+        "part": "Exhaust",
+        "effect": "Mostly sound and looks. Some add a small speed and acceleration bump.",
+        "cost": "From about $280"
+      },
+      {
+        "part": "Suspension (Wheel Kits)",
+        "effect": "Lowered helps asphalt handling. Raised or lift kits help off-road and hurt road handling.",
+        "cost": "Lowered $675 to $1,250, lift kits $540 to $6,000"
+      },
+      {
+        "part": "Tires and wheels",
+        "effect": "Tread and wheel size shift asphalt versus off-road handling",
+        "cost": "About $250 to $1,000"
+      },
+      {
+        "part": "Pro Builds (Full Kits)",
+        "effect": "Paint, interior and performance parts in one purchase. Elite street-racing kits give the biggest single jump.",
+        "cost": "Standard about $1,500 to $4,500, Elite up to about $27,700"
+      },
+      {
+        "part": "Brakes",
+        "effect": null,
+        "cost": null
+      },
+      {
+        "part": "Armor and bulletproof glass",
+        "effect": "No mod shop sells them, according to OutputLag. No other guide lists them.",
+        "cost": null
+      },
+      {
+        "part": "Bulletproof tires",
+        "effect": "Guides disagree. OutputLag says no shop sells them.",
+        "cost": null
+      }
+    ],
+    "tips": [
+      "For top speed, buy Full Engine stages first, then Transmission, then a turbo or supercharger if the car offers one.",
+      "Use nitrous on straights only. It's a burst, not a top-speed gain.",
+      "Fit an intake early. It's the cheapest real gain.",
+      "For road races, fit the lowered suspension kit and road tires.",
+      "Buy single parts rather than a Pro Build when you only want speed. Builds spend money on paint and interior.",
+      "Go to the car's specialty shop. Exclusive parts only show there, and it's marked with a wrench icon on the map.",
+      "Open a BuckMe bank account early. Stage 2 engine, Level 2 transmission, nitrous and most Elite builds need it.",
+      "Start from a fast base. The fastest stock cars are Andrew Node's Thrax (9.2 speed) and the Emerus standouts (8.9).",
+      "Maxing a car only raises its stats and rating. No guide reports any bonus for a full build.",
+      "Don't spend much on Jason's Ganado in Chapter 1. The story takes it away and the mods go with it.",
+      "An unregistered tracker-free car can be modded, but it can vanish, and so does your money.",
+      "Save the free first registration at Moses for a car you really want. Registering there forces a respray. Vice Vinyl can restore some original paint jobs for $185."
+    ],
+    "sources": [
+      "https://www.powerpyx.com/gta-6-all-mod-shops/",
+      "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+      "https://gamerant.com/gta-6-mod-shop-locations-how-to-upgrade-all-vehicles/",
+      "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+      "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/",
+      "https://screenrant.com/gta-6-fastest-cars-locations/",
+      "https://outputlag.com/guides/gta-6-mod-shops-car-customization/",
+      "https://meowdb.com/gta6/mod-shops",
+      "https://gta6motors.com/guides/car-customization/",
+      "https://www.gtaboss.gg/gta-6/guides/gta-6-car-customization",
+      "https://www.hotcars.com/gta-6-all-vehicle-customization-options-explained/",
+      "https://www.noobfeed.com/articles/gta-6-upgrade-vehicles",
+      "https://www.jalopnik.com/2326363/gta-6-grand-theft-auto-car-theft-key-cloning-slim-jim-tracker/",
+      "https://howtovideogame.com/gta-6-standout-vehicles/",
+      "https://www.gtabase.com/gta-6/articles/how-to-get-paul-walkers-fast-furious-car-in-gta-6"
+    ]
+  },
+  "weapons": {
+    "where": [
+      {
+        "name": "Ammu-Nation (24 stores)",
+        "location": "Across Leonida. Map labels mark each as Limited, Standard, Hunting or Expanded.",
+        "unlocks": "First visit is Chuck's Tackle & Shot in Key Lento, during the Chapter 1 mission Gear Up after Gone Fishing."
+      },
+      {
+        "name": "Expanded Ammu-Nation stores",
+        "location": "Woodhatch (Mariana County); Big Shots, Phil's Ammu-Nation, Black Eagle, Iron & Oak and Prestige Firearms (all Vice-Dale County)",
+        "unlocks": "Appear on the map as you explore. They stock the most guns and parts, plus extra cosmetics."
+      },
+      {
+        "name": "Hunting stores",
+        "location": "Guns Aplenty! (Mariana County) and Rusty Willis Jr. Hunting Supplies (Lummox County)",
+        "unlocks": "Appear on the map as you explore."
+      },
+      {
+        "name": "Weapon locker",
+        "location": "Inside most Ammu-Nation stores",
+        "unlocks": "Use it to equip unique variants and swap guns with your car's trunk. No mods here."
+      }
+    ],
+    "steps": [
+      "Buy the gun at Ammu-Nation. Only guns you own can be modded. Pickups and unique variants can't.",
+      "Talk to the clerk, open Weapons and Mods, pick the gun and choose Modify.",
+      "Open Attachments for performance parts, or the Wraps and paint section for looks.",
+      "Check the preview for damage, accuracy, handling and range, then buy.",
+      "Repeat for the other character. Jason and Lucia share owned guns but each keeps their own attachments.",
+      "Swap the suppressor or flashlight in the field from your loadout (hold L1 or LB). Every other part needs a counter visit.",
+      "Spend more at Ammu-Nation to unlock more parts. Finish builds at an Expanded store.",
+      "To use a unique variant, open a weapon locker, pick the base gun (gold gun icon) and choose its variant."
+    ],
+    "parts": [
+      {
+        "part": "Suppressor",
+        "effect": "Quiet shots. On the Duke 556 it adds a little accuracy and costs a little handling and range. Field-swappable.",
+        "cost": "$720 to $1,050"
+      },
+      {
+        "part": "Magazine",
+        "effect": "More rounds and fewer reloads",
+        "cost": "$110 to $235"
+      },
+      {
+        "part": "Optics and sights",
+        "effect": "Better accuracy at range. A scope lets you aim in first person (L2 then R3).",
+        "cost": "$110 to $270"
+      },
+      {
+        "part": "Muzzle compensator",
+        "effect": "Less recoil",
+        "cost": "About $240"
+      },
+      {
+        "part": "Foregrip",
+        "effect": "Better handling and less recoil",
+        "cost": "$100 to $340"
+      },
+      {
+        "part": "Handguard",
+        "effect": "Opens the foregrip and light slots",
+        "cost": "$250 to $800"
+      },
+      {
+        "part": "Barrel",
+        "effect": "Changes stats. Guides haven't recorded exact effects.",
+        "cost": "$320 to $800"
+      },
+      {
+        "part": "Tactical flashlight",
+        "effect": "Lights dark rooms. Field-swappable.",
+        "cost": "About $130"
+      },
+      {
+        "part": "Stock, pistol grip and trigger",
+        "effect": null,
+        "cost": null
+      },
+      {
+        "part": "Wraps and paint",
+        "effect": "Looks only. Expanded stores carry extra designs.",
+        "cost": null
+      }
+    ],
+    "tips": [
+      "Attachments don't raise damage. They trade accuracy, handling, range and recoil.",
+      "Buy cheap guns early. Spending unlocks better parts through the store's loyalty system.",
+      "Buy a suppressor and a red dot early for the gun you use most.",
+      "Free unique guns come fixed. Buy the standard model if you want your own build.",
+      "Free suppressed options: the Assassin Nipper .38 and Chromium W-10 come with one fitted.",
+      "Some guns, like the Duke 556, need a BuckMe bank account to buy.",
+      "If R3 does nothing when you aim, the gun has no optic."
+    ],
+    "sources": [
+      "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide",
+      "https://www.theclick.gg/gta-6-how-to-customize-weapons/",
+      "https://www.gfinityesports.com/article/gta-6-weapon-modding-guide",
+      "https://games.gg/grand-theft-auto-vi/guides/gta-6-weapon-guide/",
+      "https://games.gg/grand-theft-auto-vi/guides/gta-6-best-duke-556-attachments-the-build-prices-and-what-to-skip/",
+      "https://gta-top.com/en/guides/gta-6-weapon-attachments",
+      "https://www.powerpyx.com/gta-6-all-ammu-nation-gun-stores-locations/",
+      "https://gamerant.com/gta-6-how-weapons-work/",
+      "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+    ]
+  },
+  "items": {
+    "Hellspawn Comshot 12": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Goodwin Comshot 12 at an Expanded Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Goodwin Comshot 12 ($3,825) at an Expanded Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/hellspawn-comshot-12",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide",
+        "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+      ]
+    },
+    "Island Poacher FF-50": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Fairview FF-50 at an Expanded Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Fairview FF-50 ($3,975) at an Expanded Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/island-poacher-ff-50",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide",
+        "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+      ]
+    },
+    "Furry DW-9": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Schlamm DW-9 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Schlamm DW-9 ($1,750) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/furry-dw-9",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide",
+        "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+      ]
+    },
+    "Russo's 1922 Pistol": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Duke Arms 1922 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Duke Arms 1922 ($1,050) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/russos-1992",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide",
+        "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+      ]
+    },
+    "Cold War 556 Assault Rifle": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Duke Arms 556 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Duke Arms 556 ($1,450) at Ammu-Nation and modify that.",
+        "Buying a 556 needs a BuckMe bank account, according to games.gg."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/cold-war-556",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Crabshack VF5": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Vom Feuer VF5 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Vom Feuer VF5 ($2,325) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/crabshack-vf5",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide",
+        "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+      ]
+    },
+    "Guardian ES18": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Girardi ES18 at an Expanded Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Girardi ES18 ($1,550) at an Expanded Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/the-guardian-es18",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide",
+        "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+      ]
+    },
+    "CPD Moreland 850": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Fortune & Son Moreland 850 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Fortune & Son Moreland 850 ($700) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/cpd-moreland-850",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide",
+        "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+      ]
+    },
+    "Hunter's Laird 350": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Fortune & Son Laird 350 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Fortune & Son Laird 350 ($950) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/hunters-laird-350",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Marabunta Grande Hobo Shotgun": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Shrewsbury Hobo at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Shrewsbury Hobo ($1,325) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/marabunta-grande-hobo",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Donnie's H&L .38 Revolver": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Hawk & Little .38 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Hawk & Little .38 ($1,075) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/donnies-h-l-38",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Monty's 1992 Pistol": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Duke Arms 1922 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Duke Arms 1922 ($1,050) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/montys-1992",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Gil's Kalinga .50": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Fairview Kalinga .50 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Fairview Kalinga .50 ($3,100) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/gils-kalinga-50",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Francisco's LMG-6": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Goodwin LMG 6 at an Expanded Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Goodwin LMG 6 ($15,250) at an Expanded Ammu-Nation and modify that.",
+        "Only KeenGamer lists the LMG 6 price."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/franciscos-lmg-6",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide",
+        "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+      ]
+    },
+    "Little Friend W-10": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Wortham W-10 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Wortham W-10 ($825) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/little-friend-w-10",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Conspiracist Type 9": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Zhang Wu Type 9 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Zhang Wu Type 9 ($1,100) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/conspiracist-type-9",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Scrapper VF5C": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Vom Feuer VF5C at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Vom Feuer VF5C ($2,600) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/scrapper-vf5c",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Throttler Verro": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Girardi Verro at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Girardi Verro ($2,700) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/throttler-verro",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Ride Free H&L .38": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Hawk & Little .38 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Hawk & Little .38 ($1,075) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/ride-free-h-l-38",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "La Polilla Negra VF-G1": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Vom Feuer VF-G1 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Vom Feuer VF-G1 ($3,700) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/la-polilla-negra-vf-g1",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "San4San KZ-59": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Kozlov KZ-59 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Kozlov KZ-59 ($1,250) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/san4san-kz-59",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Guardia Brothers FRA": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard ADB FRA at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard ADB FRA ($2,900) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/guardia-brothers-fra",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "GRX 556": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Duke Arms 556 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Duke Arms 556 ($1,450) at Ammu-Nation and modify that.",
+        "Buying a 556 needs a BuckMe bank account, according to games.gg."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/grx-556",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Black Eagle Import Kalinga .50": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Fairview Kalinga .50 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Fairview Kalinga .50 ($3,100) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/black-eagle-import-kalinga",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Black Eagle Import M306 TMR": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Hillinger M306 TMR at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Hillinger M306 TMR ($2,550) at Ammu-Nation and modify that.",
+        "The standard M306 TMR goes on sale after you win gold at every shooting range. One guide says Big Shots sells it."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/black-eagle-import-m306-tmr",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide",
+        "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+      ]
+    },
+    "Cockroach Xtreme 556": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Duke Arms 556 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Duke Arms 556 ($1,450) at Ammu-Nation and modify that.",
+        "Buying a 556 needs a BuckMe bank account, according to games.gg."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/cockroach-xtreme-556",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Couch Potato Mustang .357": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Duke Arms Mustang .357 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Duke Arms Mustang .357 ($1,800) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/couch-potato-mustang-357",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Assassin Nipper .38": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Scorpio Nipper .38 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Scorpio Nipper .38 ($550) at Ammu-Nation and modify that.",
+        "It comes with a suppressor fitted, so you get a quiet pistol for free."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/assassin-nipper-38",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide",
+        "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+      ]
+    },
+    "Smuggler Gorse 425": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Fortune & Son Gorse 425 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Fortune & Son Gorse 425 ($850) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/smuggler-gorse-425",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Drug Mule KZ-59": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Kozlov KZ-59 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Kozlov KZ-59 ($1,250) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/drug-mule-kz-59",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Turnt Nipper .38": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Scorpio Nipper .38 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Scorpio Nipper .38 ($550) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/turnt-nipper-38",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Gun Nut SMS-01": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Shrewsbury SMS-01 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Shrewsbury SMS-01 ($2,150) at Ammu-Nation and modify that.",
+        "The standard SMS-01 unlocks after Bret Vogel's ninth hunting quest."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/gun-nut-sms-01",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide",
+        "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+      ]
+    },
+    "Cruel Huntsman's SM-69": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Shrewsbury SM-69 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Shrewsbury SM-69 ($1,850) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/cruel-huntsmans-sm-69",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Swamp Bait Akulus": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Scorpio Akulus at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Scorpio Akulus ($3,000) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/swamp-bait-akulus",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Kingfishers W-22": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Wortham W-22 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Wortham W-22 at Ammu-Nation and modify that.",
+        "Get the standard W-22 through Bret Vogel's hunting activities as Jason, or at a hunting store. No guide lists its price.",
+        "It comes with a fixed setup, per gta-top."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/kingfishers-w-22",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide",
+        "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+      ]
+    },
+    "Hostile Super400": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Girardi Super400 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Girardi Super400 ($2,825) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/hostile-super400",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Chronic Vatra": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard BZI Vatra at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard BZI Vatra ($1,200) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/chronic-vatra",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "La Polilla Negra KZ-59": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Kozlov KZ-59 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Kozlov KZ-59 ($1,250) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/la-polilla-negra-kz-59",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "PTT Youngin$ K17": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Klose K17 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Klose K17 ($975) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/ptt-youngin-k17",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "San4San K17": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Klose K17 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Klose K17 ($975) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/san4san-k17",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Chromium W-10": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Wortham W-10 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Wortham W-10 ($825) at Ammu-Nation and modify that.",
+        "It comes suppressed, so you don't need to buy a suppressor for it."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/chromium-w-10",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide",
+        "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+      ]
+    },
+    "Kingpin Heathen": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Hillinger Heathen at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Hillinger Heathen ($2,450) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/kingpin-heathen",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Final Chapter KVGA-12": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Kozlov KVGA-12 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Kozlov KVGA-12 ($3,650) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/final-chapter-kvga-12",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Final Chapter Shortstraw": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Mason & Keen Shortstraw at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Mason & Keen Shortstraw ($1,625) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/final-chapter-shortstraw",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Redneck W-22": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Wortham W-22 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Wortham W-22 at Ammu-Nation and modify that.",
+        "Get the standard W-22 through Bret Vogel's hunting activities as Jason, or at a hunting store. No guide lists its price."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/redneck-w-22",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Martha's 1922 Pistol": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Duke Arms 1922 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Duke Arms 1922 ($1,050) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/marthas-1992",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Lyle's H&L .38": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Hawk & Little .38 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Hawk & Little .38 ($1,075) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/lyles-h-l-38",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Brainwasher 1922": {
+      "canUpgrade": false,
+      "where": "Not moddable. Buy the standard Duke Arms 1922 at Ammu-Nation to upgrade.",
+      "notes": [
+        "Unique variant with a fixed setup. It can't take attachments, paint or wraps.",
+        "To build one your way, buy the standard Duke Arms 1922 ($1,050) at Ammu-Nation and modify that."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/brainwasher-1992",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Cursed Knife": {
+      "canUpgrade": false,
+      "where": null,
+      "notes": [
+        "Unique variant of the combat knife. It can't be modified.",
+        "Knives take no attachments. A plain Combat Knife costs $285 at Ammu-Nation."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/cursed-knife",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide",
+        "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+      ]
+    },
+    "Tallaloko Knife": {
+      "canUpgrade": false,
+      "where": null,
+      "notes": [
+        "Unique variant of the combat knife. It can't be modified.",
+        "Knives take no attachments. A plain Combat Knife costs $285 at Ammu-Nation."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/tallaloko-knife",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide",
+        "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+      ]
+    },
+    "Knife": {
+      "canUpgrade": false,
+      "where": null,
+      "notes": [
+        "GTABase lists the plain Hawk & Little Knife as not modifiable."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/knife"
+      ]
+    },
+    "Hauners H-AT Launcher": {
+      "canUpgrade": false,
+      "where": "Paint only, on a launcher you buy at an Expanded Ammu-Nation",
+      "notes": [
+        "GTABase lists the H-AT as paint only, with no attachments.",
+        "The one you find is a pickup, and pickups can't be modded. Buy your own at an Expanded store, which stocks rocket launchers, if you want to paint it."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/rpg-rocket-launcher",
+        "https://www.powerpyx.com/gta-6-all-ammu-nation-gun-stores-locations/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Deever Tech GLR40": {
+      "canUpgrade": true,
+      "where": "Ammu-Nation, on a GLR40 you buy. Expanded stores stock grenade launchers.",
+      "notes": [
+        "This is the standard grenade launcher. GTABase says it takes attachments and tints.",
+        "The one in the garage is a pickup, and pickups can't take parts. Buy your own to mod it. No guide lists its price."
+      ],
+      "sources": [
+        "https://www.gtabase.com/weapons/gta-6/grenade-launcher",
+        "https://www.powerpyx.com/gta-6-all-ammu-nation-gun-stores-locations/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide"
+      ]
+    },
+    "Shrewsbury SM-69": {
+      "canUpgrade": true,
+      "where": "Ammu-Nation, on an SM-69 you buy ($1,850)",
+      "notes": [
+        "This is the standard SM-69, so it takes attachments and tints once you own one.",
+        "The free copy is a pickup. Guides say pickups can't take parts, so buy one to build it."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/sm-69",
+        "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide",
+        "https://games.gg/grand-theft-auto-vi/guides/gta-6-best-duke-556-attachments-the-build-prices-and-what-to-skip/"
+      ]
+    },
+    "Arras Bullhead speargun": {
+      "canUpgrade": null,
+      "where": null,
+      "notes": [
+        "No guide lists mods or a store price for it. GTABase files it with throwables."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/speargun"
+      ]
+    },
+    "Freddie's Dubsta": {
+      "canUpgrade": true,
+      "where": "Vice Auto Customs, Balsero, Vice City (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "GTABase files it under the tuner specialty.",
+        "Stock stats on GTABase: speed 6.5, acceleration 7.6."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/freddies-dubsta",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/"
+      ]
+    },
+    "AudaCity Sandking": {
+      "canUpgrade": true,
+      "where": "Wasteland Off-Road, north of Port Gellhorn (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "Ultimate Edition owners can also use One-Eyed Willie's for off-road parts.",
+        "A lift kit and off-road tires add off-road grip but cost road handling.",
+        "Stock stats on GTABase: speed 3.3, off-road 6.7."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/audacity-sandking",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/"
+      ]
+    },
+    "Bravado DriveShaft Gauntlet": {
+      "canUpgrade": true,
+      "where": "Capri Classic, Capri (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "It already has a supercharger. Changing the engine or boost may delete that unique part.",
+        "Stock stats on GTABase: speed 6.3, acceleration 6.3."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/driveshaft-gauntlet",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/"
+      ]
+    },
+    "Maibatsu Penumbra FF": {
+      "canUpgrade": true,
+      "where": "Vice Auto Customs, Balsero, Vice City (its tuner specialty shop)",
+      "notes": [
+        "Register it at Moses for free. The forced respray wipes the movie paint.",
+        "Get the look back at Vice Vinyl, which offers a $185 restore prompt.",
+        "Or repaint it by hand: Gloss Acid paint, then Customizable Liveries, Comics, Comic Book 1. GTABase says to do this at \"Vice City Customs\" in western Vice City.",
+        "Stock stats on GTABase: speed 7.2, acceleration 7.6."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/penumbra-paul-walker-tribute",
+        "https://www.gtabase.com/gta-6/articles/how-to-get-paul-walkers-fast-furious-car-in-gta-6",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/"
+      ]
+    },
+    "Pfister Growler (pink)": {
+      "canUpgrade": true,
+      "where": "Euroform Automotive, Little Cuba, Vice City (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "GTABase lists it as Vanessa's Growler, a luxury specialty car.",
+        "Stock stats on GTABase: speed 5.4, acceleration 6.1."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/vanessas-growler",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/"
+      ]
+    },
+    "Western Malibu Zombie Bobber": {
+      "canUpgrade": true,
+      "where": "Ledford Motorcycle Workshop, near Grayson (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "It's a chopper, so Ledford is the bike shop that fits.",
+        "Stock stats on GTABase: speed 5.7, acceleration 6.4."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/malibu-zombie-bobber",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/"
+      ]
+    },
+    "Vapid Firebug Dominator": {
+      "canUpgrade": true,
+      "where": "Capri Classic, Capri (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "Stock stats on GTABase: speed 6.5, acceleration 7.2."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/firebug-dominator",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/"
+      ]
+    },
+    "LCC Monarch Avarus": {
+      "canUpgrade": true,
+      "where": "Ledford Motorcycle Workshop, near Grayson (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "It's a chopper, so Ledford is the bike shop that fits.",
+        "Stock stats on GTABase: speed 4.9, acceleration 5.4."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/monarch-avarus",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/"
+      ]
+    },
+    "Hauners Ridgway tank": {
+      "canUpgrade": null,
+      "where": null,
+      "notes": [
+        "You can't register it or keep it in a garage. GTABase lists no mod shop specialty for it.",
+        "No guide mentions modding it."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/ridgway"
+      ]
+    },
+    "Jet ski": {
+      "canUpgrade": null,
+      "where": null,
+      "notes": [
+        "All 14 mod shops work on cars and bikes. No guide mentions modding jet skis or boats.",
+        "GTABase lists the Seashark as not registrable."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/seashark",
+        "https://www.powerpyx.com/gta-6-all-mod-shops/"
+      ]
+    },
+    "Lure Predator L35P": {
+      "canUpgrade": null,
+      "where": null,
+      "notes": [
+        "No guide mentions modding boats. The mod shops cover cars and bikes only.",
+        "GTABase lists the Cold Case L35P standout as not registrable."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/cold-case-l35p",
+        "https://www.powerpyx.com/gta-6-all-mod-shops/"
+      ]
+    },
+    "Progen Honeycomb Emerus": {
+      "canUpgrade": true,
+      "where": "Euroform Automotive, Little Cuba, Vice City (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "Needs the Key Cloner to take. Scan it with WAiNK: an advanced tracker means you can't register or mod it until Randy's later story work opens that up.",
+        "For more speed, buy Full Engine and Transmission, then a turbo or supercharger if offered. Check the preview: supercars start near the top of the scale.",
+        "Stock stats on GTABase: speed 8.9, acceleration 8.6, one of the fastest stock cars."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/honeycomb-emerus",
+        "https://screenrant.com/gta-6-fastest-cars-locations/",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/",
+        "https://outputlag.com/guides/gta-6-mod-shops-car-customization/"
+      ]
+    },
+    "Progen Black Widow Emerus": {
+      "canUpgrade": true,
+      "where": "Euroform Automotive, Little Cuba, Vice City (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "Needs the Key Cloner to take. Scan it with WAiNK: an advanced tracker means you can't register or mod it until Randy's later story work opens that up.",
+        "For more speed, buy Full Engine and Transmission, then a turbo or supercharger if offered. Check the preview: supercars start near the top of the scale.",
+        "Stock stats on GTABase: speed 8.9, acceleration 8.6, one of the fastest stock cars."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/black-widow-emerus",
+        "https://screenrant.com/gta-6-fastest-cars-locations/",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/",
+        "https://outputlag.com/guides/gta-6-mod-shops-car-customization/"
+      ]
+    },
+    "Progen Seaspray Emerus": {
+      "canUpgrade": true,
+      "where": "Euroform Automotive, Little Cuba, Vice City (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "Needs the Key Cloner to take. Scan it with WAiNK: an advanced tracker means you can't register or mod it until Randy's later story work opens that up.",
+        "For more speed, buy Full Engine and Transmission, then a turbo or supercharger if offered. Check the preview: supercars start near the top of the scale.",
+        "Stock stats on GTABase: speed 8.9, acceleration 8.6, one of the fastest stock cars."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/seaspray-emerus",
+        "https://screenrant.com/gta-6-fastest-cars-locations/",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/",
+        "https://outputlag.com/guides/gta-6-mod-shops-car-customization/"
+      ]
+    },
+    "Pegassi Dante's Vitello": {
+      "canUpgrade": true,
+      "where": "Euroform Automotive, Little Cuba, Vice City (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "Needs the Key Cloner to take. Scan it with WAiNK: an advanced tracker means you can't register or mod it until Randy's later story work opens that up.",
+        "For more speed, buy Full Engine and Transmission, then a turbo or supercharger if offered. Check the preview: supercars start near the top of the scale.",
+        "Stock stats on GTABase: speed 8.6, acceleration 8.9."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/dantes-vitello",
+        "https://screenrant.com/gta-6-fastest-cars-locations/",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/",
+        "https://outputlag.com/guides/gta-6-mod-shops-car-customization/"
+      ]
+    },
+    "Grotti Dolce Vita RSX": {
+      "canUpgrade": true,
+      "where": "Euroform Automotive, Little Cuba, Vice City (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "Needs the Key Cloner to take. Scan it with WAiNK: an advanced tracker means you can't register or mod it until Randy's later story work opens that up.",
+        "For more speed, buy Full Engine and Transmission, then a turbo or supercharger if offered. Check the preview: supercars start near the top of the scale.",
+        "Stock stats on GTABase: speed 8.6, acceleration 8.7."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/dolce-vita-rsx",
+        "https://screenrant.com/gta-6-fastest-cars-locations/",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/",
+        "https://outputlag.com/guides/gta-6-mod-shops-car-customization/"
+      ]
+    },
+    "Progen Royal Ruby Emerus": {
+      "canUpgrade": true,
+      "where": "Euroform Automotive, Little Cuba, Vice City (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "Needs the Key Cloner to take. Scan it with WAiNK: an advanced tracker means you can't register or mod it until Randy's later story work opens that up.",
+        "For more speed, buy Full Engine and Transmission, then a turbo or supercharger if offered. Check the preview: supercars start near the top of the scale.",
+        "Stock stats on GTABase: speed 8.6, acceleration 8.4."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/royal-ruby-emerus",
+        "https://screenrant.com/gta-6-fastest-cars-locations/",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/",
+        "https://outputlag.com/guides/gta-6-mod-shops-car-customization/"
+      ]
+    },
+    "Piccia Dragon Gate Furia": {
+      "canUpgrade": true,
+      "where": "Euroform Automotive, Little Cuba, Vice City (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "Needs the Key Cloner to take. Scan it with WAiNK: an advanced tracker means you can't register or mod it until Randy's later story work opens that up.",
+        "For more speed, buy Full Engine and Transmission, then a turbo or supercharger if offered. Check the preview: supercars start near the top of the scale.",
+        "Stock stats on GTABase: speed 8.5, acceleration 8.6."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/dragon-gate-furia",
+        "https://screenrant.com/gta-6-fastest-cars-locations/",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/",
+        "https://outputlag.com/guides/gta-6-mod-shops-car-customization/"
+      ]
+    },
+    "Pfister Class Act Comet": {
+      "canUpgrade": true,
+      "where": "Vice Auto Customs, Balsero, Vice City (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "Needs the Key Cloner to take. Scan it with WAiNK: an advanced tracker means you can't register or mod it until Randy's later story work opens that up.",
+        "For more speed, buy Full Engine and Transmission, then a turbo or supercharger if offered. Check the preview: supercars start near the top of the scale.",
+        "Stock stats on GTABase: speed 8.5, acceleration 8.4."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/class-act-comet",
+        "https://screenrant.com/gta-6-fastest-cars-locations/",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/",
+        "https://outputlag.com/guides/gta-6-mod-shops-car-customization/"
+      ]
+    },
+    "Pegassi Splattered Vitello": {
+      "canUpgrade": true,
+      "where": "Euroform Automotive, Little Cuba, Vice City (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "Needs the Key Cloner to take. Scan it with WAiNK: an advanced tracker means you can't register or mod it until Randy's later story work opens that up.",
+        "For more speed, buy Full Engine and Transmission, then a turbo or supercharger if offered. Check the preview: supercars start near the top of the scale.",
+        "Stock stats on GTABase: speed 8.4, acceleration 8.6."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/splattered-vitello",
+        "https://screenrant.com/gta-6-fastest-cars-locations/",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/",
+        "https://outputlag.com/guides/gta-6-mod-shops-car-customization/"
+      ]
+    },
+    "Granforma Tsunami Zorrusso": {
+      "canUpgrade": true,
+      "where": "Euroform Automotive, Little Cuba, Vice City (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "Needs the Key Cloner to take. Scan it with WAiNK: an advanced tracker means you can't register or mod it until Randy's later story work opens that up.",
+        "For more speed, buy Full Engine and Transmission, then a turbo or supercharger if offered. Check the preview: supercars start near the top of the scale.",
+        "Stock stats on GTABase: speed 8.3, acceleration 8.6."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/tsunami-zorrusso",
+        "https://screenrant.com/gta-6-fastest-cars-locations/",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/",
+        "https://outputlag.com/guides/gta-6-mod-shops-car-customization/"
+      ]
+    },
+    "Bravado Devil's Rope Gauntlet": {
+      "canUpgrade": true,
+      "where": "Capri Classic, Capri (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "For more speed, buy Full Engine and Transmission, then a turbo or supercharger if offered. Check the preview: supercars start near the top of the scale.",
+        "Stock stats on GTABase: speed 8.3, acceleration 8.3, the fastest muscle car on the list."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/devils-rope-gauntlet",
+        "https://screenrant.com/gta-6-fastest-cars-locations/",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/"
+      ]
+    },
+    "Pegassi Gold Rope Infernus": {
+      "canUpgrade": true,
+      "where": "Euroform Automotive, Little Cuba, Vice City (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "Needs the Key Cloner to take. Scan it with WAiNK: an advanced tracker means you can't register or mod it until Randy's later story work opens that up.",
+        "For more speed, buy Full Engine and Transmission, then a turbo or supercharger if offered. Check the preview: supercars start near the top of the scale.",
+        "Stock stats on GTABase: speed 8.3, acceleration 8.0."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/gold-rope-infernus",
+        "https://screenrant.com/gta-6-fastest-cars-locations/",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/",
+        "https://outputlag.com/guides/gta-6-mod-shops-car-customization/"
+      ]
+    },
+    "Pegassi Mojito Tempesta": {
+      "canUpgrade": true,
+      "where": "Euroform Automotive, Little Cuba, Vice City (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "Needs the Key Cloner to take. Scan it with WAiNK: an advanced tracker means you can't register or mod it until Randy's later story work opens that up.",
+        "For more speed, buy Full Engine and Transmission, then a turbo or supercharger if offered. Check the preview: supercars start near the top of the scale.",
+        "Stock stats on GTABase: speed 8.2, acceleration 8.6."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/mojito-tempesta",
+        "https://screenrant.com/gta-6-fastest-cars-locations/",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/",
+        "https://outputlag.com/guides/gta-6-mod-shops-car-customization/"
+      ]
+    },
+    "Invetero Vice Vinyl Coquette": {
+      "canUpgrade": true,
+      "where": "Euroform Automotive, Little Cuba, Vice City (its specialty shop)",
+      "notes": [
+        "Standout car. Swapping one of its unique parts at a mod shop removes it for good.",
+        "Register it first. A car with a tracker can't be modded until it's yours.",
+        "Needs the Key Cloner to take. Scan it with WAiNK: an advanced tracker means you can't register or mod it until Randy's later story work opens that up.",
+        "For more speed, buy Full Engine and Transmission, then a turbo or supercharger if offered. Check the preview: supercars start near the top of the scale.",
+        "Stock stats on GTABase: speed 8.2, acceleration 8.1."
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/vice-vinyl-coquette",
+        "https://screenrant.com/gta-6-fastest-cars-locations/",
+        "https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+        "https://howtovideogame.com/gta-6-standout-vehicles/",
+        "https://outputlag.com/guides/gta-6-mod-shops-car-customization/"
+      ]
+    }
+  }
+}

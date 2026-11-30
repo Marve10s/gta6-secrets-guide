@@ -1,0 +1,178 @@
+{
+  "rules": {
+    "securityLevels": [
+      {
+        "level": "Unlocked",
+        "label": "Just take it",
+        "whatYouNeed": "Nothing. Open the door and get in. If the engine is off, hotwire it (bring both sticks together to fill the half-circles).",
+        "unlocks": "From the start of the game",
+        "canRegisterFrom": "Chapter 2, main mission 'Moses (Take A Vehicle to Moses)', if the car has no tracker",
+        "tracker": false,
+        "steps": [
+          "Scan the car with WAiNK (hold up on the D-pad, then hold R1/RB) to see its tracker, value and register price.",
+          "Open the door and get in. Hotwire it if it doesn't start.",
+          "Drive it away. In Chapter 1 you can't keep it: it vanishes when you leave it, die, get busted or reload.",
+          "From Chapter 2, take it to Moses in Port Gellhorn. Don't steal it close to his shop, or he refuses it.",
+          "Respray it a new color, then pick Register. Your first one is free. After that you need money and an empty garage slot."
+        ]
+      },
+      {
+        "level": "Locked",
+        "label": "Break in, then hotwire",
+        "whatYouNeed": "Smash the window, or use the Slim Jim to open the door quietly. Then hotwire to start it.",
+        "unlocks": "Smashing and hotwiring from the start. Slim Jim in Chapter 2, main mission 'Moses (Take A Vehicle to Moses)', which follows 'Girls' Trip'.",
+        "canRegisterFrom": "Chapter 2, main mission 'Moses (Take A Vehicle to Moses)', if the car has no tracker",
+        "tracker": false,
+        "steps": [
+          "Scan with WAiNK first to check for an alarm and a tracker.",
+          "Smash the window (Square/X), or use the Slim Jim on the door once you have it.",
+          "Hotwire the engine.",
+          "If it has no tracker, take it to Moses, respray it and register it.",
+          "If it has a tracker, follow the tracker level below."
+        ]
+      },
+      {
+        "level": "Alarmed",
+        "label": "Use the Slim Jim",
+        "whatYouNeed": "Slim Jim. Smashing the window sets off the alarm and draws attention. The Slim Jim opens the door without the alarm. You still hotwire after.",
+        "unlocks": "Chapter 2, main mission 'Moses (Take A Vehicle to Moses)'. You pick it up next to Moses during the mission.",
+        "canRegisterFrom": "Chapter 2, main mission 'Moses (Take A Vehicle to Moses)', if the car has no tracker",
+        "tracker": false,
+        "steps": [
+          "Scan with WAiNK. An alarm shows as a red shield.",
+          "Use the Slim Jim on the door: tilt the right stick until the bar turns from white to pink.",
+          "Hotwire the engine.",
+          "No tracker: take it to Moses, respray it, register it.",
+          "Before Chapter 2 you can only smash in and live with the alarm."
+        ]
+      },
+      {
+        "level": "Keyless",
+        "label": "Needs the Key Cloner",
+        "whatYouNeed": "Key Cloner (a phone app). These cars can't be hotwired. Smashing the window gets you in but the car won't start. The cloner opens and starts the car in one mini-game, with no alarm.",
+        "unlocks": "Chapter 3, main mission 'Clonin' Keys, Makin' Gs (Steal the Zorrusso for Randy)', about halfway through Chapter 3. You get it at the start of the mission.",
+        "canRegisterFrom": "Depends on the tracker: early Chapter 3 at Pay 'n' Spray for a standard tracker, after Randy's Mamba GT job for an advanced tracker",
+        "tracker": true,
+        "steps": [
+          "Scan with WAiNK. If it says keyless and you are before 'Clonin' Keys, Makin' Gs', leave it.",
+          "Stand by the door and use the Key Cloner from your phone.",
+          "Check the tracker. Most keyless supercars have an advanced tracker, so drive fast right away.",
+          "Standard tracker: register it at any Pay 'n' Spray from early Chapter 3.",
+          "Advanced tracker: sell it to Randy if it's on his Wish List, or wait until his Mamba GT job unlocks registration."
+        ]
+      },
+      {
+        "level": "Standard tracker",
+        "label": "Take it now, keep it in Chapter 3",
+        "whatYouNeed": "Any normal way in (smash, Slim Jim or Key Cloner). The tracker tells police where you stole the car, but it doesn't follow you around.",
+        "unlocks": "You can steal these from the start",
+        "canRegisterFrom": "Early Chapter 3, at any Pay 'n' Spray, after the first few main missions of the chapter",
+        "tracker": true,
+        "steps": [
+          "Scan with WAiNK. A standard tracker shows as a yellow icon.",
+          "Get in with whatever the lock needs and drive away from where you took it.",
+          "Moses won't take it. Before Chapter 3 you can only drive it and ditch it.",
+          "From early Chapter 3, lose any police first, then drive into a Pay 'n' Spray and pick Register (or sell it there).",
+          "You can't add mods until it's registered."
+        ]
+      },
+      {
+        "level": "Advanced tracker",
+        "label": "Keep moving or the cops come",
+        "whatYouNeed": "The car's lock tool (usually the Key Cloner) and a fast route. A red icon fills while you drive slowly. When it fills, police get your location.",
+        "unlocks": "You can steal these once you can open them, usually from 'Clonin' Keys, Makin' Gs' in Chapter 3",
+        "canRegisterFrom": "After you deliver the '64 Declasse Mamba GT to Randy ('Dale Mamba') and he calls back. Guides put this in late Chapter 3 or in Chapter 4.",
+        "tracker": true,
+        "steps": [
+          "Scan with WAiNK. An advanced tracker shows as a red icon.",
+          "Open it with the right tool, usually the Key Cloner.",
+          "Plan a route on highways or wide roads. Don't stop at lights or squeeze through tight streets.",
+          "Before the Mamba GT unlock: sell it to Randy at Leonida Auto World in Balsero, Vice City if he wants it. The tracker icon goes gray near his showroom.",
+          "After Randy's call: lose the police, drive into a Pay 'n' Spray and pay to register it. That removes the tracker. It costs a lot."
+        ]
+      },
+      {
+        "level": "Military tracker",
+        "label": "Don't plan on keeping it",
+        "whatYouNeed": "Nothing special to get in, but police always know where you are, even after you leave the base.",
+        "unlocks": "Army vehicles such as the Rhino tank at Mile Zero Air Station",
+        "canRegisterFrom": null,
+        "tracker": true,
+        "steps": [
+          "Treat it as a joyride. No guide shows a way to register it or remove this tracker.",
+          "Expect police on you the whole time."
+        ]
+      }
+    ],
+    "registration": {
+      "who": "Moses (Mo Watkins) for cars with no tracker. Pay 'n' Spray mechanics for tracked cars: standard trackers from early Chapter 3, advanced trackers after Randy's Mamba GT job.",
+      "where": "Moses's garage (Watkins Auto Parts) in Port Gellhorn, Kelly County, and any Pay 'n' Spray in Leonida. GTABase maps 19 Pay 'n' Sprays.",
+      "unlocks": "Chapter 2, main mission 'Moses (Take A Vehicle to Moses)', played as Lucia, after 'Girls' Trip'. In Chapter 1 only Jason's '70 Ganado is yours.",
+      "cost": "The first one is free: the car you register in the Moses mission. After that the price follows the car's value. Plain cars cost a few thousand dollars, and expensive sports cars cost $20,000 or more (Dexerto lists $18,500 to $27,750 for some trucks and sedans).",
+      "notes": [
+        "Registering makes the car a Personal Vehicle that you keep for good.",
+        "Moses makes you respray the car a new color before you can register it.",
+        "Every registered car needs an empty garage slot. If you're full, sell one or buy another garage.",
+        "There are 8 garages to buy in the Vice City Real Estate app, 1 slot each, $4,000 to $40,000. The app opens after the Chapter 2 mission 'Daily Driver'. More free garages come from the story.",
+        "Save the free registration for a car you want. Using it on a junk car means paying full price later.",
+        "Lose any police chase before you drive into a Pay 'n' Spray.",
+        "If a registered car is lost, wrecked or impounded, get it back with the Scooter Bros app for a fee.",
+        "If you don't register a car: it's gone if you leave it somewhere or wreck it, anything in the trunk goes with it, Scooter Bros can't recover it, and tracked cars can't be modded. You can park one in an empty garage slot for a while, but that doesn't make it yours."
+      ]
+    },
+    "trackers": {
+      "what": "A tracker tells the police about a stolen car. The WAiNK scan shows none, standard or advanced. Cheap cars usually have none, mid-range cars a standard tracker, and supercars an advanced one. Army vehicles have a military tracker.",
+      "remove": "You can't strip a tracker yourself. Registering the car at a Pay 'n' Spray removes it. Standard trackers can be registered from early Chapter 3. Advanced trackers need Randy's Mamba GT job and his follow-up call first, and they cost a lot to register.",
+      "notes": [
+        "Standard tracker: police learn where you stole the car. It doesn't keep sending your position.",
+        "Advanced tracker: a red icon fills while you drive below a set speed. When it fills, police get your location. GTA BOOM says it takes about 5 seconds and brings about 2 stars.",
+        "To beat an advanced tracker, stay fast on highways and wide roads and avoid stops.",
+        "Moses won't buy or register any tracked car.",
+        "Randy buys high-end cars with trackers from Chapter 3, so you can cash in an advanced-tracker car before you can register it.",
+        "Pay 'n' Sprays only take tracker types they support. Ones that take advanced trackers show that icon in their map info."
+      ]
+    },
+    "selling": {
+      "where": "Moses in Port Gellhorn (Chapter 2, untracked cars only). Pay 'n' Spray (early Chapter 3, standard-tracker cars; advanced-tracker cars after the Mamba GT job). Randy at Leonida Auto World in Balsero, Vice City (Chapter 3, high-end cars on his Wish List, trackers are fine).",
+      "notes": [
+        "Moses pays about $1,000 or more per car. His garage closes for a short while after each sale.",
+        "Moses won't take a car stolen close to his shop. Grab one from the main road in Port Gellhorn instead.",
+        "Pay 'n' Spray pays about $4,000 or more for a good standard-tracker car (PowerPyx).",
+        "Randy pays about $30,000 or more for a high-end car in perfect shape. His first job pays about $21,250 plus up to $10,000 for condition (GTA BOOM).",
+        "Damage lowers the price. A clean, untracked car pays best.",
+        "Check a car's sale price with WAiNK (R1 shows its stats), or hover over the buyer on the map."
+      ]
+    },
+    "conflicts": [
+      "When advanced-tracker registration unlocks: PowerPyx says Randy offers the Mamba GT job after about 5 to 7 Wish List cars in Chapter 3. KeenGamer says later in Chapter 3. Game Rant says Chapter 4, after the main mission 'Photo/Shoot' and the full list. TheGamer says after 18 of 19 list cars. Screen Rant says Chapter 3 or 4. All agree it comes after the Mamba GT delivery and Randy's call.",
+      "Size of Randy's Wish List: 16 (PowerPyx register guide), 18 (KeenGamer, PowerPyx money guide), 19 (TheGamer), 20 (Game Rant), 22 (GTABase).",
+      "Selling at Pay 'n' Spray: PowerPyx, KeenGamer, GTABase's stealing guide and Game Rant's tracker guide say you can sell there from Chapter 3. Game Rant's sell guide and GTABase's fence guide (both from launch day) say only Moses and Randy buy cars.",
+      "How standard-tracker registration unlocks: PowerPyx says it unlocks by itself after the first few Chapter 3 missions. Game Rant says you call Moses early in Chapter 3 and ask for help.",
+      "Moses's cooldown: PowerPyx and GTABase say 1 to 2 minutes. Game Rant says a few in-game hours. These may be the same wait.",
+      "Who removes trackers: a pre-launch Rockstar interview (cited by GTABase) said a fence would do it. Post-launch guides say registering at a Pay 'n' Spray removes it.",
+      "GTA BOOM's guide is dated Oct 9, 2026, before launch. Its exact numbers (5-second tracker bar, 2 stars, the $21,250 payout, 18 total car slots) have no second source.",
+      "Military tracker: Dexerto lists it as a tracker type and Kami Labs describes it on the Rhino tank. No source says whether it can be removed."
+    ],
+    "sources": [
+      "https://www.keengamer.com/articles/guides/gta-6-how-to-steal-any-car-key-cloner-slim-jim-trackers/",
+      "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/",
+      "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles",
+      "https://www.gtabase.com/gta-6/missions/moses",
+      "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
+      "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6",
+      "https://www.gtabase.com/gta-6/map/?feature=pay-n-spray",
+      "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/",
+      "https://www.powerpyx.com/gta-6-how-to-register-advanced-tracker-cars/",
+      "https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/",
+      "https://www.powerpyx.com/?p=370474",
+      "https://gamerant.com/gta-6-advanced-trackers-guide/",
+      "https://gamerant.com/how-to-sell-vehicles-gta-6/",
+      "https://www.thegamer.com/gta-6-advanced-trackers-how-to-remove-randys-car-list-guide/",
+      "https://screenrant.com/gta-6-how-to-keep-stolen-cars-register-where/",
+      "https://www.slashgear.com/2323394/how-to-register-car-gta-6/",
+      "https://www.gtaboom.com/gta-6-vehicle-theft-security-13aa",
+      "https://www.dexerto.com/wikis/gta-6/vehicles/tag/tracker-advanced/",
+      "https://kami-labs.fr/en/grand-theft-auto-6/gta-6-tank-avion-de-chasse-emplacement/"
+    ]
+  }
+}

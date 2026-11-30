@@ -1,0 +1,14 @@
+---
+import { letteringWords } from "../data/lettering";
+
+type Props = { phrases: string[] };
+
+const { phrases } = Astro.props;
+const words = [...new Set(phrases.flatMap((phrase) => phrase.split(" ")))].filter((word) => letteringWords[word]);
+---
+
+<svg class="lettering-sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    {words.map((word) => <path id={`lw-${word}`} d={letteringWords[word].path} />)}
+  </defs>
+</svg>

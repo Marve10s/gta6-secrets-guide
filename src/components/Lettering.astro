@@ -1,0 +1,29 @@
+---
+import { letteringHeight, letteringWords } from "../data/lettering";
+
+type Props = { text: string };
+
+const { text } = Astro.props;
+const words = text.split(" ");
+const missing = words.filter((word) => !letteringWords[word]);
+if (missing.length > 0) {
+  throw new Error(`No lettering for "${missing.join(", ")}". Run scripts/make-lettering.py again.`);
+}
+---
+
+<span class="lettering">
+  <span class="sr-only">{text}</span>
+  {
+    words.map((word) => (
+      <svg
+        viewBox={`0 0 ${letteringWords[word].width} ${letteringHeight}`}
+        style={`aspect-ratio:${letteringWords[word].width}/${letteringHeight}`}
+        aria-hidden="true"
+        focusable="false"
+      >
+        <use class="lettering-drop" href={`#lw-${word}`} />
+        <use class="lettering-face" href={`#lw-${word}`} />
+      </svg>
+    ))
+  }
+</span>

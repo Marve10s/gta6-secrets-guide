@@ -1,0 +1,26 @@
+---
+import Icon from "./Icon.astro";
+import type { Status } from "../data/items";
+import { startChapter } from "../scripts/guide";
+
+type Props = { statuses: Status[] };
+
+const { statuses } = Astro.props;
+---
+
+<span class="statuses">
+  {
+    statuses.map((status) => (
+      <span
+        class="status"
+        data-tone={status.tone}
+        data-lock-chapter={status.before}
+        data-unlock-chapter={status.from}
+        hidden={status.from !== undefined && status.from > startChapter}
+      >
+        <Icon name={status.icon} />
+        <span>{status.text}</span>
+      </span>
+    ))
+  }
+</span>

@@ -1,0 +1,957 @@
+{
+  "stash-rooftop-kit": {
+    "title": "Rooftop stash on a Vice Beach apartment",
+    "steps": [
+      "Go to Trinity Apartments on Washington Island, Vice Beach.",
+      "Find the light-blue block between the Pay 'N' Spray and Top Fun Drones.",
+      "Take the outside stairs up, then climb the metal ladder to the roof.",
+      "Grab the knife by the spiral stairs and the cash in the orange toolbox.",
+      "Take the fishing boat tied up at the west dock."
+    ]
+  },
+  "stash-motel-door": {
+    "title": "SMG in an Ocean Beach motel room",
+    "steps": [
+      "From Chapter 3, go to the Sunlite Motel off Shore Drive, Ocean Beach.",
+      "Between noon and 1 PM, take the stairs under the red awning.",
+      "Try the locked door on the second floor.",
+      "Walk down the stairs at the far end and let the scene play out.",
+      "Go back up into the open room and pick the SMG off the floor."
+    ]
+  },
+  "stash-antenna-rv": {
+    "title": "Weapons in an RV bunker in Balsero",
+    "steps": [
+      "Go to the fenced lot southwest of Griffin Firing Range in Balsero.",
+      "Open the hatch in the floor of the RV covered in antennas.",
+      "Climb down into the bunker.",
+      "Take the rocket launcher by the safe, then the SMG from the open case."
+    ]
+  },
+  "stash-gravel-yard": {
+    "title": "Drug stash at a Hamlet gravel yard",
+    "steps": [
+      "Go to the big warehouse at Apollo Aggregates, east of Hamlet.",
+      "Search the bodies, the tables and the office for cash and valuables.",
+      "Take the drugs and the collectible card too.",
+      "Stow spare bags in your vehicle and sell them to a drug fence."
+    ]
+  },
+  "stash-trailer-postcards": {
+    "title": "Safe in a Cottonmouth Lake trailer",
+    "steps": [
+      "Go to the abandoned trailer on Cottonmouth Lake's southwest shore, south of Hamlet.",
+      "Read the photos and postcards on the bedroom wall. They carry digits.",
+      "Put the digits together to get the safe code.",
+      "Open the safe next to the kitchen microwave for cash and a card."
+    ]
+  },
+  "stash-boatworks-map": {
+    "title": "Safe in an abandoned Port Gellhorn motel",
+    "steps": [
+      "From Chapter 2, check the map in the Brooks Boatworks office, Port Gellhorn.",
+      "The map points to La Cascara Motel and gives you the safe code.",
+      "At the motel on the west coast, take the south stairwell up.",
+      "Open the safe in the gated top-floor room, then grab the SMG nearby.",
+      "Drive off in the muscle car parked outside."
+    ]
+  },
+  "stash-rhett-note": {
+    "title": "Dock safe at a Hamlet RV park",
+    "steps": [
+      "Go to Sunrise RV Park on the islands south of Hamlet.",
+      "It's a gang camp, so come armed.",
+      "Find the note addressed to Rhett. It has the safe code.",
+      "Open the safe in the building on the dock for about $8,000."
+    ]
+  },
+  "stash-lab-notepad": {
+    "title": "Safe in a Belville meth lab",
+    "steps": [
+      "From Chapter 2, go to the Farm Fix Meth Lab in northern Belville.",
+      "It's a biker gang lab south of Lake Leonida, so come armed.",
+      "Read the notepad in the ground-floor back room for the safe code.",
+      "Open the office safe upstairs.",
+      "Search the lab for the shotgun before you leave."
+    ]
+  },
+  "stash-black-flag": {
+    "title": "Safe in a biker hideout near Ambrosia",
+    "steps": [
+      "From Chapter 2, go behind The Thirsty Wolf bar, east of Ambrosia.",
+      "Look for the black flag by the back exit. That's the hideout.",
+      "Look around the hideout for the safe code.",
+      "Open the safe in the back room.",
+      "Grab the revolver and take the motorcycle before you go."
+    ]
+  },
+  "stash-safehouse-email": {
+    "title": "Safe in a Watson Bay safehouse",
+    "steps": [
+      "Go to the La Polilla Negra safehouse on the edge of Watson Bay.",
+      "It's a gang safehouse, so come armed.",
+      "Read the email on the kitchen computer to the end. It has the code.",
+      "Open the safe in the kitchen.",
+      "Search the safehouse for the assault rifle pickup."
+    ]
+  },
+  "stash-fridge-note": {
+    "title": "Safe in a La Perle garage",
+    "steps": [
+      "From Chapter 3, go to Janjak's Garage in La Perle, Vice City.",
+      "A gang runs it, so come armed.",
+      "Read the note on the office fridge for the safe code.",
+      "Open the safe in the next room.",
+      "Search the garage for the assault rifle."
+    ]
+  },
+  "stash-sneaker-safe": {
+    "title": "Sneaker shop safes in La Perle",
+    "steps": [
+      "From Chapter 3, go to the Drip Drops sneaker shop in La Perle.",
+      "Open the safe at the back of the shop.",
+      "Read the notepad inside. It has the code for a second safe.",
+      "Cross the street, go upstairs and try the third door on the right.",
+      "Open the second safe and take the loot."
+    ]
+  },
+  "stash-three-codes": {
+    "title": "Safe in a Little Cuba gang house",
+    "steps": [
+      "From Chapter 3, go to Casa Guardia in northeast Little Cuba, Vice City.",
+      "Find the note that lists three Guardia Brothers combinations.",
+      "Use the Casa Guardia line on the safe in the house.",
+      "Grab the assault rifle before you leave."
+    ]
+  },
+  "stash-roof-hatch": {
+    "title": "Safe in a Balsero warehouse",
+    "steps": [
+      "From Chapter 3, go to Leonida Carrier Warehouse in Balsero, Vice City.",
+      "Climb onto the roof and drop in through the hatch.",
+      "Read the computer past the safe room for the code.",
+      "Open the safe in the back office.",
+      "Search the warehouse for the assault rifle."
+    ]
+  },
+  "stash-backroom-email": {
+    "title": "Safe in a Bayside back room",
+    "steps": [
+      "From Chapter 3, go to the Stormy business in Bayside, Vice City.",
+      "Read the email on the computer. It has the safe code.",
+      "Open the safe in the back room."
+    ]
+  },
+  "stash-hole-18": {
+    "title": "Safe at a Waning Sands country club",
+    "steps": [
+      "Go to Mount Hailes Country Club in Waning Sands.",
+      "Enter the small office building to the right of the main clubhouse.",
+      "Look at the flags. The hole they mark gives you the safe code.",
+      "Open the office safe for about $9,000."
+    ]
+  },
+  "stash-black-eagle": {
+    "title": "Guns in a Balsero gun shop warehouse",
+    "steps": [
+      "From Chapter 3, go to the loading bay beside Black Eagle Ammu-Nation, Balsero.",
+      "Turn right to the office. Its door code is under Show item names and guides.",
+      "The office computer shows a birthday. Use it to open the pistol safe.",
+      "Go past the cargo truck to the fenced storage area.",
+      "Move the crates with the forklift, or slip through the gap as Lucia.",
+      "Open the case inside for the rifle."
+    ]
+  },
+  "stash-motel-garage": {
+    "title": "Weapons in a Tequesta motel garage",
+    "steps": [
+      "Go to the Sunrise Motel courtyard in Tequesta.",
+      "Enter the single-car garage from its south side.",
+      "Search behind the toilet paper stacks for the assault rifle.",
+      "Search the rest of the garage for the grenade launcher."
+    ]
+  },
+  "stash-hanging-couch": {
+    "title": "Revolver by a Port Gellhorn trailer",
+    "steps": [
+      "From Chapter 2, go to Dunk's trailer off Tanglewood Lane, Port Gellhorn.",
+      "Find the couch hanging up in a tree nearby.",
+      "Shoot whatever holds it up so it drops.",
+      "Sit on the couch, then pick up the revolver that turns up."
+    ]
+  },
+  "stash-spy-wreck": {
+    "title": "Pistol in a Permit Keys shipwreck",
+    "steps": [
+      "Take a boat to the southeastern island of the Permit Keys.",
+      "Head for the wrecked ship off its southern tip.",
+      "Climb aboard and open the hatch in the deck.",
+      "Grab the suppressed pistol inside."
+    ]
+  },
+  "stash-beached-smuggler": {
+    "title": "Shotgun on a Permit Keys beach",
+    "steps": [
+      "Go to the Permit Keys and check the beaches.",
+      "Look for a wrecked boat with cargo crates around it.",
+      "Search the sand along its side and pick up the shotgun."
+    ]
+  },
+  "stash-floating-debris": {
+    "title": "Underwater rifle off the Riquezas Keys",
+    "steps": [
+      "Take a boat off the north coast of the Riquezas Keys.",
+      "Look for floating debris on the water.",
+      "Dive straight down to the sunken boat below it.",
+      "Swim under the hull and grab the assault rifle."
+    ]
+  },
+  "stash-paraglider": {
+    "title": "Pistol from a paraglider at Bobcat Bight",
+    "steps": [
+      "Go to Bobcat Bight on the west coast of Mariana County.",
+      "Find the paraglider stuck in a tree.",
+      "Shoot the ropes holding it up.",
+      "Search where it lands and pick up the pistol."
+    ]
+  },
+  "stash-purple-smoke": {
+    "title": "Meteorite at a Mount Kalaga campsite",
+    "steps": [
+      "From Chapter 2, go to Hillside Campsite in Mount Kalaga National Park.",
+      "It's southwest of Dawson Dam. Walk up the trail.",
+      "Look for purple smoke by the tents.",
+      "Pick up the glowing fragment in the crater next to the camp.",
+      "Sell it like any other valuable."
+    ]
+  },
+  "stash-tower-top": {
+    "title": "Sniper rifle atop a Key Lento tower",
+    "steps": [
+      "Go to the Badger R&D office near Nifty Threads Island Wear, Key Lento.",
+      "Enter through the front door.",
+      "Climb the stairs and ladders to the top of the tower.",
+      "Pick up the sniper rifle."
+    ]
+  },
+  "stash-stilt-house": {
+    "title": "Armory in a Key Lento stilt house",
+    "steps": [
+      "Go to the Gun Nut House on stilts in Key Lento.",
+      "Climb the outside stairs and force the kitchen door open.",
+      "Open the weapon case on the kitchen counter for the sniper rifle.",
+      "Look behind the bathtub's shower curtain for a rocket launcher.",
+      "Check the bedrooms for more weapons and armor."
+    ]
+  },
+  "stash-manatee-motel": {
+    "title": "Sniper rifle at a Pelican Valley motel",
+    "steps": [
+      "Go to the Manatee Motel in Pelican Valley.",
+      "About 15 gang members hold it, and backup may arrive. Come armed.",
+      "Check behind the building for a shotgun. It isn't always there.",
+      "Keep the wall on your right as you move through.",
+      "Open the cash safe in one of the rooms.",
+      "Go through the gap in the outside walkway to the next room's rifle case."
+    ]
+  },
+  "stash-hunter-cabin": {
+    "title": "Two guns at a swamp hunter's cabin",
+    "steps": [
+      "Go to the hunter's waterside cabin in Pelican Valley, southwest of Hamlet.",
+      "Check the boardwalk by the gator carcasses for the sniper rifle.",
+      "Search the floor of the ruined cabin for the revolver."
+    ]
+  },
+  "stash-fishing-shacks": {
+    "title": "Rifle at the Wetman Bay fishing shacks",
+    "steps": [
+      "Go to the Fishing Shacks in Wetman Bay, southwest of Hamlet.",
+      "It's a gang robbery spot, so come armed.",
+      "Search the main building joined to the pier.",
+      "Take the rifle pickup, or open its case."
+    ]
+  },
+  "stash-radar-base": {
+    "title": "Shotgun at a Watson Bay radar base",
+    "steps": [
+      "Go to Mill Station Radar Base near Watson Bay.",
+      "It's a gang robbery spot, so come armed.",
+      "Search the base for the yellow shotgun pickup."
+    ]
+  },
+  "stash-weed-grow": {
+    "title": "SMG at a Capri weed grow",
+    "steps": [
+      "Go to the Industrial Weed Grow in Capri.",
+      "It's a gang robbery spot, so come armed.",
+      "Search the grow for the yellow SMG pickup."
+    ]
+  },
+  "stash-sandbar-warehouse": {
+    "title": "Rifle at a Bobcat Keys fishing warehouse",
+    "steps": [
+      "Go to Palmer Fishing Warehouse on the southeast tip of the Bobcat Keys sandbar.",
+      "It's a gang robbery spot near Watson Bay, so come armed.",
+      "Find the safe and take the rifle off the weapon case beside it."
+    ]
+  },
+  "stash-community-center": {
+    "title": "Pistol at a Hamlet community center",
+    "steps": [
+      "Go to Kamar Devon Community Center in Hamlet.",
+      "It's a gang robbery spot, so come armed.",
+      "Search the building for the yellow pistol pickup."
+    ]
+  },
+  "stash-recording-studio": {
+    "title": "Pistol at a Stockyard recording studio",
+    "steps": [
+      "From Chapter 3, go to Sound4Sound Studio in Stockyard, Vice City.",
+      "It's a gang robbery spot, so come armed.",
+      "Search past the mixing desk for the yellow pistol pickup."
+    ]
+  },
+  "stash-trap-house": {
+    "title": "SMG in a La Perle trap house",
+    "steps": [
+      "From Chapter 3, go to the La Perle Trap House in north Vice City.",
+      "It's a gang robbery spot, so come armed.",
+      "Search the house for the yellow SMG pickup."
+    ]
+  },
+  "stash-two-safes": {
+    "title": "Rifle in a Vespucci Island mansion",
+    "steps": [
+      "From Chapter 3, go to the Vespucci Mansion in the Rialto Islands, Vice City.",
+      "It's a robbery spot, so come armed.",
+      "Find the room with the two safes.",
+      "Take the assault rifle from that room."
+    ]
+  },
+  "stash-building-supply": {
+    "title": "Shotgun at an Ambrosia building supply yard",
+    "steps": [
+      "From Chapter 2, go to Irons Building Supply in Ambrosia.",
+      "It's a biker gang robbery spot, so come armed.",
+      "Search the warehouse for the yellow shotgun pickup."
+    ]
+  },
+  "stash-biker-garage": {
+    "title": "Shotgun at an Ambrosia biker garage",
+    "steps": [
+      "From Chapter 2, go to Hog Stars Garage in Ambrosia.",
+      "It's a biker gang robbery spot, so come armed.",
+      "Search the garage for the yellow shotgun pickup."
+    ]
+  },
+  "stash-yellow-train": {
+    "title": "Rifle in an old Moreau train car",
+    "steps": [
+      "From Chapter 2, go to Moreau in Lummox County.",
+      "Find the abandoned yellow train car on the river's north bank.",
+      "Go in from the south side and grab the rifle at the back."
+    ]
+  },
+  "stash-cabin-fireplace": {
+    "title": "Pistol in an outlaw's cabin near Moreau",
+    "steps": [
+      "From Chapter 2, go to the Outlaw's Cabin north of Moreau, Lummox County.",
+      "Go inside the cabin.",
+      "Search the fireplace for the pistol."
+    ]
+  },
+  "stash-barn-trunk": {
+    "title": "Revolver in a Bonanza barn",
+    "steps": [
+      "From Chapter 2, drive to the dead-end road in Bonanza, Lummox County.",
+      "Enter the old barn at its end through the side door.",
+      "Open the trunk of the car inside and take the revolver."
+    ]
+  },
+  "project-rumba": {
+    "title": "Puzzle mission at Big Pine black site",
+    "steps": [
+      "After President Russo's Bunkers, replay the new recording at the Big Pine black site.",
+      "Press the second vehicle bay button, save, then sit facing the lit monitor.",
+      "Answer every red phone. The reception clock flips between two building versions.",
+      "Bed numbers give the keypad code. The computer login is under Show item names and guides.",
+      "Pick the last computer option holding a pistol. Use Focus for one fatal shot.",
+      "Pick up the pistol before you leave the black site."
+    ]
+  },
+  "shirley": {
+    "title": "Errands for Jason's Key Lento neighbor",
+    "steps": [
+      "Play as Jason after Pipework and walk past Shirley's house in Key Lento.",
+      "Ask the clerk at Three Sheets Liquor for her order, then bring it back.",
+      "Wait about a day for her second call and run that errand too.",
+      "Finish both before the story mission Tourist Trap, or they're gone.",
+      "Last, ask the clerk about the noise out back. Bring ammo for the yard.",
+      "Talk to the middle caged bird, then loot the vent and back room."
+    ]
+  },
+  "sniper-of-la-perle": {
+    "title": "Poster hunt in La Perle and Crosstown",
+    "steps": [
+      "In La Perle, scan the poster on Aunt Zola's Soul Food corkboard with WAiNK.",
+      "Scan the ones on the Drip Drops counter and Twa Ponya Tattoo's door table.",
+      "After a Chapter 3 mission opens Jack of Hearts in Crosstown, go upstairs.",
+      "Scan the poster on the studio control room table, beside a fan.",
+      "Keep your own tally, since the game doesn't track them.",
+      "Open On Demand on the radio for the new playlist."
+    ]
+  },
+  "vault-radio": {
+    "title": "Poster in The Vault nightclub downtown",
+    "steps": [
+      "Go to The Vault nightclub in Downtown Vice City, near NINE1NINE.",
+      "Find a red poster with a gas mask, just inside the entrance.",
+      "Scan it with WAiNK. One poster is enough.",
+      "Check your radio list for the new station."
+    ]
+  },
+  "ghost-cat": {
+    "title": "Follow a black cat in Grayson",
+    "steps": [
+      "Play as Jason and go to Grayson's bait shop or bike shop.",
+      "Get near the black cat until it vanishes. Repeat once, sleeping if needed.",
+      "In the building northeast of the bait shop, scan the magazine under the table.",
+      "Follow the cat into the woods south of town. Light any unlit candle.",
+      "Scan the altar with WAiNK before you leave."
+    ]
+  },
+  "la-llorona": {
+    "title": "Night drive past Killtelligence Provisions",
+    "steps": [
+      "Go alone to the road just north of Killtelligence Provisions in Lummox County.",
+      "Arrive between 1 AM and 4 AM.",
+      "Drive slowly along the road until the car acts up.",
+      "After the scene, get out, use Call Out, then get back in."
+    ]
+  },
+  "clown-elevator": {
+    "title": "Late-night lift ride in Ocean Beach",
+    "steps": [
+      "Go to the Haymarket building in Ocean Beach, facing Starfish Island.",
+      "Arrive around midnight or later. Early evening doesn't work.",
+      "From reception, turn left. The broken lift has a red balloon.",
+      "Call the lift next to it, step in, and close the doors."
+    ]
+  },
+  "scared-shit": {
+    "title": "Storage unit in Crosstown, Vice City",
+    "steps": [
+      "In Chapter 3 or later, go to Big House Storage Inc in Crosstown.",
+      "Go alone and bring a parachute.",
+      "Take the lift up and find the shutter with a sticker by the keypad.",
+      "Crouch to lift the shutter, then drink from the cup under the camera sign.",
+      "Be ready to use the parachute. The jumpsuit is yours either way."
+    ]
+  },
+  "mario-caps": {
+    "title": "Cap hunt at the Moreau paper mill",
+    "steps": [
+      "Go to the Lawton Co. Paper Mill ruins by the river in south Moreau.",
+      "Use the bong near the tarp by the riverside wall.",
+      "Climb the old walls to the platform under the see-through block.",
+      "Jump into the block from below, or shoot it.",
+      "Pick up both caps from the ground nearby."
+    ]
+  },
+  "fountain-of-youth": {
+    "title": "Stone fountain in a Capri park",
+    "steps": [
+      "Go to the park southeast of central Capri.",
+      "Follow the curved path past the flowerbeds to the gazebo.",
+      "Use the Drink prompt at the stone fountain.",
+      "The boost fades. Come back a few in-game days later to drink again."
+    ]
+  },
+  "frampton-bunker": {
+    "title": "Locked bunker on Frampton Island",
+    "steps": [
+      "Take a boat or helicopter to the eastern Frampton Island, near Hyde Island.",
+      "Bring a flashlight. The stairs down are very dark.",
+      "Find the door in the grassy bank near the island's tip.",
+      "Enter the four-digit keypad code. It's under Show item names and guides.",
+      "Come back after finishing The Final Flush. The room below changes."
+    ]
+  },
+  "gentrifier": {
+    "title": "Backyard wrestling match in Hamlet",
+    "steps": [
+      "As Jason, go to the backyard ring in Hamlet, east of Boone Speedway.",
+      "Knock on the trailer door. If nobody answers, wait and knock again.",
+      "In the match, hit the counter prompts to reverse his holds.",
+      "Dodge when he dives off the top rope, or you lose.",
+      "Once he's down, climb a corner post and finish with a flying elbow.",
+      "Take the mask from the trailer and the card from the bleachers."
+    ]
+  },
+  "in-the-beginning": {
+    "title": "Rooftop bar drink in Ocean Beach",
+    "steps": [
+      "Go to the Ocean View Rooftop Bar in Ocean Beach.",
+      "Take the lift behind the poolside bar up to the roof.",
+      "Buy an Apple Martini at the bar.",
+      "Drink it next to the bar, facing the sea, for the trophy."
+    ]
+  },
+  "tall-grass": {
+    "title": "Cane field near Belville at night",
+    "steps": [
+      "Go to the cane fields just north of Belville, ideally as Lucia.",
+      "Arrive between 11 PM and 4 AM. Around 3:30 AM worked.",
+      "Park on the dirt farm track and leave the car there.",
+      "Turn the music down, take a flashlight, and walk into the cane.",
+      "Follow the sound you hear."
+    ]
+  },
+  "bottle-messages": {
+    "title": "Message bottles on the Shoeless Keys",
+    "steps": [
+      "Take a jet ski or small boat to Key Lento's north shore.",
+      "Find the first bottle there, then work west through the Shoeless Keys.",
+      "Check beaches and sandbars. Every bottle is on land, so no diving.",
+      "Examine each bottle to read it. There are six.",
+      "Read all six to get the completion notice."
+    ]
+  },
+  "collateral-passenger": {
+    "title": "Ride-along with a stranger in Vice City",
+    "steps": [
+      "As Jason, park his own car behind Yasmani's shop in Vice City.",
+      "Go inside for a few seconds, return, get in, and open your phone.",
+      "When a suited man gets in, do what he says, even red lights.",
+      "Don't attack him, and don't shoot first when you arrive.",
+      "Bring ammo. When a fight breaks out, clear the area.",
+      "Search the nearby building for loot, then lose the two-star wanted level."
+    ]
+  },
+  "alans-request": {
+    "title": "Stranded driver on the Key Lento highway",
+    "steps": [
+      "Drive slowly on Sunbelt Highway northeast of Billie's Key Lento Gift Shop.",
+      "When you hear a man on the phone by his car, offer a ride.",
+      "Of the two bars he names, go to La Medusa for the lead.",
+      "Follow it to the red truck by a raised white house on Dolphin Drive.",
+      "Find his wife inside without violence, then ask Alan for your pay.",
+      "Take the cocaine from the table and sell it at a fence."
+    ]
+  },
+  "gene-ride-home": {
+    "title": "Ride home for a naked man",
+    "steps": [
+      "Cruise Ocean Beach in the evening, in Chapter 3 or 4.",
+      "When a naked man runs up screaming, stop and agree to drive him home.",
+      "If cars try to run you off the road, shoot their tires.",
+      "At his house, choose Cover for Gene to get the watch."
+    ]
+  },
+  "injured-hunters": {
+    "title": "Injured hunters on a Grassrivers road",
+    "steps": [
+      "Drive the dirt roads in the Grassrivers marsh, south of Hamlet.",
+      "If the two hunters aren't there, leave and come back later.",
+      "Talk to them and agree to help. Don't take the rifle by force.",
+      "Follow the marker to their pickup and drive it back.",
+      "Put the injured hunter in and drive to the hospital emergency entrance."
+    ]
+  },
+  "hamlet-screams": {
+    "title": "Screams from a building near Hamlet",
+    "steps": [
+      "Drive the highway south of Hamlet and listen for screaming.",
+      "Follow it into the industrial storage building beside the road.",
+      "Search every room and open the weapon case for the shotgun.",
+      "Take the cash on the table and in the yellow toolbox."
+    ]
+  },
+  "drunk-jimmy": {
+    "title": "Late-night drunk at a Key Lento bar",
+    "steps": [
+      "Go to the bar southwest of Jason's house in Key Lento.",
+      "Arrive between 2 AM and 4 AM.",
+      "When the old sailor demands your money, choose Decline.",
+      "Pay the $5 he asks for and follow him to the pool.",
+      "When he stops to pee, pick up the speargun he sets down."
+    ]
+  },
+  "iguana-cull": {
+    "title": "Iguana shooting contest near Port Gellhorn",
+    "steps": [
+      "Go to the woods by the roadworks east of Port Gellhorn, after dark.",
+      "Bring at least $250 for the bet.",
+      "Follow the shouting and pick up the rifle on the barrel.",
+      "Finish the practice round, then accept the $250 bet.",
+      "Shoot more iguanas than your opponent before time runs out."
+    ]
+  },
+  "tractor-revenge": {
+    "title": "Swerving tractor near the Starlet Motel",
+    "steps": [
+      "Drive the road between the Starlet Motel and Frogswater in Kelly County.",
+      "Pull up by the swerving tractor and hold Up on the D-pad to shout.",
+      "Take over the tractor and trailer, and drive to the house he names.",
+      "Hold R1 (RB on Xbox) to spray each pink spot.",
+      "Leave when someone grabs a shotgun, then drop him somewhere quiet."
+    ]
+  },
+  "don-gone-pickups": {
+    "title": "Two pickups during the Don Gone mission",
+    "steps": [
+      "Play the Chapter 1 story mission Don Gone as Jason.",
+      "In Donnie's trailer, take the sunglasses from the bathroom shelf.",
+      "Open the red Blista's trunk for the bag and take the revolver inside.",
+      "Get both before the mission moves on. It can't be replayed."
+    ]
+  },
+  "day-release-sunglasses": {
+    "title": "Couple on the Day Release yacht",
+    "steps": [
+      "Play the Chapter 1 story mission Day Release as Lucia.",
+      "Before pushing on, go to the yacht's middle deck.",
+      "Talk to the couple by the stairs or railing for new sunglasses.",
+      "Do it the first time. Story missions can't be replayed."
+    ]
+  },
+  "gone-fishing-trailer": {
+    "title": "Cash in the Gone Fishing trailer",
+    "steps": [
+      "Play the opening mission Gone Fishing as Jason.",
+      "At the Kingfishers' camp, find the white and red trailer.",
+      "Search it for cash before you board the seaplane."
+    ]
+  },
+  "missing-link-pistol": {
+    "title": "Pistol at Sloppy Molly's, Watson Bay",
+    "steps": [
+      "Play the Chapter 3 story mission The Missing Link as Lucia.",
+      "At Sloppy Molly's in Watson Bay, win the first fight.",
+      "Go back into the photo room and pick the pistol up off the floor.",
+      "Don't leave that room without it. It's gone for good after."
+    ]
+  },
+  "safe-word-practice": {
+    "title": "Practice safe at Raul's compound",
+    "steps": [
+      "Play the Chapter 3 story mission Safe Word as Lucia.",
+      "At Raul's compound, say yes when Nicole offers safecracking practice.",
+      "Drill the safe, guide the cable, then hold the door open.",
+      "Take the gun and $1,500 inside. Don't end the practice early."
+    ]
+  },
+  "bricked-up-bag": {
+    "title": "Cash bag in the Bricked Up mission",
+    "steps": [
+      "Play the Chapter 3 story mission Bricked Up.",
+      "Search the very first room for a red bag.",
+      "Grab it before you leave. You can't go back for it."
+    ]
+  },
+  "vcia-lmg": {
+    "title": "Machine gun at the airport heist",
+    "steps": [
+      "Play the Chapter 4 heist VCIA Takedown at Vice City International Airport.",
+      "The game switches you to Jason for the last ground fight.",
+      "Find the machine gun lying on the ground and pick it up.",
+      "Grab it before you get in the getaway van."
+    ]
+  },
+  "kirk": {
+    "title": "Creature hunts from a Hamlet bar flyer",
+    "steps": [
+      "Go to Skeeter's bar in Hamlet or the Rusty Anchor in North Key Lento.",
+      "Read the handwritten flyer on the notice board to save the number.",
+      "Call the number. A meeting spot appears on your map.",
+      "Go at night. Sleep to skip time if it's still day.",
+      "Wait for texts for the next hunts. The last one opens in Chapter 2."
+    ]
+  },
+  "scarlet": {
+    "title": "Roadside stand on Grayson's main road",
+    "steps": [
+      "From Chapter 2, go to the main road through Grayson, Lummox County.",
+      "Look for a purple sign, a rainbow umbrella and a painted van.",
+      "Walk up and accept what's offered.",
+      "Wait a few in-game days for a text.",
+      "Go back alone when invited.",
+      "Take the few dollars in the tip jar if you like."
+    ]
+  },
+  "freddie": {
+    "title": "Break into a Lake Leonida compound",
+    "steps": [
+      "Go to the fenced compound on the north shore of Lake Leonida.",
+      "Get inside and reach the door in the middle, or try the intercom.",
+      "Leave and wait 2 to 4 in-game days for a text.",
+      "Bring armor and go back. Look up for a new way in.",
+      "At the end, leave for cash, or stay to get Freddie's Dubsta.",
+      "Register the Dubsta with Moses if you want to keep it."
+    ]
+  },
+  "final-flush": {
+    "title": "Scan a poster in public restrooms",
+    "steps": [
+      "Find the poster in a public restroom, like Nine1Nine's last stall in Vice City.",
+      "Scan its code with the WAiNK app, not the normal camera.",
+      "Reply to the text you get. A diner appears on your map.",
+      "Meet the contact at the diner. If he isn't there, come back at night.",
+      "If it won't start, try again after the next chapter."
+    ]
+  },
+  "kyle": {
+    "title": "Pilot job at a crop farm",
+    "steps": [
+      "In Chapter 2, go to the Starlet Motel in Port Gellhorn.",
+      "Read the hand-drawn flyer by the office door. A farm appears on your map.",
+      "Go to the farm and take the flying job.",
+      "Fly carefully. A bad crash can end the whole chain.",
+      "Wait for texts for the next jobs. The last one comes in Chapter 3.",
+      "Keep the strange fruit you get. Eat it for a short boost."
+    ]
+  },
+  "missing-persons": {
+    "title": "Missing persons poster at the Starlet Motel",
+    "steps": [
+      "In Chapter 2, examine the poster at the Starlet Motel reception, Port Gellhorn.",
+      "Go to the abandoned warehouse across from Moses's garage. Enter from the back.",
+      "Photograph what you find inside.",
+      "Follow the clues around town and report each find to the tip line.",
+      "Go back alone for Alvan's glasses, or with your partner for a relationship boost.",
+      "Finish before Chapter 3, or the story may get stuck."
+    ]
+  },
+  "alien-dreams": {
+    "title": "Abandoned car near Port Gellhorn at night",
+    "steps": [
+      "Go alone after 2 AM to the dirt roads northwest of the Starlet Motel.",
+      "Look for a car with flashing lights. If it's not there, try another night.",
+      "Follow the trail away from the car.",
+      "Keep sleeping as the same character until something odd happens.",
+      "Watch the dream closely. It shows where to go and gives you a code.",
+      "Go there as that same character. Only they get the boosts."
+    ]
+  },
+  "satan": {
+    "title": "Night party in a Port Gellhorn garage",
+    "steps": [
+      "Go to Gellhorn Avenue near Draper Bay, north Port Gellhorn, around midnight.",
+      "Save first, go alone and bring plenty of ammo.",
+      "Find the open garage lit red. If it's shut, try another night.",
+      "Be friendly and say yes to what you're offered.",
+      "Before you leave, pick up everything that drops."
+    ]
+  },
+  "manhunt": {
+    "title": "Explore Hyde Island alone",
+    "steps": [
+      "Take a boat from the Moreau River docks to Hyde Island, north Lummox County.",
+      "Go as one character. It won't start if you're together.",
+      "Walk around the island until something happens.",
+      "Check every lit area for supplies.",
+      "Take the sniper rifle and anything else good before you leave."
+    ]
+  },
+  "mushroom": {
+    "title": "Mystery package at a Lake Tallaloko camp",
+    "steps": [
+      "Go to the construction camp on Lake Tallaloko, north of Millport.",
+      "Find the middle one of three open shipping containers.",
+      "Open the package on the workbench as the character you want boosted.",
+      "If the corridors keep looping, look for something on the walls to pull.",
+      "Don't choose Give Up, or you lose the reward."
+    ]
+  },
+  "papa-audacity": {
+    "title": "Mission chain at the Ocean Beach park",
+    "steps": [
+      "In Chapter 3, go to the park at the south end of Ocean Beach.",
+      "Or check the notice board by the Bayside apartment exit.",
+      "Talk to the man in the white jumpsuit and agree to help.",
+      "Play every mission as the same character.",
+      "Keep the DacityCoin you're paid along the way.",
+      "In the last mission, sell it before the final jump, or lose the payout."
+    ]
+  },
+  "dodos": {
+    "title": "Help activists at a freeway protest",
+    "steps": [
+      "In Chapter 3, go to the protest tent south of Vice City International Airport.",
+      "Give the megaphone man your details, then wait about a day for a text.",
+      "After the rent job for Brian and Mandy, sleep a day.",
+      "Then go to the purple question mark at the Oceanarium on Catalan Key.",
+      "Do both routes in any order to unlock more missions.",
+      "Play the last mission as Lucia. The pay arrives a while later."
+    ]
+  },
+  "no-paws": {
+    "title": "Help someone in costume escape police",
+    "steps": [
+      "In Chapter 3, drive around Miramar Drive, Crosstown, from 9 PM to 4 AM.",
+      "Look for police surrounding someone in a costume. Try different nights, or Bayside.",
+      "Stop right away and offer a ride. Waiting or leaving loses it for good.",
+      "Lose your wanted level before driving where they ask.",
+      "At the end, pick the unique SMG or the cash."
+    ]
+  },
+  "russo-bunkers": {
+    "title": "Veteran at a downtown Vice City memorial",
+    "steps": [
+      "In Chapter 3, go to the Friends of Freedom memorial on Catalan Boulevard.",
+      "Talk to the veteran and ask what really happened.",
+      "Go to his apartment in Little Cuba.",
+      "Study everything on the walls and play the recording. Write down numbers and dates.",
+      "Use those numbers to open doors. Each place gives you the next code.",
+      "Take both weapons. The vehicle stays at the bunker for later."
+    ]
+  },
+  "crab-outpost": {
+    "title": "Abandoned research outpost in Gullet Marsh",
+    "steps": [
+      "As Jason, take a boat to the research outpost in Gullet Marsh, Pelican Valley.",
+      "Turn the power on first. Look outside the main building.",
+      "Find the computer password carved somewhere in the scientist's room.",
+      "Read the computer notes. The safe code is simple math on a number there.",
+      "Be ready to fight when you step away from the computer.",
+      "Open the safe for the next code, then follow the path to the water."
+    ]
+  },
+  "cool-dog": {
+    "title": "Swim far out to sea",
+    "steps": [
+      "Go to the coast of the Keys, such as Gambit Bay.",
+      "Swim far out, away from land and boats, until you hear barking and music.",
+      "Accept the lift and stay on. Getting off early drops you at shore.",
+      "Play with the dog on the island.",
+      "If nothing turns up, pet it near the holes by the upside-down boat.",
+      "Grab the sunglasses from the box near the overturned boat."
+    ]
+  },
+  "tenebrae-lux": {
+    "title": "Secret ending in Jason's video game",
+    "steps": [
+      "As Jason, play the game on the console under his TV in Key Lento.",
+      "Beat the game normally first to unlock the rest.",
+      "Collect every notebook page. Some are behind sliding-tile puzzles.",
+      "Write the codes down on paper. They change in every save.",
+      "Play it in Chapter 1 or 3. It's locked during Chapter 2."
+    ]
+  },
+  "egg-tower": {
+    "title": "Climb the tall radio tower near Hamlet",
+    "steps": [
+      "Go to the tallest red-and-white radio tower north of Hamlet, west of Southside.",
+      "Climb all the way to the top. It takes about 6 to 7 minutes.",
+      "Pick up the egg from the nest at the top.",
+      "Throw it as hard as you can, with the power gauge full.",
+      "Watch the secret scene. You can BASE jump off the top afterward."
+    ]
+  },
+  "ghost-ship": {
+    "title": "Night visit to St. Lucia Lighthouse",
+    "steps": [
+      "At night, go to St. Lucia Lighthouse on Little Hardin Island, Leonard County.",
+      "Climb to the top and look out to sea. Binoculars help.",
+      "Pick up the photo at the bottom of the stairs and flip it over.",
+      "Read the log in the old house nearby. It says when and where.",
+      "Take the scuba gear from the boat at the island's dock and dive.",
+      "Before dawn, climb the lighthouse one last time."
+    ]
+  },
+  "tallaloko-room": {
+    "title": "Hidden room in a Lake Tallaloko cabin",
+    "steps": [
+      "Go to the Monument of Leonidan Supremacy, north of Port Gellhorn.",
+      "Scan the carved symbols with WAiNK. The same symbol is at three other landmarks.",
+      "Get free scuba gear from the boat outside a shop in Key Lento.",
+      "Read the emails on the underwater computer and in a Watson Bay store office.",
+      "Get one digit from each landmark. You need all four.",
+      "Sneak into the guarded Lake Tallaloko cabin. Enter the digits on the upstairs door."
+    ]
+  },
+  "doms-charger": {
+    "title": "Rusty muscle car in Grayson",
+    "steps": [
+      "Go behind Sid Thompson's wooden house in Grayson, by the San Malo Bay railway.",
+      "Get in and drive off. You don't need a key cloner.",
+      "Finish the Chapter 2 mission with Moses to open registration.",
+      "Register the car with Moses at Watkins Auto Parts, Port Gellhorn, to keep it.",
+      "Fix it up at the Grayson Pay 'n' Spray if you want."
+    ]
+  },
+  "brians-penumbra": {
+    "title": "Green tuner in a Vespucci Island garage",
+    "steps": [
+      "Go to a villa garage on Vespucci Island, Rialto Islands. Try near Neptune Circle.",
+      "Go in through the side door on the west side.",
+      "Disable the alarm panel, then hotwire the car.",
+      "Make sure you have a free garage slot.",
+      "Register it with Moses to keep it."
+    ]
+  },
+  "vanessas-growler": {
+    "title": "Pink sports car in La Perle garage",
+    "steps": [
+      "In Chapter 3, find Vanessa's laptop in her room.",
+      "Guess the password from the pet photo, drawing and notepad year in the room.",
+      "Read the laptop messages to find the garage code.",
+      "Go to the garage on Del Rio Boulevard, La Perle, beside Auntie's Place.",
+      "Enter the code on the keypad with the pink bow.",
+      "Register the car with Moses. Do it all before Chapter 3 ends."
+    ]
+  },
+  "marbelle": {
+    "title": "Abandoned Marbelle Hotel in Crosstown",
+    "steps": [
+      "In Chapter 3, go to the Marbelle Hotel in south Crosstown, near Nine1Nine.",
+      "Go upstairs and keep climbing to the roof. Nothing will attack you.",
+      "Find the note with something circled on it.",
+      "Take the number on the note to the safe on the ground floor.",
+      "Open it for cash and a luxury watch."
+    ]
+  },
+  "guardian": {
+    "title": "Safe in a Little Cuba shipping yard",
+    "steps": [
+      "In Chapter 3, go to the Balsero facility in Vice City.",
+      "Find the note and read the number next to the word Botas.",
+      "Go to the back office of the Saber Shipping Yard in Little Cuba.",
+      "Open the safe with that number and take the Guardian ES18 pistol."
+    ]
+  },
+  "portal-2002": {
+    "title": "Radio tower puzzle chain in Key Lento",
+    "steps": [
+      "In Chapter 3, go as Jason to the Badger R&D radio tower, Key Lento.",
+      "Pull the lever by the door. Press the TV button until a club shows.",
+      "Visit the power substations in order. Use the one marked with pink tape.",
+      "Write down each letter. Together they spell a sentence.",
+      "Don't fast travel, switch characters or press a wrong button. That resets progress.",
+      "Go where the last text says, between 7 PM and 6 AM. Expect guards."
+    ]
+  },
+  "capri-cops": {
+    "title": "Get arrested by Capri police",
+    "steps": [
+      "In Chapter 3, go to the Beacon Circle pavilion in central Capri.",
+      "Get 1 or 2 wanted stars and let the Capri police arrest you.",
+      "If regular police arrest you instead, let things calm down and try again.",
+      "Another way: bump the gold street performer and talk to the officers after.",
+      "Then commit a small offence and surrender.",
+      "Once free, take the shotgun from the police car's trunk before leaving."
+    ]
+  },
+  "pentagram": {
+    "title": "Altar ritual in a Capri warehouse",
+    "steps": [
+      "Go to the abandoned warehouse on northwest Tortoise Lake, west of Top Fun Drones.",
+      "Read the open book on the altar. It tells you what to bring.",
+      "Bring that item and place it where the drawing shows.",
+      "If the candles don't light, move it a little.",
+      "Go upstairs when your partner calls.",
+      "Use fire, not bullets, for what comes next. There's some in the warehouse."
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+---
+import Icon from "./Icon.astro";
+import { sourceLinks } from "../data/catalog";
+import { upgradeGuides } from "../data/upgrades";
+
+type Props = { kind: "vehicle" | "weapon"; many: string };
+
+const { kind, many } = Astro.props;
+const found = upgradeGuides.find((section) => section.kind === kind);
+---
+
+{
+  found && (
+    <details class="legend-more upgrade-guide" id="upgrade-guide">
+      <summary>
+        <Icon name="wrench" />
+        <span>How upgrading {many} works</span>
+        <Icon name="chevron" />
+      </summary>
+      <div class="legend-rules">
+        {found.guide.steps.length > 0 && (
+          <section>
+            <h3>Steps</h3>
+            <ol class="steps fold-steps">
+              {found.guide.steps.map((step) => (
+                <li>{step}</li>
+              ))}
+            </ol>
+          </section>
+        )}
+        {found.guide.where.length > 0 && (
+          <section>
+            <h3>Where</h3>
+            <dl class="fold-facts">
+              {found.guide.where.map((shop) => (
+                <div>
+                  <dt>{shop.name}</dt>
+                  <dd>{[shop.location, shop.unlocks].filter(Boolean).join(". ")}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        )}
+        {found.guide.parts.rows.length > 0 && (
+          <section>
+            <h3>Parts</h3>
+            <div class="parts-scroll">
+              <table class="parts">
+                <thead>
+                  <tr>
+                    {found.guide.parts.columns.map((column) => (
+                      <th scope="col">{column}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {found.guide.parts.rows.map((cells) => (
+                    <tr>
+                      {cells.map((cell, index) => (index === 0 ? <th scope="row">{cell}</th> : <td>{cell}</td>))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        )}
+        {found.guide.tips.length > 0 && (
+          <section>
+            <h3>Tips</h3>
+            <ul class="fold-list">
+              {found.guide.tips.map((tip) => (
+                <li>{tip}</li>
+              ))}
+            </ul>
+          </section>
+        )}
+        {found.guide.sources.length > 0 && (
+          <section>
+            <h3>Guides</h3>
+            <ul class="sources">
+              {sourceLinks(found.guide.sources).map((source) => (
+                <li>
+                  <a href={source.url} rel="noopener" target="_blank">
+                    {source.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+      </div>
+    </details>
+  )
+}

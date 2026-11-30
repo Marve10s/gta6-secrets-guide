@@ -1,0 +1,64 @@
+---
+import IconSprite from "../components/IconSprite.astro";
+import LetteringSprite from "../components/LetteringSprite.astro";
+import SiteNav from "../components/SiteNav.astro";
+import { siteTitle, type Section } from "../data/catalog";
+import "../styles/global.css";
+import "../styles/items.css";
+import "../styles/maps.css";
+
+type Props = {
+  title: string | null;
+  description: string;
+  section: Section;
+  phrases: string[];
+  unlock?: { chapter: number; title: string };
+};
+
+const { title, description, section, phrases, unlock } = Astro.props;
+const fullTitle = (text: string | null) => (text ? `${text} | ${siteTitle}` : siteTitle);
+---
+
+<!doctype html>
+<html
+  lang="en"
+  data-unlock-title={unlock && fullTitle(unlock.title)}
+  data-unlock-title-chapter={unlock?.chapter}
+>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle(title)}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#1b0b2e" />
+    <script is:inline>
+      document.documentElement.classList.add("has-guide");
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,400..900;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <LetteringSprite phrases={[siteTitle, ...phrases]} />
+    <IconSprite />
+    <SiteNav section={section} />
+    <slot />
+    <footer class="foot">
+      <p>Unofficial fan guide. Not made by or affiliated with Rockstar Games. Progress is saved in this browser only.</p>
+      <p>
+        Screenshots, artwork, the map of Leonida and the Grand Theft Auto VI logo © Rockstar Games. Title
+        lettering drawn with Pricedown by Typodermic Fonts. <a href="/images/CREDITS.md">Image and font credits</a>
+      </p>
+    </footer>
+    <script>
+      import { startGuide } from "../scripts/guide";
+      import { startMaps } from "../scripts/maps";
+      startGuide();
+      startMaps();
+    </script>
+  </body>
+</html>

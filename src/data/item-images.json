@@ -1,0 +1,1881 @@
+{
+  "Hellspawn Comshot 12": {
+    "src": "/images/items/hellspawn-comshot-12.webp",
+    "alt": "A red-finished folding-stock pump shotgun on a plain lavender wall.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/hellspawn-comshot-12"
+  },
+  "Island Poacher FF-50": {
+    "src": "/images/items/island-poacher-ff-50.webp",
+    "alt": "A camouflage-painted heavy rifle with a scope and drum magazine.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/island-poacher-ff-50"
+  },
+  "Furry DW-9": {
+    "src": "/images/items/furry-dw-9.webp",
+    "alt": "A compact SMG with a colourful anime-style paint job and a red-dot sight.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/furry-dw-9"
+  },
+  "Russo's 1922 Pistol": {
+    "src": "/images/items/russos-1922-pistol.webp",
+    "alt": "A blued 1911-style pistol with brown checkered grips.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/russos-1992"
+  },
+  "Cold War 556 Assault Rifle": {
+    "src": "/images/items/cold-war-556-assault-rifle.webp",
+    "alt": "A black rifle with a brown stock, carry handle and scope.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/cold-war-556"
+  },
+  "Crabshack VF5": {
+    "src": "/images/items/crabshack-vf5.webp",
+    "alt": "A submachine gun splattered with blood and yellow hazard stripes.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/crabshack-vf5"
+  },
+  "Cursed Knife": {
+    "src": "/images/items/cursed-knife.webp",
+    "alt": "A knife with a green crystal-like blade and a wooden handle inlaid with gold.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/cursed-knife"
+  },
+  "Tallaloko Knife": {
+    "src": "/images/items/tallaloko-knife.webp",
+    "alt": "A knife with a dark blue blade and an ornate gold handle.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/tallaloko-knife"
+  },
+  "Guardian ES18": {
+    "src": "/images/items/guardian-es18.webp",
+    "alt": "A silver and gold machine pistol with cream grips and a long magazine.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/the-guardian-es18"
+  },
+  "CPD Moreland 850": {
+    "src": "/images/items/cpd-moreland-850.webp",
+    "alt": "A white police pump shotgun with a red-dot sight.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/cpd-moreland-850"
+  },
+  "Freddie's Dubsta": {
+    "src": "/images/items/freddies-dubsta.webp",
+    "alt": "A tan and gold boxy luxury SUV on a plain studio floor.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/freddies-dubsta"
+  },
+  "AudaCity Sandking": {
+    "src": "/images/items/audacity-sandking.webp",
+    "alt": "A purple and pink pickup truck with AudaCity livery.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/audacity-sandking"
+  },
+  "Hauners Ridgway tank": {
+    "src": "/images/items/hauners-ridgway-tank.webp",
+    "alt": "A tan four-wheeled armoured vehicle with a turret cannon and machine gun.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/ridgway"
+  },
+  "Bravado DriveShaft Gauntlet": {
+    "src": "/images/items/bravado-driveshaft-gauntlet.webp",
+    "alt": "A rusty blue muscle car with a yellow stripe and a blower on the hood.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/driveshaft-gauntlet"
+  },
+  "Maibatsu Penumbra FF": {
+    "src": "/images/items/maibatsu-penumbra-ff.webp",
+    "alt": "A green and blue coupe with a black hood graphic, parked in a garage.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/penumbra-paul-walker-tribute"
+  },
+  "Pfister Growler (pink)": {
+    "src": "/images/items/pfister-growler-pink.webp",
+    "alt": "A pastel pink sports coupe on a plain studio floor.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/vanessas-growler"
+  },
+  "Western Malibu Zombie Bobber": {
+    "src": "/images/items/western-malibu-zombie-bobber.webp",
+    "alt": "A chrome bobber motorcycle with a blue star-spangled tank.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/malibu-zombie-bobber"
+  },
+  "Jet ski": {
+    "src": "/images/items/jet-ski.webp",
+    "alt": "A white and teal jet ski floating on open water.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/seashark"
+  },
+  "Lure Predator L35P": {
+    "src": "/images/items/lure-predator-l35p.webp",
+    "alt": "A white and red open fishing boat with two outboard motors and blue seats on calm blue water.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/vehicles/gta-6/lure-predator-l35p"
+  },
+  "Knife": {
+    "src": "/images/items/hawk-and-little-knife.webp",
+    "alt": "A fixed-blade knife with a green handle and a plain steel blade on a lavender wall.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/knife"
+  },
+  "Little Friend W-10": {
+    "src": "/images/items/little-friend-w-10.webp",
+    "alt": "A black machine pistol with a long suppressor and extended magazine on a lavender wall.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/little-friend-w-10"
+  },
+  "Conspiracist Type 9": {
+    "src": "/images/items/conspiracist-type-9.webp",
+    "alt": "A blue SMG painted with clouds and a bird on the grip, with a red magazine labelled Explosives.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/conspiracist-type-9"
+  },
+  "Hauners H-AT Launcher": {
+    "src": "/images/items/hauners-h-at-launcher.webp",
+    "alt": "An olive-green disposable rocket launcher tube on a black background.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/rpg-rocket-launcher"
+  },
+  "Scrapper VF5C": {
+    "src": "/images/items/scrapper-vf5c.webp",
+    "alt": "A compact olive SMS with yellow scribbles, a carry handle and a suppressor.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/scrapper-vf5c"
+  },
+  "Vapid Firebug Dominator": {
+    "src": "/images/items/vapid-firebug-dominator.webp",
+    "alt": "A red muscle car with black bonnet stripes and a large supercharger poking through the bonnet.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/firebug-dominator"
+  },
+  "Throttler Verro": {
+    "src": "/images/items/throttler-verro.webp",
+    "alt": "A short pump shotgun with a flame-painted receiver and a brown stock.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/throttler-verro"
+  },
+  "Ride Free H&L .38": {
+    "src": "/images/items/ride-free-hl-38.webp",
+    "alt": "A dark revolver with a textured barrel and black checkered grips.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/ride-free-h-l-38"
+  },
+  "LCC Monarch Avarus": {
+    "src": "/images/items/lcc-monarch-avarus.webp",
+    "alt": "A purple and white custom chopper motorcycle with flame graphics.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/monarch-avarus"
+  },
+  "La Polilla Negra VF-G1": {
+    "src": "/images/items/la-polilla-negra-vf-g1.webp",
+    "alt": "A folding-stock carbine with a gold receiver, gold magazine and gold suppressor.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/la-polilla-negra-vf-g1"
+  },
+  "San4San KZ-59": {
+    "src": "/images/items/san4san-kz-59.webp",
+    "alt": "A black and red patterned AK-style rifle with a red-dot sight and a folding stock.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/san4san-kz-59"
+  },
+  "Guardia Brothers FRA": {
+    "src": "/images/items/guardia-brothers-fra.webp",
+    "alt": "A battle rifle with a gold receiver, wooden handguard and a Cuban-flag eagle on the magazine.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/guardia-brothers-fra"
+  },
+  "GRX 556": {
+    "src": "/images/items/grx-556.webp",
+    "alt": "A green camouflage AR-style rifle with a large optic and a vertical foregrip.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/grx-556"
+  },
+  "Black Eagle Import Kalinga .50": {
+    "src": "/images/items/black-eagle-import-kalinga-50.webp",
+    "alt": "A silver pistol with red grips, a red-dot sight and a gold-coloured chamber window.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/black-eagle-import-kalinga"
+  },
+  "Black Eagle Import M306 TMR": {
+    "src": "/images/items/black-eagle-import-m306-tmr.webp",
+    "alt": "A black marksman rifle with a suppressor, a gold-ringed scope and a folding stock.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/black-eagle-import-m306-tmr"
+  },
+  "Cockroach Xtreme 556": {
+    "src": "/images/items/cockroach-xtreme-556.webp",
+    "alt": "A blue camouflage AR-style rifle with an orange red-dot sight and a gold barrel.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/cockroach-xtreme-556"
+  },
+  "Deever Tech GLR40": {
+    "src": "/images/items/deever-tech-glr40.webp",
+    "alt": "A tan revolving grenade launcher with a folding stock and a black foregrip.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/weapons/gta-6/grenade-launcher"
+  },
+  "Couch Potato Mustang .357": {
+    "src": "/images/items/couch-potato-mustang-357.webp",
+    "alt": "A short-barrel revolver with white tape wrapped around the grip.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/couch-potato-mustang-357"
+  },
+  "Assassin Nipper .38": {
+    "src": "/images/items/assassin-nipper-38.webp",
+    "alt": "A small blued pistol with brown grips and a long suppressor.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/assassin-nipper-38"
+  },
+  "Smuggler Gorse 425": {
+    "src": "/images/items/smuggler-gorse-425.webp",
+    "alt": "A dark green pump shotgun with a pistol grip and a red emblem on the receiver.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/smuggler-gorse-425"
+  },
+  "Drug Mule KZ-59": {
+    "src": "/images/items/drug-mule-kz-59.webp",
+    "alt": "A worn AK-style rifle with a folding stock and brown grip.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/drug-mule-kz-59"
+  },
+  "Turnt Nipper .38": {
+    "src": "/images/items/turnt-nipper-38.webp",
+    "alt": "A compact pistol with a yellow and pink graffiti paint job and a red-dot sight.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/turnt-nipper-38"
+  },
+  "Shrewsbury SM-69": {
+    "src": "/images/items/shrewsbury-sm-69.webp",
+    "alt": "A grey bolt-action rifle with a scope on a black background.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/sm-69"
+  },
+  "Gun Nut SMS-01": {
+    "src": "/images/items/gun-nut-sms-01.webp",
+    "alt": "A bolt-action sniper rifle with flame-pattern paint, red scope rings and the word American.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/gun-nut-sms-01"
+  },
+  "Kingfishers Laird 350": {
+    "src": "/images/items/kingfishers-laird-350.webp",
+    "alt": "A bolt-action hunting rifle with a speckled grey-blue stock and an orange butt pad.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/kingfishers-laird-350"
+  },
+  "Cruel Huntsman's SM-69": {
+    "src": "/images/items/cruel-huntsmans-sm-69.webp",
+    "alt": "A bolt-action rifle with a laminated wood stock and a scope.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/cruel-huntsmans-sm-69"
+  },
+  "Swamp Bait Akulus": {
+    "src": "/images/items/swamp-bait-akulus.webp",
+    "alt": "A long-barrel revolver with green marbled grips and the word Scorpio on the barrel.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/swamp-bait-akulus"
+  },
+  "Kingfishers W-22": {
+    "src": "/images/items/kingfishers-w-22.webp",
+    "alt": "A semi-auto carbine with a camo-wrapped wooden stock, red dot sight and a suppressor.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/kingfishers-w-22"
+  },
+  "Hostile Super400": {
+    "src": "/images/items/hostile-super400.webp",
+    "alt": "A blue combat shotgun with graffiti paint, a scope and a folding pistol-grip stock.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/hostile-super400"
+  },
+  "Chronic Vatra": {
+    "src": "/images/items/chronic-vatra.webp",
+    "alt": "A black SMG with a skeleton-hand stock, green accents and a magazine labelled Wasted.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/chronic-vatra"
+  },
+  "La Polilla Negra KZ-59": {
+    "src": "/images/items/la-polilla-negra-kz-59.webp",
+    "alt": "A gold-plated engraved AK-style rifle with a black stock.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/la-polilla-negra-kz-59"
+  },
+  "PTT Youngin$ K17": {
+    "src": "/images/items/ptt-youngin-k17.webp",
+    "alt": "A pistol with an orange slide and a colourful graffiti-covered frame and extended cyan magazine.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/ptt-youngin-k17"
+  },
+  "San4San K17": {
+    "src": "/images/items/san4san-k17.webp",
+    "alt": "A pistol with a blue and yellow camouflage finish, a red-dot sight and an extended magazine.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/san4san-k17"
+  },
+  "Chromium W-10": {
+    "src": "/images/items/chromium-w-10.webp",
+    "alt": "A white machine pistol with a long white suppressor.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/chromium-w-10"
+  },
+  "Kingpin Heathen": {
+    "src": "/images/items/kingpin-heathen.webp",
+    "alt": "A bullpup rifle with a silver and gold perforated frame and a carry handle.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/kingpin-heathen"
+  },
+  "Final Chapter KVGA-12": {
+    "src": "/images/items/final-chapter-kvga-12.webp",
+    "alt": "An AK-style rifle with an engraved wooden stock, a dragon-pattern magazine and a muzzle brake.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/final-chapter-kvga-12"
+  },
+  "Final Chapter Shortstraw": {
+    "src": "/images/items/final-chapter-shortstraw.webp",
+    "alt": "A sawed-off over-under shotgun with a red wooden stock and engraved receiver.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/final-chapter-shortstraw"
+  },
+  "Redneck W-22": {
+    "src": "/images/items/redneck-w-22.webp",
+    "alt": "A semi-auto carbine with a camo-wrapped stock, a red-dot sight and a curved magazine.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/redneck-w-22"
+  },
+  "Martha's 1922 Pistol": {
+    "src": "/images/items/marthas-1922-pistol.webp",
+    "alt": "A worn 1911-style pistol with brown grips carved with a heart.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/marthas-1992"
+  },
+  "Lyle's H&L .38": {
+    "src": "/images/items/lyles-hl-38.webp",
+    "alt": "A snub-nose revolver with wooden grips and scratched-in initials.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/lyles-h-l-38"
+  },
+  "Brainwasher 1922": {
+    "src": "/images/items/brainwasher-1922.webp",
+    "alt": "A 1911-style pistol with a pink swirl pattern and green checkered grips.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/weapons/brainwasher-1992"
+  },
+  "Nancy's Crawler": {
+    "src": "/images/items/ride-nancys-crawler.webp",
+    "alt": "A white retro off-roader.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/nancys-crawler",
+    "basis": "variant"
+  },
+  "Declasse Ghosts Exposed Parkland": {
+    "src": "/images/items/ride-declasse-ghosts-exposed-parkland.webp",
+    "alt": "A turquoise-and-black station wagon.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/ghosts-exposed-parkland",
+    "basis": "variant"
+  },
+  "Bravado Banshee (Capital Offense showroom)": {
+    "src": "/images/items/ride-bravado-banshee-capital-offense-showroom.webp",
+    "alt": "Bravado Banshee in its standard paint, shown as the closest in-game render.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/banshee",
+    "basis": "base model"
+  },
+  "Invetero Spiderweb Coquette": {
+    "src": "/images/items/ride-invetero-spiderweb-coquette.webp",
+    "alt": "A sports car with a spiderweb paint job.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/spiderweb-coquette",
+    "basis": "variant"
+  },
+  "Classique Emancipator Stallion": {
+    "src": "/images/items/ride-classique-emancipator-stallion.webp",
+    "alt": "A blue classic muscle car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/emancipator-stallion",
+    "basis": "variant"
+  },
+  "Declasse Cousin Carlo's Akane": {
+    "src": "/images/items/ride-declasse-cousin-carlos-akane.webp",
+    "alt": "A custom-painted family car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/cousin-carlos-akane",
+    "basis": "variant"
+  },
+  "Schyster Flower Child Woodland": {
+    "src": "/images/items/ride-schyster-flower-child-woodland.webp",
+    "alt": "A flower-power wagon.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/flower-child-woodland",
+    "basis": "variant"
+  },
+  "Vapid Shrimp and Save Shifter": {
+    "src": "/images/items/ride-vapid-shrimp-and-save-shifter.webp",
+    "alt": "A van with a shrimp-shack look.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/shrimp-and-save-shifter",
+    "basis": "variant"
+  },
+  "Seashark Revolutionary Azure": {
+    "src": "/images/items/ride-seashark-revolutionary-azure.webp",
+    "alt": "A bright blue jet ski.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/revolutionary-azure",
+    "basis": "variant"
+  },
+  "Nagasaki Rudolph Tao": {
+    "src": "/images/items/ride-nagasaki-rudolph-tao.webp",
+    "alt": "A small sports car with a festive look.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/rudolph-tao",
+    "basis": "variant"
+  },
+  "Shitzu Street Art Squalo": {
+    "src": "/images/items/ride-shitzu-street-art-squalo.webp",
+    "alt": "A boat covered in street art.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/street-art-squalo",
+    "basis": "variant"
+  },
+  "Imponte Turbo Ruiner": {
+    "src": "/images/items/ride-imponte-turbo-ruiner.webp",
+    "alt": "A turbocharged muscle car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/turbo-ruiner",
+    "basis": "variant"
+  },
+  "Bravado Tropic Dawn Youga": {
+    "src": "/images/items/ride-bravado-tropic-dawn-youga.webp",
+    "alt": "A tropical-looking van.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/tropic-dawn-youga",
+    "basis": "variant"
+  },
+  "Vapid DriveShaft Hustler": {
+    "src": "/images/items/ride-vapid-driveshaft-hustler.webp",
+    "alt": "A race-numbered muscle car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/driveshaft-hustler",
+    "basis": "variant"
+  },
+  "Declasse Twinstripe Vigero": {
+    "src": "/images/items/ride-declasse-twinstripe-vigero.webp",
+    "alt": "A two-stripe muscle car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/twinstripe-vigero",
+    "basis": "variant"
+  },
+  "Lure Predator Rainbow Ripple L20S": {
+    "src": "/images/items/ride-lure-predator-rainbow-ripple-l20s.webp",
+    "alt": "A rainbow-painted speedboat.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/rainbow-ripple-l20s",
+    "basis": "variant"
+  },
+  "Airgator Dr Sheehan's Airboat": {
+    "src": "/images/items/ride-airgator-dr-sheehans-airboat.webp",
+    "alt": "A swamp airboat.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/dr-sheehans-airboat",
+    "basis": "variant"
+  },
+  "Seashark Westbound Azure": {
+    "src": "/images/items/ride-seashark-westbound-azure.webp",
+    "alt": "A jet ski parked near its owner.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/westbound-azure",
+    "basis": "variant"
+  },
+  "Lure Predator Cold Case L35P": {
+    "src": "/images/items/ride-lure-predator-cold-case-l35p.webp",
+    "alt": "A pale cold-looking speedboat.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/cold-case-l35p",
+    "basis": "variant"
+  },
+  "Vapid Rocket Slamvan": {
+    "src": "/images/items/ride-vapid-rocket-slamvan.webp",
+    "alt": "A rocket-themed lowrider truck.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/rocket-slamvan",
+    "basis": "variant"
+  },
+  "Osprey DriveShaft Journey": {
+    "src": "/images/items/ride-osprey-driveshaft-journey.webp",
+    "alt": "A camper van.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/driveshaft-journey",
+    "basis": "variant"
+  },
+  "Canis Black Moth Kamacho": {
+    "src": "/images/items/ride-canis-black-moth-kamacho.webp",
+    "alt": "A black SUV with a moth on it.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/black-moth-kamacho",
+    "basis": "variant"
+  },
+  "Nagasaki Azalea Street Blazer": {
+    "src": "/images/items/ride-nagasaki-azalea-street-blazer.webp",
+    "alt": "A bright all-terrain quad.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/azalea-street-blazer",
+    "basis": "variant"
+  },
+  "Osprey Erotic Journey": {
+    "src": "/images/items/ride-osprey-erotic-journey.webp",
+    "alt": "A camper van.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/erotic-journey",
+    "basis": "variant"
+  },
+  "Bravado King of Swing Youga": {
+    "src": "/images/items/ride-bravado-king-of-swing-youga.webp",
+    "alt": "A wild-looking van.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/king-of-swing-youga",
+    "basis": "variant"
+  },
+  "Declasse Mountain Yosemite": {
+    "src": "/images/items/ride-declasse-mountain-yosemite.webp",
+    "alt": "A mountain-themed pickup.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/mountain-yosemite",
+    "basis": "variant"
+  },
+  "Brute Cherry Popper Boxville": {
+    "src": "/images/items/ride-brute-cherry-popper-boxville.webp",
+    "alt": "A cherry-red box truck.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/cherry-popper-boxville",
+    "basis": "variant"
+  },
+  "Western Magma Cliffhanger": {
+    "src": "/images/items/ride-western-magma-cliffhanger.webp",
+    "alt": "A fiery chopper.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/magma-cliffhanger",
+    "basis": "variant"
+  },
+  "Imponte Soaring Phoenix": {
+    "src": "/images/items/ride-imponte-soaring-phoenix.webp",
+    "alt": "A muscle car with a bird on it.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/soaring-phoenix",
+    "basis": "variant"
+  },
+  "Vapid Venomous Marshall": {
+    "src": "/images/items/ride-vapid-venomous-marshall.webp",
+    "alt": "A venom-green monster truck.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/venomous-marshall",
+    "basis": "variant"
+  },
+  "BF Blood Moon Bandito": {
+    "src": "/images/items/ride-bf-blood-moon-bandito.webp",
+    "alt": "A blood-red off-road buggy.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/blood-moon-bandito",
+    "basis": "variant"
+  },
+  "Bravado DriveShaft Banshee": {
+    "src": "/images/items/ride-bravado-driveshaft-banshee.webp",
+    "alt": "A sports car in famous racing colours.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/driveshaft-banshee",
+    "basis": "variant"
+  },
+  "LCC Midnight Sun Avarus": {
+    "src": "/images/items/ride-lcc-midnight-sun-avarus.webp",
+    "alt": "A midnight-black motorcycle.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/midnight-sun-avarus",
+    "basis": "variant"
+  },
+  "Tuff Immortal BMX": {
+    "src": "/images/items/ride-tuff-immortal-bmx.webp",
+    "alt": "A BMX bike.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/immortal-bmx",
+    "basis": "variant"
+  },
+  "Albany Teniente Manana": {
+    "src": "/images/items/ride-albany-teniente-manana.webp",
+    "alt": "A rusty classic car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/teniente-manana",
+    "basis": "variant"
+  },
+  "Lapwing Pussycat Mammatus": {
+    "src": "/images/items/ride-lapwing-pussycat-mammatus.webp",
+    "alt": "A small pink seaplane.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/pussycat-mammatus",
+    "basis": "variant"
+  },
+  "Granforma Tsunami Zorrusso": {
+    "src": "/images/items/ride-granforma-tsunami-zorrusso.webp",
+    "alt": "A show-off supercar.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/tsunami-zorrusso",
+    "basis": "variant"
+  },
+  "Albany Booty Bang Cavalcade": {
+    "src": "/images/items/ride-albany-booty-bang-cavalcade.webp",
+    "alt": "A flashy SUV.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/booty-bang-cavalcade",
+    "basis": "variant"
+  },
+  "Grotti Dolce Vita RSX": {
+    "src": "/images/items/ride-grotti-dolce-vita-rsx.webp",
+    "alt": "A supercar in a villa garage.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/dolce-vita-rsx",
+    "basis": "variant"
+  },
+  "Principe Thicc Esskey": {
+    "src": "/images/items/ride-principe-thicc-esskey.webp",
+    "alt": "A chunky motorcycle.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/thicc-esskey",
+    "basis": "variant"
+  },
+  "Imponte Bloodbath Phoenix": {
+    "src": "/images/items/ride-imponte-bloodbath-phoenix.webp",
+    "alt": "A blood-red muscle car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/bloodbath-phoenix",
+    "basis": "variant"
+  },
+  "Pfister Gentrifier Comet": {
+    "src": "/images/items/ride-pfister-gentrifier-comet.webp",
+    "alt": "A gentrified-looking sports car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/gentrifier-comet",
+    "basis": "variant"
+  },
+  "Übermacht Booty FCR 1000": {
+    "src": "/images/items/ride-bermacht-booty-fcr-1000.webp",
+    "alt": "A big sport bike.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/booty-fcr-1000",
+    "basis": "variant"
+  },
+  "Calder Ocean Pearl CB69": {
+    "src": "/images/items/ride-calder-ocean-pearl-cb69.webp",
+    "alt": "A pearly white boat.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/ocean-pearl-cb69",
+    "basis": "variant"
+  },
+  "Pegassi Mojito Tempesta": {
+    "src": "/images/items/ride-pegassi-mojito-tempesta.webp",
+    "alt": "A cocktail-coloured supercar.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/mojito-tempesta",
+    "basis": "variant"
+  },
+  "Progen Black Widow Emerus": {
+    "src": "/images/items/ride-progen-black-widow-emerus.webp",
+    "alt": "A black supercar locked in a shipping container.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/black-widow-emerus",
+    "basis": "variant"
+  },
+  "Calder Mosaic Dibnah": {
+    "src": "/images/items/ride-calder-mosaic-dibnah.webp",
+    "alt": "A mosaic-patterned boat.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/mosaic-dibnah",
+    "basis": "variant"
+  },
+  "Declasse Caliente Picador": {
+    "src": "/images/items/ride-declasse-caliente-picador.webp",
+    "alt": "A weathered pickup.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/caliente-picador",
+    "basis": "variant"
+  },
+  "Vapid Cultivator Sandking": {
+    "src": "/images/items/ride-vapid-cultivator-sandking.webp",
+    "alt": "A farm-work pickup.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/cultivator-sandking",
+    "basis": "variant"
+  },
+  "Bravado Gator Shack Bison": {
+    "src": "/images/items/ride-bravado-gator-shack-bison.webp",
+    "alt": "A pickup with a gator on it.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/gator-shack-bison",
+    "basis": "variant"
+  },
+  "Western Peacock Sovereign": {
+    "src": "/images/items/ride-western-peacock-sovereign.webp",
+    "alt": "A western-style motorcycle.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/peacock-sovereign",
+    "basis": "variant"
+  },
+  "Declasse Beach Candy Bobcat": {
+    "src": "/images/items/ride-declasse-beach-candy-bobcat.webp",
+    "alt": "A beach-colour pickup.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/beach-candy-bobcat",
+    "basis": "variant"
+  },
+  "Lapwing Stolen Valor 300-H": {
+    "src": "/images/items/ride-lapwing-stolen-valor-300-h.webp",
+    "alt": "A small military-style plane.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/stolen-valor-300-h",
+    "basis": "variant"
+  },
+  "Lapwing Blazing Mallard": {
+    "src": "/images/items/ride-lapwing-blazing-mallard.webp",
+    "alt": "A blazing-yellow plane.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/blazing-mallard",
+    "basis": "variant"
+  },
+  "Vapid Citrus Ganado": {
+    "src": "/images/items/ride-vapid-citrus-ganado.webp",
+    "alt": "A citrus-coloured car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/citrus-ganado",
+    "basis": "variant"
+  },
+  "Vapid Jackals Caracara": {
+    "src": "/images/items/ride-vapid-jackals-caracara.webp",
+    "alt": "A pickup in team colours.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/jackals-caracara",
+    "basis": "variant"
+  },
+  "Declasse Bugstars Burrito": {
+    "src": "/images/items/ride-declasse-bugstars-burrito.webp",
+    "alt": "A bug-exterminator van.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/bugstars-burrito",
+    "basis": "variant"
+  },
+  "Maibatsu Party Girl Penumbra": {
+    "src": "/images/items/ride-maibatsu-party-girl-penumbra.webp",
+    "alt": "A party-themed sports car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/party-girl-penumbra",
+    "basis": "variant"
+  },
+  "Sirius Springtime Sungrazer": {
+    "src": "/images/items/ride-sirius-springtime-sungrazer.webp",
+    "alt": "A spring-coloured car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/springtime-sungrazer",
+    "basis": "variant"
+  },
+  "Invetero Enforcer Coquette": {
+    "src": "/images/items/ride-invetero-enforcer-coquette.webp",
+    "alt": "A police-style sports car on display.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/enforcer-coquette",
+    "basis": "variant"
+  },
+  "Vapid Red Hot Hustler": {
+    "src": "/images/items/ride-vapid-red-hot-hustler.webp",
+    "alt": "A hot red muscle car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/red-hot-hustler",
+    "basis": "variant"
+  },
+  "Pfister Buttermilk Comet Retro": {
+    "src": "/images/items/ride-pfister-buttermilk-comet-retro.webp",
+    "alt": "A buttermilk-coloured retro sports car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/buttermilk-comet-retro",
+    "basis": "variant"
+  },
+  "Progen Seaspray Emerus": {
+    "src": "/images/items/ride-progen-seaspray-emerus.webp",
+    "alt": "A racing-striped supercar.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/seaspray-emerus",
+    "basis": "variant"
+  },
+  "Pegassi Splattered Vitello": {
+    "src": "/images/items/ride-pegassi-splattered-vitello.webp",
+    "alt": "A splatter-painted supercar.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/splattered-vitello",
+    "basis": "variant"
+  },
+  "Bravado Acid Youga": {
+    "src": "/images/items/ride-bravado-acid-youga.webp",
+    "alt": "An acid-green van.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/acid-youga",
+    "basis": "variant"
+  },
+  "Western DriveShaft Sovereign": {
+    "src": "/images/items/ride-western-driveshaft-sovereign.webp",
+    "alt": "A custom motorcycle.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/driveshaft-sovereign",
+    "basis": "variant"
+  },
+  "Bravado Elven Queen Youga": {
+    "src": "/images/items/ride-bravado-elven-queen-youga.webp",
+    "alt": "A storybook-queen van.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/elven-queen-youga",
+    "basis": "variant"
+  },
+  "Vapid Smush! Ganado": {
+    "src": "/images/items/ride-vapid-smush-ganado.webp",
+    "alt": "A messy-painted car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/smush-ganado",
+    "basis": "variant"
+  },
+  "Maibatsu Pacific Manchez": {
+    "src": "/images/items/ride-maibatsu-pacific-manchez.webp",
+    "alt": "A Pacific-blue dirt bike.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/pacific-manchez",
+    "basis": "variant"
+  },
+  "Declasse Battler Picador": {
+    "src": "/images/items/ride-declasse-battler-picador.webp",
+    "alt": "A beat-up pickup.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/battler-picador",
+    "basis": "variant"
+  },
+  "Nagasaki Bogskimmer Sea Sparrow": {
+    "src": "/images/items/ride-nagasaki-bogskimmer-sea-sparrow.webp",
+    "alt": "A swamp helicopter.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/bogskimmer-sea-sparrow",
+    "basis": "variant"
+  },
+  "Airgator Naughty Boy Airboat": {
+    "src": "/images/items/ride-airgator-naughty-boy-airboat.webp",
+    "alt": "A cheeky airboat.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/naughty-boy-airboat",
+    "basis": "variant"
+  },
+  "Maibatsu Swampy Sal's Caddy": {
+    "src": "/images/items/ride-maibatsu-swampy-sals-caddy.webp",
+    "alt": "A swamp-bar golf cart.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/swampy-sals-caddy",
+    "basis": "variant"
+  },
+  "Canis Gunrunner Kamacho": {
+    "src": "/images/items/ride-canis-gunrunner-kamacho.webp",
+    "alt": "A gun-runner SUV.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/gunrunner-kamacho",
+    "basis": "variant"
+  },
+  "Western Cultist Nightblade": {
+    "src": "/images/items/ride-western-cultist-nightblade.webp",
+    "alt": "A cult-style motorcycle.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/cultist-nightblade",
+    "basis": "variant"
+  },
+  "Pegassi Raul's Tempesta": {
+    "src": "/images/items/ride-pegassi-rauls-tempesta.webp",
+    "alt": "A supercar with a name on it.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/rauls-tempesta",
+    "basis": "variant"
+  },
+  "Tuff Millionaire BMX": {
+    "src": "/images/items/ride-tuff-millionaire-bmx.webp",
+    "alt": "A gold-plated BMX bike.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/millionaire-bmx",
+    "basis": "variant"
+  },
+  "Benefactor Nightlight Schafter": {
+    "src": "/images/items/ride-benefactor-nightlight-schafter.webp",
+    "alt": "A dark night-time sedan.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/nightlight-schafter",
+    "basis": "variant"
+  },
+  "Principe Emilio's Lectro": {
+    "src": "/images/items/ride-principe-emilios-lectro.webp",
+    "alt": "An electric motorcycle.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/emilios-lectro",
+    "basis": "variant"
+  },
+  "Vapid Kinetic Dominator": {
+    "src": "/images/items/ride-vapid-kinetic-dominator.webp",
+    "alt": "A kinetic-looking muscle car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/kinetic-dominator",
+    "basis": "variant"
+  },
+  "Declasse Pink Gin Tulip": {
+    "src": "/images/items/ride-declasse-pink-gin-tulip.webp",
+    "alt": "A pink-and-gin muscle car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/pink-gin-tulip",
+    "basis": "variant"
+  },
+  "Vapid Peppermint Stanier": {
+    "src": "/images/items/ride-vapid-peppermint-stanier.webp",
+    "alt": "A mint-coloured sedan.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/peppermint-stanier",
+    "basis": "variant"
+  },
+  "Übermacht Bareback Cypher": {
+    "src": "/images/items/ride-bermacht-bareback-cypher.webp",
+    "alt": "A bare-metal sports car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/bareback-cypher",
+    "basis": "variant"
+  },
+  "Progen Honeycomb Emerus": {
+    "src": "/images/items/ride-progen-honeycomb-emerus.webp",
+    "alt": "A honeycomb-patterned supercar.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/honeycomb-emerus",
+    "basis": "variant"
+  },
+  "Pegassi Lipgloss Vitello": {
+    "src": "/images/items/ride-pegassi-lipgloss-vitello.webp",
+    "alt": "A glossy pink supercar.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/lipgloss-vitello",
+    "basis": "variant"
+  },
+  "Übermacht Pop Art Cypher": {
+    "src": "/images/items/ride-bermacht-pop-art-cypher.webp",
+    "alt": "A pop-art sports car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/pop-art-cypher",
+    "basis": "variant"
+  },
+  "Albany Narcos Cavalcade": {
+    "src": "/images/items/ride-albany-narcos-cavalcade.webp",
+    "alt": "A cartel-style SUV.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/narcos-cavalcade",
+    "basis": "variant"
+  },
+  "Maibatsu Seashell Boomazoom": {
+    "src": "/images/items/ride-maibatsu-seashell-boomazoom.webp",
+    "alt": "A seashell-themed scooter.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/seashell-boomazoom",
+    "basis": "variant"
+  },
+  "Pegassi Dante's Vitello": {
+    "src": "/images/items/ride-pegassi-dantes-vitello.webp",
+    "alt": "An ultra-luxury supercar.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/dantes-vitello",
+    "basis": "variant"
+  },
+  "Pfister Class Act Comet": {
+    "src": "/images/items/ride-pfister-class-act-comet.webp",
+    "alt": "A classy retro sports car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/class-act-comet",
+    "basis": "variant"
+  },
+  "Benefactor Fatstaks Dubsta": {
+    "src": "/images/items/ride-benefactor-fatstaks-dubsta.webp",
+    "alt": "A big-money SUV.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/fatstaks-dubsta",
+    "basis": "variant"
+  },
+  "Principe Burnished Alvino": {
+    "src": "/images/items/ride-principe-burnished-alvino.webp",
+    "alt": "A burnished race bike.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/burnished-alvino",
+    "basis": "variant"
+  },
+  "Piccia Big Cat Furia": {
+    "src": "/images/items/ride-piccia-big-cat-furia.webp",
+    "alt": "A supercar with a big cat on it.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/big-cat-furia",
+    "basis": "variant"
+  },
+  "Benefactor Gilded Dubsta": {
+    "src": "/images/items/ride-benefactor-gilded-dubsta.webp",
+    "alt": "A gold SUV.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/gilded-dubsta",
+    "basis": "variant"
+  },
+  "Invetero Vice Vinyl Coquette": {
+    "src": "/images/items/ride-invetero-vice-vinyl-coquette.webp",
+    "alt": "A sports car in vinyl-record style.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/vice-vinyl-coquette",
+    "basis": "variant"
+  },
+  "Pfister Pink Licorice Astron": {
+    "src": "/images/items/ride-pfister-pink-licorice-astron.webp",
+    "alt": "A pink-licorice SUV.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/pink-licorice-astron",
+    "basis": "variant"
+  },
+  "Pfister Bubblegum Growler": {
+    "src": "/images/items/ride-pfister-bubblegum-growler.webp",
+    "alt": "A bubblegum-pink sports car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/bubblegum-growler",
+    "basis": "variant"
+  },
+  "Progen Royal Ruby Emerus": {
+    "src": "/images/items/ride-progen-royal-ruby-emerus.webp",
+    "alt": "A deep red supercar.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/royal-ruby-emerus",
+    "basis": "variant"
+  },
+  "Buckingham Princess Jubilee": {
+    "src": "/images/items/ride-buckingham-princess-jubilee.webp",
+    "alt": "A princess-themed SUV.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/princess-jubilee",
+    "basis": "variant"
+  },
+  "Maibatsu Nugget Boomazoom": {
+    "src": "/images/items/ride-maibatsu-nugget-boomazoom.webp",
+    "alt": "A golden-nugget scooter.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/nugget-boomazoom",
+    "basis": "variant"
+  },
+  "Pegassi Lustrous Toros": {
+    "src": "/images/items/ride-pegassi-lustrous-toros.webp",
+    "alt": "A shiny supercar.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/lustrous-toros",
+    "basis": "variant"
+  },
+  "Annis Chameleon Elegy": {
+    "src": "/images/items/ride-annis-chameleon-elegy.webp",
+    "alt": "A colour-shifting sports car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/chameleon-elegy",
+    "basis": "variant"
+  },
+  "Declasse Seafoam Picador": {
+    "src": "/images/items/ride-declasse-seafoam-picador.webp",
+    "alt": "A seafoam-green pickup.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/seafoam-picador",
+    "basis": "variant"
+  },
+  "Pegassi Gold Rush Tempesta": {
+    "src": "/images/items/ride-pegassi-gold-rush-tempesta.webp",
+    "alt": "A gold supercar.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/gold-rush-tempesta",
+    "basis": "variant"
+  },
+  "Albany Cereza Manana": {
+    "src": "/images/items/ride-albany-cereza-manana.webp",
+    "alt": "A classic car at a crime scene.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/cereza-manana",
+    "basis": "variant"
+  },
+  "Pfister Hornet Growler": {
+    "src": "/images/items/ride-pfister-hornet-growler.webp",
+    "alt": "A hornet-striped sports car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/hornet-growler",
+    "basis": "variant"
+  },
+  "Maibatsu Speedy Boomazoom": {
+    "src": "/images/items/ride-maibatsu-speedy-boomazoom.webp",
+    "alt": "A speedy scooter.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/speedy-boomazoom",
+    "basis": "variant"
+  },
+  "Buckingham Dragonfly Volatus": {
+    "src": "/images/items/ride-buckingham-dragonfly-volatus.webp",
+    "alt": "A dragonfly-themed helicopter.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/dragonfly-volatus",
+    "basis": "variant"
+  },
+  "Dundreary Cherry Bomb Chino": {
+    "src": "/images/items/ride-dundreary-cherry-bomb-chino.webp",
+    "alt": "A cherry-red lowrider.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/cherry-bomb-chino",
+    "basis": "variant"
+  },
+  "Buckingham Atlantic Volatus": {
+    "src": "/images/items/ride-buckingham-atlantic-volatus.webp",
+    "alt": "A helicopter in a hangar.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/atlantic-volatus",
+    "basis": "variant"
+  },
+  "Bravado Love Fist Youga": {
+    "src": "/images/items/ride-bravado-love-fist-youga.webp",
+    "alt": "A heart-themed van.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/love-fist-youga",
+    "basis": "variant"
+  },
+  "Buckingham Love Fist Shamal": {
+    "src": "/images/items/ride-buckingham-love-fist-shamal.webp",
+    "alt": "A heart-themed jet.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/love-fist-shamal",
+    "basis": "variant"
+  },
+  "Lapwing Booty Bang Nimbus": {
+    "src": "/images/items/ride-lapwing-booty-bang-nimbus.webp",
+    "alt": "A glamorous jet.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/booty-bang-nimbus",
+    "basis": "variant"
+  },
+  "Declasse Blue Silk Walton": {
+    "src": "/images/items/ride-declasse-blue-silk-walton.webp",
+    "alt": "A blue pickup.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/blue-silk-walton",
+    "basis": "variant"
+  },
+  "Declasse Flamingo Bobcat": {
+    "src": "/images/items/ride-declasse-flamingo-bobcat.webp",
+    "alt": "A flamingo-pink pickup.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/flamingo-bobcat",
+    "basis": "variant"
+  },
+  "Vapid Darkling Dominator": {
+    "src": "/images/items/ride-vapid-darkling-dominator.webp",
+    "alt": "A dark muscle car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/darkling-dominator",
+    "basis": "variant"
+  },
+  "Annis Drifter Elegy": {
+    "src": "/images/items/ride-annis-drifter-elegy.webp",
+    "alt": "A drift car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/drifter-elegy",
+    "basis": "variant"
+  },
+  "Dundreary Sal's Chino": {
+    "src": "/images/items/ride-dundreary-sals-chino.webp",
+    "alt": "A diner-styled lowrider.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/sals-chino",
+    "basis": "variant"
+  },
+  "Maibatsu Yesteryear Boomazoom": {
+    "src": "/images/items/ride-maibatsu-yesteryear-boomazoom.webp",
+    "alt": "A retro scooter.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/yesteryear-boomazoom",
+    "basis": "variant"
+  },
+  "Walter Ghost Cruiser": {
+    "src": "/images/items/ride-walter-ghost-cruiser.webp",
+    "alt": "A ghostly white bicycle.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/ghost-cruiser",
+    "basis": "variant"
+  },
+  "Emperor Moses' Sultan": {
+    "src": "/images/items/ride-emperor-moses-sultan.webp",
+    "alt": "A showy two-tone sports car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/moses-sultan",
+    "basis": "variant"
+  },
+  "BF Beer Buggy Bandito": {
+    "src": "/images/items/ride-bf-beer-buggy-bandito.webp",
+    "alt": "A beer-themed buggy.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/beer-buggy-bandito",
+    "basis": "variant"
+  },
+  "Maibatsu Pharaoh Sanchez": {
+    "src": "/images/items/ride-maibatsu-pharaoh-sanchez.webp",
+    "alt": "A pharaoh-themed dirt bike.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/pharaoh-sanchez",
+    "basis": "variant"
+  },
+  "Airgator Will O' The Wisp Airboat": {
+    "src": "/images/items/ride-airgator-will-o-the-wisp-airboat.webp",
+    "alt": "A glowing swamp airboat.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/will-o-the-wisp-airboat",
+    "basis": "variant"
+  },
+  "Airgator Kowaachobee Airboat": {
+    "src": "/images/items/ride-airgator-kowaachobee-airboat.webp",
+    "alt": "A swamp airboat.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/kowaachobee-airboat",
+    "basis": "variant"
+  },
+  "Maibatsu Camo Caddy": {
+    "src": "/images/items/ride-maibatsu-camo-caddy.webp",
+    "alt": "A camo golf cart.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/camo-caddy",
+    "basis": "variant"
+  },
+  "Airgator Big Game Airboat": {
+    "src": "/images/items/ride-airgator-big-game-airboat.webp",
+    "alt": "A big-game airboat.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/big-game-airboat",
+    "basis": "variant"
+  },
+  "Übermacht Glitterbomb APOC": {
+    "src": "/images/items/ride-bermacht-glitterbomb-apoc.webp",
+    "alt": "A glittering off-road SUV.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/glitterbomb-apoc",
+    "basis": "variant"
+  },
+  "Gallivanter Pink Sunset Baller": {
+    "src": "/images/items/ride-gallivanter-pink-sunset-baller.webp",
+    "alt": "A pink SUV.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/pink-sunset-baller",
+    "basis": "variant"
+  },
+  "Ocelot Bloodless Jugular": {
+    "src": "/images/items/ride-ocelot-bloodless-jugular.webp",
+    "alt": "A bloodless pale sports car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/bloodless-jugular",
+    "basis": "variant"
+  },
+  "Buckingham Bourbon Windsor": {
+    "src": "/images/items/ride-buckingham-bourbon-windsor.webp",
+    "alt": "A bourbon-coloured luxury car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/bourbon-windsor",
+    "basis": "variant"
+  },
+  "Dinka Crushed Velvet Double-T": {
+    "src": "/images/items/ride-dinka-crushed-velvet-double-t.webp",
+    "alt": "A crushed-velvet sport bike.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/crushed-velvet-double-t",
+    "basis": "variant"
+  },
+  "Benefactor DWNPLY's Schutzen": {
+    "src": "/images/items/ride-benefactor-dwnplys-schutzen.webp",
+    "alt": "A DJ-themed sports car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/dwnplys-schutzen",
+    "basis": "variant"
+  },
+  "Vapid Anarchist Dominator": {
+    "src": "/images/items/ride-vapid-anarchist-dominator.webp",
+    "alt": "A muscle car with an anarchist look.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/anarchist-dominator",
+    "basis": "variant"
+  },
+  "Pegassi Charred Toros": {
+    "src": "/images/items/ride-pegassi-charred-toros.webp",
+    "alt": "A charred black supercar.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/charred-toros",
+    "basis": "variant"
+  },
+  "Declasse Tap-Tap Walton": {
+    "src": "/images/items/ride-declasse-tap-tap-walton.webp",
+    "alt": "A tap-tap pickup.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/tap-tap-walton",
+    "basis": "variant"
+  },
+  "Dinka DIY Chavos": {
+    "src": "/images/items/ride-dinka-diy-chavos.webp",
+    "alt": "A do-it-yourself hatchback.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/diy-chavos",
+    "basis": "variant"
+  },
+  "Calder Dot Matrix Dibnah": {
+    "src": "/images/items/ride-calder-dot-matrix-dibnah.webp",
+    "alt": "A dotted boat.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/dot-matrix-dibnah",
+    "basis": "variant"
+  },
+  "Benefactor Red Queen Dubsta": {
+    "src": "/images/items/ride-benefactor-red-queen-dubsta.webp",
+    "alt": "A red SUV.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/red-queen-dubsta",
+    "basis": "variant"
+  },
+  "Vapid Brimstone Golfer": {
+    "src": "/images/items/ride-vapid-brimstone-golfer.webp",
+    "alt": "A golfer's sedan.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/brimstone-golfer",
+    "basis": "variant"
+  },
+  "Gallivanter Big Shot Baller-STD": {
+    "src": "/images/items/ride-gallivanter-big-shot-baller-std.webp",
+    "alt": "A big-shot SUV.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/big-shot-baller-std",
+    "basis": "variant"
+  },
+  "Western Oxygen Zombie Bobber": {
+    "src": "/images/items/ride-western-oxygen-zombie-bobber.webp",
+    "alt": "A zombie-themed chopper.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/oxygen-zombie-bobber",
+    "basis": "variant"
+  },
+  "Pegassi Valiant Tempesta": {
+    "src": "/images/items/ride-pegassi-valiant-tempesta.webp",
+    "alt": "A black-and-white police-livery supercar with a roof lightbar and red underglow.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/valiant-tempesta",
+    "basis": "variant"
+  },
+  "Piccia Dragon Gate Furia": {
+    "src": "/images/items/ride-piccia-dragon-gate-furia.webp",
+    "alt": "A dragon-gate supercar.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/dragon-gate-furia",
+    "basis": "variant"
+  },
+  "Albany Cotton Candy Devanity": {
+    "src": "/images/items/ride-albany-cotton-candy-devanity.webp",
+    "alt": "A cotton-candy sedan.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/cotton-candy-devanity",
+    "basis": "variant"
+  },
+  "Ascot Queen Bee Paragon": {
+    "src": "/images/items/ride-ascot-queen-bee-paragon.webp",
+    "alt": "A honey-yellow sports car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/queen-bee-paragon",
+    "basis": "variant"
+  },
+  "Buckingham Gold Scarab Windsor": {
+    "src": "/images/items/ride-buckingham-gold-scarab-windsor.webp",
+    "alt": "A gold luxury car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/gold-scarab-windsor",
+    "basis": "variant"
+  },
+  "Maibatsu Lowrider Caddy": {
+    "src": "/images/items/ride-maibatsu-lowrider-caddy.webp",
+    "alt": "A lowrider golf cart.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/lowrider-caddy",
+    "basis": "variant"
+  },
+  "Maibatsu Donk Boomazoom": {
+    "src": "/images/items/ride-maibatsu-donk-boomazoom.webp",
+    "alt": "A donk scooter on big wheels.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/donk-boomazoom",
+    "basis": "variant"
+  },
+  "Maibatsu Donk Caddy": {
+    "src": "/images/items/ride-maibatsu-donk-caddy.webp",
+    "alt": "A donk golf cart on big wheels.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/donk-caddy",
+    "basis": "variant"
+  },
+  "Maibatsu Lowrider Boomazoom": {
+    "src": "/images/items/ride-maibatsu-lowrider-boomazoom.webp",
+    "alt": "A lowrider scooter.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/lowrider-boomazoom",
+    "basis": "variant"
+  },
+  "Maibatsu Pink Champagne Caddy": {
+    "src": "/images/items/ride-maibatsu-pink-champagne-caddy.webp",
+    "alt": "A pink golf cart.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/pink-champagne-caddy",
+    "basis": "variant"
+  },
+  "Maibatsu Memorial Sanchez": {
+    "src": "/images/items/ride-maibatsu-memorial-sanchez.webp",
+    "alt": "A memorial-painted dirt bike.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/memorial-sanchez",
+    "basis": "variant"
+  },
+  "Classique Rampant Stallion": {
+    "src": "/images/items/ride-classique-rampant-stallion.webp",
+    "alt": "A blazing classic muscle car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/rampant-stallion",
+    "basis": "variant"
+  },
+  "Lapwing Black Dragon Mallard": {
+    "src": "/images/items/ride-lapwing-black-dragon-mallard.webp",
+    "alt": "A black dragon plane.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/black-dragon-mallard",
+    "basis": "variant"
+  },
+  "Buckingham Black Dragon Maverick": {
+    "src": "/images/items/ride-buckingham-black-dragon-maverick.webp",
+    "alt": "A black dragon helicopter.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/black-dragon-maverick",
+    "basis": "variant"
+  },
+  "Maibatsu Berserker Sanchez": {
+    "src": "/images/items/ride-maibatsu-berserker-sanchez.webp",
+    "alt": "A berserker-style dirt bike.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/berserker-sanchez",
+    "basis": "variant"
+  },
+  "Maibatsu Glamor Caddy": {
+    "src": "/images/items/ride-maibatsu-glamor-caddy.webp",
+    "alt": "A glamorous golf cart.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/glamor-caddy",
+    "basis": "variant"
+  },
+  "Maibatsu Jackals Sanchez": {
+    "src": "/images/items/ride-maibatsu-jackals-sanchez.webp",
+    "alt": "A dirt bike in team colours.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/jackals-sanchez",
+    "basis": "variant"
+  },
+  "Maibatsu Celebration Caddy": {
+    "src": "/images/items/ride-maibatsu-celebration-caddy.webp",
+    "alt": "A celebration golf cart.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/celebration-caddy",
+    "basis": "variant"
+  },
+  "Maibatsu Punk Putter Caddy": {
+    "src": "/images/items/ride-maibatsu-punk-putter-caddy.webp",
+    "alt": "A punk-painted golf cart.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/punk-putter-caddy",
+    "basis": "variant"
+  },
+  "Pegassi Gold Rope Infernus": {
+    "src": "/images/items/ride-pegassi-gold-rope-infernus.webp",
+    "alt": "A gold rope-trimmed supercar.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/gold-rope-infernus",
+    "basis": "variant"
+  },
+  "Willard Getaway Grouse": {
+    "src": "/images/items/ride-willard-getaway-grouse.webp",
+    "alt": "A getaway classic car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/getaway-grouse",
+    "basis": "variant"
+  },
+  "LCC Final Chapter Avarus": {
+    "src": "/images/items/ride-lcc-final-chapter-avarus.webp",
+    "alt": "A final-chapter chopper.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/final-chapter-avarus",
+    "basis": "variant"
+  },
+  "Bravado Copperheads Gauntlet": {
+    "src": "/images/items/ride-bravado-copperheads-gauntlet.webp",
+    "alt": "Bravado Gauntlet Hellfire in its standard paint, shown as the closest in-game render.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/gauntlet-hellfire",
+    "basis": "base model"
+  },
+  "Bravado Allegiance Dorado": {
+    "src": "/images/items/ride-bravado-allegiance-dorado.webp",
+    "alt": "An allegiance-themed SUV.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/allegiance-dorado",
+    "basis": "variant"
+  },
+  "Bravado Devil's Rope Gauntlet": {
+    "src": "/images/items/ride-bravado-devils-rope-gauntlet.webp",
+    "alt": "Bravado Gauntlet Hellfire in its standard paint, shown as the closest in-game render.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/gauntlet-hellfire",
+    "basis": "base model"
+  },
+  "Vapid Old Glory Caracara": {
+    "src": "/images/items/ride-vapid-old-glory-caracara.webp",
+    "alt": "A stars-and-stripes pickup.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/old-glory-caracara",
+    "basis": "variant"
+  },
+  "JoBuilt 1776 Phantom": {
+    "src": "/images/items/ride-jobuilt-1776-phantom.webp",
+    "alt": "A patriotic big rig.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/1776-phantom",
+    "basis": "variant"
+  },
+  "Maibatsu Sweet Land Caddy": {
+    "src": "/images/items/ride-maibatsu-sweet-land-caddy.webp",
+    "alt": "A sweet golf cart.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/sweet-land-caddy",
+    "basis": "variant"
+  },
+  "Nagasaki Hung Carbon RS": {
+    "src": "/images/items/ride-nagasaki-hung-carbon-rs.webp",
+    "alt": "A carbon-fibre sport bike.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/hung-carbon-rs",
+    "basis": "variant"
+  },
+  "Buckingham Cellerica Shamal": {
+    "src": "/images/items/ride-buckingham-cellerica-shamal.webp",
+    "alt": "A celebrity-style jet.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/cellerica-shamal",
+    "basis": "variant"
+  },
+  "Western Searing Zombie Bobber": {
+    "src": "/images/items/ride-western-searing-zombie-bobber.webp",
+    "alt": "A zombie-themed chopper.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/searing-zombie-bobber",
+    "basis": "variant"
+  },
+  "Rugger Henshaw Rhode": {
+    "src": "/images/items/ride-rugger-henshaw-rhode.webp",
+    "alt": "A lakeside boat.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/henshaw-rhode",
+    "basis": "variant"
+  },
+  "Karin Trash Rebel": {
+    "src": "/images/items/ride-karin-trash-rebel.webp",
+    "alt": "A trash-covered pickup.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/trash-rebel",
+    "basis": "variant"
+  },
+  "Sirius Holdout Sungrazer": {
+    "src": "/images/items/ride-sirius-holdout-sungrazer.webp",
+    "alt": "A holdout sedan.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/holdout-sungrazer",
+    "basis": "variant"
+  },
+  "Bravado Revenant Gauntlet": {
+    "src": "/images/items/ride-bravado-revenant-gauntlet.webp",
+    "alt": "Bravado Gauntlet Custom '69 in its standard paint, shown as the closest in-game render.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/gauntlet-classic",
+    "basis": "base model"
+  },
+  "Vapid Beer Monster Marshall": {
+    "src": "/images/items/ride-vapid-beer-monster-marshall.webp",
+    "alt": "A beer-themed monster truck.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/beer-monster-marshall",
+    "basis": "variant"
+  },
+  "BF Sludge Wraith Injection": {
+    "src": "/images/items/ride-bf-sludge-wraith-injection.webp",
+    "alt": "A mud-caked buggy.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/sludge-wraith-injection",
+    "basis": "variant"
+  },
+  "Declasse Trippin' Picador": {
+    "src": "/images/items/ride-declasse-trippin-picador.webp",
+    "alt": "A trippy pickup.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/trippin-picador",
+    "basis": "variant"
+  },
+  "Karin Cheshire Rebel": {
+    "src": "/images/items/ride-karin-cheshire-rebel.webp",
+    "alt": "A cheshire-cat pickup.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/cheshire-rebel",
+    "basis": "variant"
+  },
+  "Mer-Can Love Buggy Outlaw": {
+    "src": "/images/items/ride-mer-can-love-buggy-outlaw.webp",
+    "alt": "A love-bug buggy.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/love-buggy-outlaw",
+    "basis": "variant"
+  },
+  "Declasse Beer Nuts Yosemite": {
+    "src": "/images/items/ride-declasse-beer-nuts-yosemite.webp",
+    "alt": "A beer-themed pickup.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/beer-nuts-yosemite",
+    "basis": "variant"
+  },
+  "Declasse Mud Crasher Rancher": {
+    "src": "/images/items/ride-declasse-mud-crasher-rancher.webp",
+    "alt": "A mud-splattered SUV.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/mud-crasher-rancher",
+    "basis": "variant"
+  },
+  "Bravado Circles of Hell Youga": {
+    "src": "/images/items/ride-bravado-circles-of-hell-youga.webp",
+    "alt": "A van with flames on it.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/circles-of-hell-youga",
+    "basis": "variant"
+  },
+  "Vapid DriveShaft Marshall": {
+    "src": "/images/items/ride-vapid-driveshaft-marshall.webp",
+    "alt": "A race-team monster truck.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/driveshaft-marshall",
+    "basis": "variant"
+  },
+  "Shitzu Shining Sea Squalo": {
+    "src": "/images/items/ride-shitzu-shining-sea-squalo.webp",
+    "alt": "A sea-blue speedboat.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/shining-sea-squalo",
+    "basis": "variant"
+  },
+  "Karin Busted Cheater Rebel": {
+    "src": "/images/items/ride-karin-busted-cheater-rebel.webp",
+    "alt": "A busted-up pickup.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/busted-cheater-rebel",
+    "basis": "variant"
+  },
+  "Lapwing Silver Bullet Mallard": {
+    "src": "/images/items/ride-lapwing-silver-bullet-mallard.webp",
+    "alt": "A silver plane.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/silver-bullet-mallard",
+    "basis": "variant"
+  },
+  "Declasse Fruit Outlet Walton": {
+    "src": "/images/items/ride-declasse-fruit-outlet-walton.webp",
+    "alt": "A fruit-stand pickup.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/fruit-outlet-walton",
+    "basis": "variant"
+  },
+  "Maibatsu Partytime Caddy": {
+    "src": "/images/items/ride-maibatsu-partytime-caddy.webp",
+    "alt": "A party golf cart.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/partytime-caddy",
+    "basis": "variant"
+  },
+  "Del Perro Candyman Scorcher": {
+    "src": "/images/items/ride-del-perro-candyman-scorcher.webp",
+    "alt": "A candy-coloured bicycle.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/candyman-scorcher",
+    "basis": "variant"
+  },
+  "Vapid Truth & Justice Caracara": {
+    "src": "/images/items/ride-vapid-truth-and-justice-caracara.webp",
+    "alt": "A patriotic pickup.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/truth-justice-caracara",
+    "basis": "variant"
+  },
+  "Dinka She's All That Blista": {
+    "src": "/images/items/ride-dinka-shes-all-that-blista.webp",
+    "alt": "A beauty-supply hatchback.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/shes-all-that-blista",
+    "basis": "variant"
+  },
+  "Del Perro Glacier Erode": {
+    "src": "/images/items/ride-del-perro-glacier-erode.webp",
+    "alt": "A glacier-blue car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/glacier-erode",
+    "basis": "variant"
+  },
+  "Maibatsu Spec Ops Boomazoom": {
+    "src": "/images/items/ride-maibatsu-spec-ops-boomazoom.webp",
+    "alt": "A military-style scooter.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/spec-ops-boomazoom",
+    "basis": "variant"
+  },
+  "Bottcher Meteor Duster": {
+    "src": "/images/items/ride-bottcher-meteor-duster.webp",
+    "alt": "A small crop plane.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/meteor-duster",
+    "basis": "variant"
+  },
+  "Declasse Flower Powered Rancher": {
+    "src": "/images/items/ride-declasse-flower-powered-rancher.webp",
+    "alt": "A flower-patterned SUV.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/flower-powered-rancher",
+    "basis": "variant"
+  },
+  "Declasse Broken Oak Bobcat": {
+    "src": "/images/items/ride-declasse-broken-oak-bobcat.webp",
+    "alt": "A broken-down pickup.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/broken-oak-bobcat",
+    "basis": "variant"
+  },
+  "Declasse Truther Burrito": {
+    "src": "/images/items/ride-declasse-truther-burrito.webp",
+    "alt": "A conspiracy-themed van.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/truther-burrito",
+    "basis": "variant"
+  },
+  "Bravado DriveShaft Youga": {
+    "src": "/images/items/ride-bravado-driveshaft-youga.webp",
+    "alt": "A well-used van.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/driveshaft-youga",
+    "basis": "variant"
+  },
+  "LCC Hellraiser Avarus": {
+    "src": "/images/items/ride-lcc-hellraiser-avarus.webp",
+    "alt": "A hell-raising chopper.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/hellraiser-avarus",
+    "basis": "variant"
+  },
+  "Western Emerald Zombie Bobber": {
+    "src": "/images/items/ride-western-emerald-zombie-bobber.webp",
+    "alt": "An emerald zombie-themed chopper.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/emerald-zombie-bobber",
+    "basis": "variant"
+  },
+  "Declasse Gravekeeper Walton": {
+    "src": "/images/items/ride-declasse-gravekeeper-walton.webp",
+    "alt": "A gravekeeper pickup.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/gravekeeper-walton",
+    "basis": "variant"
+  },
+  "Bravado Third Eye Youga": {
+    "src": "/images/items/ride-bravado-third-eye-youga.webp",
+    "alt": "A third-eye van.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/third-eye-youga",
+    "basis": "variant"
+  },
+  "Maibatsu MyWays Manchez": {
+    "src": "/images/items/ride-maibatsu-myways-manchez.webp",
+    "alt": "A dirt bike on a bridge.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/myways-manchez",
+    "basis": "variant"
+  },
+  "Maibatsu Tactical Caddy": {
+    "src": "/images/items/ride-maibatsu-tactical-caddy.webp",
+    "alt": "A tactical golf cart.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/tactical-caddy",
+    "basis": "variant"
+  },
+  "Western Dirt Rocket Zombie Bobber": {
+    "src": "/images/items/ride-western-dirt-rocket-zombie-bobber.webp",
+    "alt": "A dirt-covered zombie chopper.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/dirt-rocket-zombie-bobber",
+    "basis": "variant"
+  },
+  "Classique Apocalypse Stallion": {
+    "src": "/images/items/ride-classique-apocalypse-stallion.webp",
+    "alt": "An apocalypse-style muscle car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/apocalypse-stallion",
+    "basis": "variant"
+  },
+  "Willard Thirsty Grouse": {
+    "src": "/images/items/ride-willard-thirsty-grouse.webp",
+    "alt": "A thirsty-looking classic car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/thirsty-grouse",
+    "basis": "variant"
+  },
+  "Vapid Grady's Slamvan": {
+    "src": "/images/items/ride-vapid-gradys-slamvan.webp",
+    "alt": "A lowrider truck.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/gradys-slamvan",
+    "basis": "variant"
+  },
+  "Willard Preacher's Moocher": {
+    "src": "/images/items/ride-willard-preachers-moocher.webp",
+    "alt": "A preacher's car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/preachers-moocher",
+    "basis": "variant"
+  },
+  "Declasse Martha's Vamos": {
+    "src": "/images/items/ride-declasse-marthas-vamos.webp",
+    "alt": "A classic muscle car in a shed.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/marthas-vamos",
+    "basis": "variant"
+  },
+  "Nagasaki Tormentor Street Blazer": {
+    "src": "/images/items/ride-nagasaki-tormentor-street-blazer.webp",
+    "alt": "A rugged quad bike.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/tormentor-street-blazer",
+    "basis": "variant"
+  },
+  "Del Perro Midsummer Erode": {
+    "src": "/images/items/ride-del-perro-midsummer-erode.webp",
+    "alt": "A midsummer-coloured car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/midsummer-erode",
+    "basis": "variant"
+  },
+  "Albany Verdant Buccaneer": {
+    "src": "/images/items/ride-albany-verdant-buccaneer.webp",
+    "alt": "A green muscle car.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/verdant-buccaneer",
+    "basis": "variant"
+  },
+  "Vapid Finns Reclaimer": {
+    "src": "/images/items/ride-vapid-finns-reclaimer.webp",
+    "alt": "A reclaimed truck.",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/finns-reclaimer",
+    "basis": "variant"
+  }
+}

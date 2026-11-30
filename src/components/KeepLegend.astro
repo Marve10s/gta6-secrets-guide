@@ -1,0 +1,154 @@
+---
+import Icon from "./Icon.astro";
+import { sourceLinks } from "../data/catalog";
+import { keepShort, untrackedLevel, vehicleRules } from "../data/vehicle-access";
+import { startChapter } from "../scripts/guide";
+
+type Props = { one: string };
+
+const { one } = Astro.props;
+const rules = vehicleRules;
+const untracked = untrackedLevel();
+const sections = rules
+  ? [
+      { title: "Registering", section: rules.registration },
+      { title: "Trackers", section: rules.trackers },
+      { title: "Selling", section: rules.selling },
+    ].flatMap(({ title, section }) => (section ? [{ title, section }] : []))
+  : [];
+---
+
+<section class="legend" aria-labelledby="legend-title">
+  <h2 id="legend-title">How to take and keep a {one}</h2>
+  <ol class="legend-steps">
+    <li>
+      <h3>Get in</h3>
+      {
+        rules ? (
+          <ul>
+            {rules.lockLevels.map((level) => (
+              <li>
+                <b>{level.name}.</b> {level.label}
+                {level.unlockChapter > startChapter && `, from chapter ${level.unlockChapter}`}
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p>Some are open. Others need a tool, like the Key Cloner. Each card says which, when a guide confirms it.</p>
+        )
+      }
+    </li>
+    <li>
+      <h3>Check the tracker</h3>
+      {
+        rules ? (
+          <ul>
+            {untracked && (
+              <li>
+                <b>No tracker.</b> Nothing to worry about
+              </li>
+            )}
+            {rules.trackerLevels.map((level) => (
+              <li>
+                <b>{level.name}.</b> {level.label}
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p>A tracker changes when you can register it. Each card says if a guide has confirmed one.</p>
+        )
+      }
+    </li>
+    <li>
+      <h3>Register it to keep it</h3>
+      {
+        rules ? (
+          <ul>
+            {untracked && (
+              <li>
+                <b>No tracker.</b> Yours {keepShort(untracked.keep)}
+              </li>
+            )}
+            {rules.trackerLevels.map((level) => (
+              <li>
+                <b>{level.name}.</b> {level.keep.kind === "never" ? "Can't be kept" : `Yours ${keepShort(level.keep)}`}
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p>A registered vehicle is yours. Until then it can vanish. The rules are still being checked.</p>
+        )
+      }
+    </li>
+  </ol>
+  {
+    rules && (
+      <details class="legend-more" id="keep-rules">
+        <summary>
+          <Icon name="steps" />
+          <span>All the rules: where to register, what it costs, selling</span>
+          <Icon name="chevron" />
+        </summary>
+        <div class="legend-rules">
+          {sections.map(({ title, section }) => (
+            <section>
+              <h3>{title}</h3>
+              <dl class="fold-facts">
+                {section.rows.map((row) => (
+                  <div>
+                    <dt>{row.label}</dt>
+                    <dd>{row.text}</dd>
+                  </div>
+                ))}
+              </dl>
+              {section.notes.length > 0 && (
+                <ul class="fold-list">
+                  {section.notes.map((note) => (
+                    <li>{note}</li>
+                  ))}
+                </ul>
+              )}
+            </section>
+          ))}
+          <section>
+            <h3>Every kind of security</h3>
+            <dl class="fold-facts">
+              {[...rules.lockLevels, ...rules.trackerLevels].map((level) => (
+                <div>
+                  <dt>{level.name}</dt>
+                  <dd>
+                    {level.need} {level.unlocks && `Available: ${level.unlocks}.`}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+          {rules.conflicts.length > 0 && (
+            <section>
+              <h3>Where guides disagree</h3>
+              <ul class="fold-list">
+                {rules.conflicts.map((conflict) => (
+                  <li>{conflict}</li>
+                ))}
+              </ul>
+            </section>
+          )}
+          {rules.sources.length > 0 && (
+            <section>
+              <h3>Guides</h3>
+              <ul class="sources">
+                {sourceLinks(rules.sources).map((source) => (
+                  <li>
+                    <a href={source.url} rel="noopener" target="_blank">
+                      {source.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+        </div>
+      </details>
+    )
+  }
+</section>

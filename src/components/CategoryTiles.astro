@@ -1,0 +1,51 @@
+---
+import Icon from "./Icon.astro";
+import { tallyCounts } from "../data/catalog";
+import { categories, type CategoryId } from "../data/items";
+import { tallyList, tallyNote } from "../scripts/guide";
+
+type Props = { small?: boolean; skip?: CategoryId };
+
+const { small = false, skip } = Astro.props;
+---
+
+<ul class:list={["cats", { "cats-small": small }]}>
+  {
+    categories
+      .filter((category) => category.id !== skip)
+      .map((category) => {
+        const counts = tallyCounts(category.items);
+        return (
+          <li>
+            <a
+              class:list={["cat", { "is-locked": counts.open === 0 }]}
+              href={category.path}
+              data-reward-kind={category.kind}
+              data-tally={tallyList(category.items)}
+              data-tally-words="items"
+            >
+              <span class:list={["cat-photo", { "cat-photo-icon": !category.cover }]}>
+                {category.cover ? (
+                  <img src={category.cover.src} alt="" loading="lazy" decoding="async" />
+                ) : (
+                  <Icon name={category.icon} />
+                )}
+              </span>
+              <span class="cat-text">
+                <span class="cat-name">
+                  <Icon name={category.icon} />
+                  <span>{category.title}</span>
+                </span>
+                <span class="cat-count">
+                  <span data-tally-open>{counts.open}</span> you can get now
+                </span>
+                <span class="cat-note" data-tally-note>
+                  {tallyNote(counts.open, 0, counts.later, "items")}
+                </span>
+              </span>
+            </a>
+          </li>
+        );
+      })
+  }
+</ul>

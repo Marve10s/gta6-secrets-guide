@@ -1,0 +1,161 @@
+---
+import type { InferGetStaticPropsType } from "astro";
+import CategoryTiles from "../../components/CategoryTiles.astro";
+import Icon from "../../components/Icon.astro";
+import ItemCard from "../../components/ItemCard.astro";
+import KeepLegend from "../../components/KeepLegend.astro";
+import Lettering from "../../components/Lettering.astro";
+import MapLightbox from "../../components/MapLightbox.astro";
+import UpgradeGuide from "../../components/UpgradeGuide.astro";
+import { tallyCounts } from "../../data/catalog";
+import { categories, itemsPath } from "../../data/items";
+import { upgradeGuides } from "../../data/upgrades";
+import Page from "../../layouts/Page.astro";
+import { startChapter } from "../../scripts/guide";
+
+export const getStaticPaths = () =>
+  categories.map((category) => ({ params: { category: category.id }, props: { category } }));
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { category } = Astro.props;
+const counts = tallyCounts(category.items);
+const count = (amount: number) => `${amount} ${amount === 1 ? category.one : category.many}`;
+const guideKind = category.stats;
+const hasGuide = guideKind !== null && upgradeGuides.some((section) => section.kind === guideKind);
+---
+
+<Page
+  title={category.title}
+  description={`${category.title} you can get in Leonida: pictures, how to get each one and whether you can keep it.`}
+  section="items"
+  phrases={[category.title]}
+>
+  <main id="main" class="page">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href={itemsPath}>What you can get</a>
+      <span aria-current="page">{category.title}</span>
+    </nav>
+    <header class="page-head items-head">
+      <h1><Lettering text={category.title} /></h1>
+      <p class="lede">{category.lede}</p>
+    </header>
+
+    {category.stats === "vehicle" && <KeepLegend one={category.one} />}
+
+    <section
+      class="item-board"
+      data-items={category.id}
+      data-one={category.one}
+      data-many={category.many}
+      aria-label={category.title}
+    >
+      <div class="items-tools">
+        <div class="items-tools-row">
+          <label class="items-sort">
+            <span>Sort by</span>
+            <select data-items-sort>
+              {category.sorts.map((sort) => <option value={sort.key}>{sort.label}</option>)}
+            </select>
+          </label>
+          <label class="done items-now">
+            <input type="checkbox" data-items-now />
+            <span class="done-box" aria-hidden="true"></span>
+            <span class="done-text">Only show what I can get now</span>
+          </label>
+        </div>
+        {
+          category.groups.length > 1 && (
+            <div class="filter" role="group" aria-label="Filter by class">
+              <button type="button" class="filter-chip" data-items-group-all aria-pressed="true">
+                <span>All</span>
+                <span class="filter-count" data-items-count>
+                  {counts.open}
+                </span>
+              </button>
+              {category.groups.map((group) => {
+                const open = category.items.filter((item) => item.group.id === group.id && item.chapter <= startChapter).length;
+                return (
+                  <button
+                    type="button"
+                    class="filter-chip"
+                    data-items-group={group.id}
+                    aria-pressed="false"
+                    hidden={open === 0}
+                  >
+                    <Icon name={group.icon} />
+                    <span>{group.label}</span>
+                    <span class="filter-count" data-items-count>
+                      {open}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          )
+        }
+      </div>
+
+      <p class="items-status" data-items-status data-focus-target tabindex="-1" aria-live="polite">
+        Showing {count(counts.open)}.
+        {counts.later > 0 && ` ${counts.later} more ${counts.later === 1 ? "unlocks" : "unlock"} later in the story.`}
+      </p>
+
+      <ul class="item-grid" data-items-list>
+        {category.items.map((item, index) => <ItemCard item={item} order={index} upgradeGuide={hasGuide} />)}
+      </ul>
+
+      <p class="locked-note" data-items-empty hidden={counts.open > 0}>
+        <Icon name="none" />
+        <span>Nothing to show. Try another class, or untick "Only show what I can get now".</span>
+        <button type="button" class="button" data-items-reset>
+          <span>Show everything</span>
+        </button>
+      </p>
+
+      {
+        category.laterChapters.length > 0 && (
+          <div class="locked" data-items-locked>
+            <h2>Locked for now</h2>
+            <p class="section-note">
+              These unlock later in the story. Their names and pictures stay hidden until you get there.
+            </p>
+            {category.laterChapters.map(({ chapter, items }) => (
+              <div class="locked-group" data-locked-group data-lock-chapter={chapter}>
+                <p class="locked-head">
+                  <span class="locked-title">
+                    <Icon name="lock" />
+                    <span>
+                      <span data-locked-count>{count(items.length)}</span> locked until chapter {chapter}
+                    </span>
+                  </span>
+                  <button type="button" class="button" data-chapter-set={chapter}>
+                    <span>I've reached chapter {chapter}</span>
+                  </button>
+                </p>
+                <ul class="locked-tiles">
+                  {items.map((item) => (
+                    <li class="locked-tile" data-locked-tile data-item-chapter={chapter} data-group={item.group.id}>
+                      <Icon name="lock" />
+                      <span>
+                        <span class="sr-only">Unlocks in </span>Chapter {chapter}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        )
+      }
+    </section>
+
+    {guideKind && <UpgradeGuide kind={guideKind} many={category.stats === "weapon" ? "weapons" : "vehicles"} />}
+
+    <nav class="elsewhere" aria-labelledby="elsewhere-title">
+      <h2 id="elsewhere-title">Other things you can get</h2>
+      <CategoryTiles small skip={category.id} />
+    </nav>
+  </main>
+  <MapLightbox />
+</Page>

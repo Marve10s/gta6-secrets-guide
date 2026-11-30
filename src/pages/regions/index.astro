@@ -1,0 +1,20 @@
+---
+import Lettering from "../../components/Lettering.astro";
+import RegionPostcards from "../../components/RegionPostcards.astro";
+import { regions } from "../../data/catalog";
+import Page from "../../layouts/Page.astro";
+---
+
+<Page
+  title="Regions"
+  description="Hidden missions and secrets in every region of Leonida: what to do and what you win."
+  section="regions"
+  phrases={["Regions", ...regions.map(({ guide }) => guide.name)]}
+>
+  <main id="main" class="page">
+    <header class="page-head">
+      <h1><Lettering text="Regions" /></h1>
+    </header>
+    <RegionPostcards small={false} />
+  </main>
+</Page>

@@ -1,0 +1,2684 @@
+{
+  "ride-nancy-s-crawler": {
+    "x": 0.4392,
+    "y": 0.1797,
+    "photo": null,
+    "label": "Shore between Grayson and Moreau",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-006",
+    "confidence": "high"
+  },
+  "ride-declasse-ghosts-exposed-parkland": {
+    "x": 0.3015,
+    "y": 0.5364,
+    "photo": "/images/locations/ride-declasse-ghosts-exposed-parkland.webp",
+    "label": "Capri",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-055",
+    "confidence": "high"
+  },
+  "ride-invetero-spiderweb-coquette": {
+    "x": 0.6135,
+    "y": 0.7928,
+    "photo": "/images/locations/ride-invetero-spiderweb-coquette.webp",
+    "label": "Key Lento",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-107",
+    "confidence": "high"
+  },
+  "ride-classique-emancipator-stallion": {
+    "x": 0.5016,
+    "y": 0.3482,
+    "photo": "/images/locations/ride-classique-emancipator-stallion.webp",
+    "label": "Frogswater",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-028",
+    "confidence": "high"
+  },
+  "ride-declasse-cousin-carlo-s-akane": {
+    "x": 0.5381,
+    "y": 0.8508,
+    "photo": "/images/locations/ride-declasse-cousin-carlo-s-akane.webp",
+    "label": "Key Lento",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-085",
+    "confidence": "high"
+  },
+  "ride-schyster-flower-child-woodland": {
+    "x": 0.5423,
+    "y": 0.8485,
+    "photo": "/images/locations/ride-schyster-flower-child-woodland.webp",
+    "label": "Key Lento",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-095",
+    "confidence": "high"
+  },
+  "ride-vapid-shrimp-and-save-shifter": {
+    "x": 0.5526,
+    "y": 0.8397,
+    "photo": "/images/locations/ride-vapid-shrimp-and-save-shifter.webp",
+    "label": "Key Lento",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-084",
+    "confidence": "high"
+  },
+  "ride-seashark-revolutionary-azure": {
+    "x": 0.5486,
+    "y": 0.8375,
+    "photo": "/images/locations/ride-seashark-revolutionary-azure.webp",
+    "label": "Key Lento",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-109",
+    "confidence": "high"
+  },
+  "ride-nagasaki-rudolph-tao": {
+    "x": 0.5557,
+    "y": 0.8315,
+    "photo": "/images/locations/ride-nagasaki-rudolph-tao.webp",
+    "label": "Key Lento",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-083",
+    "confidence": "high"
+  },
+  "ride-shitzu-street-art-squalo": {
+    "x": 0.5637,
+    "y": 0.8205,
+    "photo": "/images/locations/ride-shitzu-street-art-squalo.webp",
+    "label": "Key Lento",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-093",
+    "confidence": "high"
+  },
+  "ride-imponte-turbo-ruiner": {
+    "x": 0.5902,
+    "y": 0.816,
+    "photo": "/images/locations/ride-imponte-turbo-ruiner.webp",
+    "label": "Key Lento",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-098",
+    "confidence": "high"
+  },
+  "ride-bravado-tropic-dawn-youga": {
+    "x": 0.5998,
+    "y": 0.809,
+    "photo": "/images/locations/ride-bravado-tropic-dawn-youga.webp",
+    "label": "Key Lento",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-082",
+    "confidence": "high"
+  },
+  "ride-vapid-driveshaft-hustler": {
+    "x": 0.6048,
+    "y": 0.8066,
+    "photo": "/images/locations/ride-vapid-driveshaft-hustler.webp",
+    "label": "Key Lento",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-121",
+    "confidence": "high"
+  },
+  "ride-declasse-twinstripe-vigero": {
+    "x": 0.5249,
+    "y": 0.8505,
+    "photo": "/images/locations/ride-declasse-twinstripe-vigero.webp",
+    "label": "Key Lento",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-088",
+    "confidence": "high"
+  },
+  "ride-lure-predator-rainbow-ripple-l20s": {
+    "x": 0.4774,
+    "y": 0.7981,
+    "photo": "/images/locations/ride-lure-predator-rainbow-ripple-l20s.webp",
+    "label": "Gambit Bay",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-081",
+    "confidence": "high"
+  },
+  "ride-airgator-dr-sheehan-s-airboat": {
+    "x": 0.4795,
+    "y": 0.7339,
+    "photo": null,
+    "label": "Watson Bay",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-079",
+    "confidence": "high"
+  },
+  "ride-seashark-westbound-azure": {
+    "x": 0.4773,
+    "y": 0.7251,
+    "photo": "/images/locations/ride-seashark-westbound-azure.webp",
+    "label": "Pelican Valley",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-078",
+    "confidence": "high"
+  },
+  "ride-lure-predator-cold-case-l35p": {
+    "x": 0.4279,
+    "y": 0.7261,
+    "photo": null,
+    "label": "Watson Bay",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-285",
+    "confidence": "high"
+  },
+  "ride-vapid-rocket-slamvan": {
+    "x": 0.4369,
+    "y": 0.692,
+    "photo": null,
+    "label": "Watson Bay",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-282",
+    "confidence": "high"
+  },
+  "ride-osprey-driveshaft-journey": {
+    "x": 0.4377,
+    "y": 0.6865,
+    "photo": "/images/locations/ride-osprey-driveshaft-journey.webp",
+    "label": "Watson Bay",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-280",
+    "confidence": "high"
+  },
+  "ride-canis-black-moth-kamacho": {
+    "x": 0.4366,
+    "y": 0.6785,
+    "photo": "/images/locations/ride-canis-black-moth-kamacho.webp",
+    "label": "Watson Bay",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-071",
+    "confidence": "high"
+  },
+  "ride-nagasaki-azalea-street-blazer": {
+    "x": 0.4516,
+    "y": 0.6845,
+    "photo": "/images/locations/ride-nagasaki-azalea-street-blazer.webp",
+    "label": "Watson Bay",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-279",
+    "confidence": "high"
+  },
+  "ride-osprey-erotic-journey": {
+    "x": 0.4679,
+    "y": 0.6836,
+    "photo": null,
+    "label": "Watson Bay",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-277",
+    "confidence": "high"
+  },
+  "ride-bravado-king-of-swing-youga": {
+    "x": 0.4731,
+    "y": 0.6882,
+    "photo": null,
+    "label": "Watson Bay",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-281",
+    "confidence": "high"
+  },
+  "ride-declasse-mountain-yosemite": {
+    "x": 0.4802,
+    "y": 0.6833,
+    "photo": "/images/locations/ride-declasse-mountain-yosemite.webp",
+    "label": "Watson Bay",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-073",
+    "confidence": "high"
+  },
+  "ride-brute-cherry-popper-boxville": {
+    "x": 0.471,
+    "y": 0.659,
+    "photo": "/images/locations/ride-brute-cherry-popper-boxville.webp",
+    "label": "Watson Bay",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-067",
+    "confidence": "high"
+  },
+  "ride-western-magma-cliffhanger": {
+    "x": 0.4093,
+    "y": 0.6776,
+    "photo": "/images/locations/ride-western-magma-cliffhanger.webp",
+    "label": "Watson Bay",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-070",
+    "confidence": "high"
+  },
+  "ride-imponte-soaring-phoenix": {
+    "x": 0.4086,
+    "y": 0.6845,
+    "photo": null,
+    "label": "Watson Bay",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-278",
+    "confidence": "high"
+  },
+  "ride-vapid-venomous-marshall": {
+    "x": 0.5297,
+    "y": 0.7045,
+    "photo": null,
+    "label": "Near Hamlet (one of three spawns)",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-283",
+    "confidence": "medium"
+  },
+  "ride-bf-blood-moon-bandito": {
+    "x": 0.53,
+    "y": 0.7059,
+    "photo": null,
+    "label": "Boone Speedway",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-077",
+    "confidence": "high"
+  },
+  "ride-bravado-driveshaft-banshee": {
+    "x": 0.537,
+    "y": 0.708,
+    "photo": "/images/locations/ride-bravado-driveshaft-banshee.webp",
+    "label": "Hamlet",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-103",
+    "confidence": "high"
+  },
+  "ride-lcc-midnight-sun-avarus": {
+    "x": 0.5518,
+    "y": 0.6972,
+    "photo": null,
+    "label": "Hamlet",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-075",
+    "confidence": "high"
+  },
+  "ride-tuff-immortal-bmx": {
+    "x": 0.5666,
+    "y": 0.6869,
+    "photo": null,
+    "label": "Hamlet",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-074",
+    "confidence": "high"
+  },
+  "ride-albany-teniente-manana": {
+    "x": 0.5734,
+    "y": 0.7011,
+    "photo": null,
+    "label": "Hamlet",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-076",
+    "confidence": "high"
+  },
+  "ride-lapwing-pussycat-mammatus": {
+    "x": 0.552,
+    "y": 0.7527,
+    "photo": null,
+    "label": "Pelican Valley, Grassrivers",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-286",
+    "confidence": "high"
+  },
+  "ride-granforma-tsunami-zorrusso": {
+    "x": 0.667,
+    "y": 0.6659,
+    "photo": "/images/locations/ride-granforma-tsunami-zorrusso.webp",
+    "label": "Peacock Estates",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-068",
+    "confidence": "high"
+  },
+  "ride-albany-booty-bang-cavalcade": {
+    "x": 0.6685,
+    "y": 0.666,
+    "photo": null,
+    "label": "Peacock Estates",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-275",
+    "confidence": "high"
+  },
+  "ride-grotti-dolce-vita-rsx": {
+    "x": 0.659,
+    "y": 0.6576,
+    "photo": null,
+    "label": "Peacock Estates (extra spawn)",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#vehicle-spawn-098",
+    "confidence": "medium"
+  },
+  "ride-principe-thicc-esskey": {
+    "x": 0.6236,
+    "y": 0.6224,
+    "photo": null,
+    "label": "Southside",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-274",
+    "confidence": "high"
+  },
+  "ride-imponte-bloodbath-phoenix": {
+    "x": 0.6425,
+    "y": 0.6023,
+    "photo": "/images/locations/ride-imponte-bloodbath-phoenix.webp",
+    "label": "Salton",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-062",
+    "confidence": "high"
+  },
+  "ride-pfister-gentrifier-comet": {
+    "x": 0.6402,
+    "y": 0.6001,
+    "photo": null,
+    "label": "Salton",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-272",
+    "confidence": "high"
+  },
+  "ride-ubermacht-booty-fcr-1000": {
+    "x": 0.6142,
+    "y": 0.5866,
+    "photo": "/images/locations/ride-ubermacht-booty-fcr-1000.webp",
+    "label": "VCIA",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-269",
+    "confidence": "high"
+  },
+  "ride-calder-ocean-pearl-cb69": {
+    "x": 0.697,
+    "y": 0.5935,
+    "photo": null,
+    "label": "Tequesta",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-270",
+    "confidence": "high"
+  },
+  "ride-pegassi-mojito-tempesta": {
+    "x": 0.7118,
+    "y": 0.5962,
+    "photo": null,
+    "label": "Tequesta Retreat",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-271",
+    "confidence": "high"
+  },
+  "ride-progen-black-widow-emerus": {
+    "x": 0.8148,
+    "y": 0.5587,
+    "photo": "/images/locations/ride-progen-black-widow-emerus.webp",
+    "label": "Port Vice City",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-296",
+    "confidence": "high"
+  },
+  "ride-calder-mosaic-dibnah": {
+    "x": 0.8387,
+    "y": 0.6179,
+    "photo": null,
+    "label": "Dalton Island",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-273",
+    "confidence": "high"
+  },
+  "ride-declasse-caliente-picador": {
+    "x": 0.4787,
+    "y": 0.6366,
+    "photo": null,
+    "label": "North Mariana County",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-065",
+    "confidence": "high"
+  },
+  "ride-vapid-cultivator-sandking": {
+    "x": 0.3857,
+    "y": 0.5928,
+    "photo": null,
+    "label": "North Mariana County",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-060",
+    "confidence": "high"
+  },
+  "ride-bravado-gator-shack-bison": {
+    "x": 0.3717,
+    "y": 0.6059,
+    "photo": "/images/locations/ride-bravado-gator-shack-bison.webp",
+    "label": "Gator Shack, Big Pine",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-108",
+    "confidence": "high"
+  },
+  "ride-western-peacock-sovereign": {
+    "x": 0.3291,
+    "y": 0.5761,
+    "photo": "/images/locations/ride-western-peacock-sovereign.webp",
+    "label": "Grassrivers",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-100",
+    "confidence": "high"
+  },
+  "ride-declasse-beach-candy-bobcat": {
+    "x": 0.3082,
+    "y": 0.5963,
+    "photo": "/images/locations/ride-declasse-beach-candy-bobcat.webp",
+    "label": "Bobcat Key",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-061",
+    "confidence": "high"
+  },
+  "ride-lapwing-stolen-valor-300-h": {
+    "x": 0.3471,
+    "y": 0.6512,
+    "photo": "/images/locations/ride-lapwing-stolen-valor-300-h.webp",
+    "label": "Bobcat Key",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-066",
+    "confidence": "high"
+  },
+  "ride-lapwing-blazing-mallard": {
+    "x": 0.3505,
+    "y": 0.6537,
+    "photo": "/images/locations/ride-lapwing-blazing-mallard.webp",
+    "label": "Bobcat Key",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-111",
+    "confidence": "high"
+  },
+  "ride-vapid-citrus-ganado": {
+    "x": 0.3658,
+    "y": 0.543,
+    "photo": "/images/locations/ride-vapid-citrus-ganado.webp",
+    "label": "Capri",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-257",
+    "confidence": "high"
+  },
+  "ride-vapid-jackals-caracara": {
+    "x": 0.3166,
+    "y": 0.5479,
+    "photo": "/images/locations/ride-vapid-jackals-caracara.webp",
+    "label": "Capri",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-264",
+    "confidence": "high"
+  },
+  "ride-declasse-bugstars-burrito": {
+    "x": 0.3076,
+    "y": 0.5405,
+    "photo": "/images/locations/ride-declasse-bugstars-burrito.webp",
+    "label": "Capri",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-059",
+    "confidence": "high"
+  },
+  "ride-maibatsu-party-girl-penumbra": {
+    "x": 0.3028,
+    "y": 0.528,
+    "photo": null,
+    "label": "Capri",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-252",
+    "confidence": "high"
+  },
+  "ride-sirius-springtime-sungrazer": {
+    "x": 0.2886,
+    "y": 0.529,
+    "photo": null,
+    "label": "Capri",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-253",
+    "confidence": "high"
+  },
+  "ride-invetero-enforcer-coquette": {
+    "x": 0.2764,
+    "y": 0.5305,
+    "photo": "/images/locations/ride-invetero-enforcer-coquette.webp",
+    "label": "Capri",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-053",
+    "confidence": "high"
+  },
+  "ride-vapid-red-hot-hustler": {
+    "x": 0.2703,
+    "y": 0.5377,
+    "photo": "/images/locations/ride-vapid-red-hot-hustler.webp",
+    "label": "Capri",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-056",
+    "confidence": "high"
+  },
+  "ride-pfister-buttermilk-comet-retro": {
+    "x": 0.2507,
+    "y": 0.5209,
+    "photo": null,
+    "label": "Capri",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-249",
+    "confidence": "high"
+  },
+  "ride-progen-seaspray-emerus": {
+    "x": 0.251,
+    "y": 0.5096,
+    "photo": "/images/locations/ride-progen-seaspray-emerus.webp",
+    "label": "Capri Sound",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-130",
+    "confidence": "high"
+  },
+  "ride-pegassi-splattered-vitello": {
+    "x": 0.2667,
+    "y": 0.5099,
+    "photo": "/images/locations/ride-pegassi-splattered-vitello.webp",
+    "label": "Capri",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-115",
+    "confidence": "high"
+  },
+  "ride-bravado-acid-youga": {
+    "x": 0.2939,
+    "y": 0.4987,
+    "photo": null,
+    "label": "Capri",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-239",
+    "confidence": "high"
+  },
+  "ride-western-driveshaft-sovereign": {
+    "x": 0.2942,
+    "y": 0.4983,
+    "photo": null,
+    "label": "Capri",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-237",
+    "confidence": "high"
+  },
+  "ride-bravado-elven-queen-youga": {
+    "x": 0.2938,
+    "y": 0.4978,
+    "photo": null,
+    "label": "Capri",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-047",
+    "confidence": "high"
+  },
+  "ride-vapid-smush-ganado": {
+    "x": 0.3695,
+    "y": 0.4955,
+    "photo": null,
+    "label": "South Kelly County",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-046",
+    "confidence": "medium"
+  },
+  "ride-maibatsu-pacific-manchez": {
+    "x": 0.3876,
+    "y": 0.4875,
+    "photo": null,
+    "label": "South Kelly County",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-136",
+    "confidence": "high"
+  },
+  "ride-declasse-battler-picador": {
+    "x": 0.4024,
+    "y": 0.5156,
+    "photo": "/images/locations/ride-declasse-battler-picador.webp",
+    "label": "South Kelly County",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-149",
+    "confidence": "high"
+  },
+  "ride-nagasaki-bogskimmer-sea-sparrow": {
+    "x": 0.4598,
+    "y": 0.4938,
+    "photo": null,
+    "label": "Buckskin Swamp",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-234",
+    "confidence": "high"
+  },
+  "ride-airgator-naughty-boy-airboat": {
+    "x": 0.4891,
+    "y": 0.4763,
+    "photo": null,
+    "label": "Emerald Springs",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-043",
+    "confidence": "high"
+  },
+  "ride-maibatsu-swampy-sal-s-caddy": {
+    "x": 0.5185,
+    "y": 0.4722,
+    "photo": null,
+    "label": "Emerald Springs",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-222",
+    "confidence": "high"
+  },
+  "ride-canis-gunrunner-kamacho": {
+    "x": 0.5847,
+    "y": 0.5061,
+    "photo": "/images/locations/ride-canis-gunrunner-kamacho.webp",
+    "label": "Balsero, Vice City",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-048",
+    "confidence": "high"
+  },
+  "ride-western-cultist-nightblade": {
+    "x": 0.604,
+    "y": 0.5233,
+    "photo": "/images/locations/ride-western-cultist-nightblade.webp",
+    "label": "Salton",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-251",
+    "confidence": "high"
+  },
+  "ride-pegassi-raul-s-tempesta": {
+    "x": 0.6164,
+    "y": 0.5174,
+    "photo": null,
+    "label": "Salton, Vice City",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-245",
+    "confidence": "high"
+  },
+  "ride-tuff-millionaire-bmx": {
+    "x": 0.6508,
+    "y": 0.517,
+    "photo": "/images/locations/ride-tuff-millionaire-bmx.webp",
+    "label": "Little Cuba",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-244",
+    "confidence": "high"
+  },
+  "ride-benefactor-nightlight-schafter": {
+    "x": 0.6622,
+    "y": 0.5186,
+    "photo": "/images/locations/ride-benefactor-nightlight-schafter.webp",
+    "label": "Little Cuba",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-050",
+    "confidence": "high"
+  },
+  "ride-principe-emilio-s-lectro": {
+    "x": 0.6632,
+    "y": 0.5042,
+    "photo": "/images/locations/ride-principe-emilio-s-lectro.webp",
+    "label": "Rockridge",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-106",
+    "confidence": "high"
+  },
+  "ride-vapid-kinetic-dominator": {
+    "x": 0.658,
+    "y": 0.4913,
+    "photo": null,
+    "label": "Rockridge",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-233",
+    "confidence": "high"
+  },
+  "ride-declasse-pink-gin-tulip": {
+    "x": 0.6528,
+    "y": 0.4809,
+    "photo": "/images/locations/ride-declasse-pink-gin-tulip.webp",
+    "label": "La Perle",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-045",
+    "confidence": "high"
+  },
+  "ride-vapid-peppermint-stanier": {
+    "x": 0.665,
+    "y": 0.479,
+    "photo": null,
+    "label": "La Perle",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-225",
+    "confidence": "high"
+  },
+  "ride-ubermacht-bareback-cypher": {
+    "x": 0.6819,
+    "y": 0.4838,
+    "photo": null,
+    "label": "Crosstown",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-232",
+    "confidence": "high"
+  },
+  "ride-progen-honeycomb-emerus": {
+    "x": 0.6834,
+    "y": 0.4969,
+    "photo": null,
+    "label": "Crosstown",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-235",
+    "confidence": "high"
+  },
+  "ride-pegassi-lipgloss-vitello": {
+    "x": 0.683,
+    "y": 0.497,
+    "photo": null,
+    "label": "Crosstown",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-236",
+    "confidence": "high"
+  },
+  "ride-ubermacht-pop-art-cypher": {
+    "x": 0.7156,
+    "y": 0.5042,
+    "photo": null,
+    "label": "Bayside",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-241",
+    "confidence": "high"
+  },
+  "ride-albany-narcos-cavalcade": {
+    "x": 0.7235,
+    "y": 0.5165,
+    "photo": null,
+    "label": "Downtown",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-243",
+    "confidence": "high"
+  },
+  "ride-maibatsu-seashell-boomazoom": {
+    "x": 0.7557,
+    "y": 0.5201,
+    "photo": null,
+    "label": "Waxman Island, Vice City",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-247",
+    "confidence": "high"
+  },
+  "ride-pegassi-dante-s-vitello": {
+    "x": 0.7747,
+    "y": 0.5208,
+    "photo": "/images/locations/ride-pegassi-dante-s-vitello.webp",
+    "label": "Starfish Island",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-248",
+    "confidence": "high"
+  },
+  "ride-pfister-class-act-comet": {
+    "x": 0.7753,
+    "y": 0.5224,
+    "photo": "/images/locations/ride-pfister-class-act-comet.webp",
+    "label": "Starfish Island",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-052",
+    "confidence": "high"
+  },
+  "ride-benefactor-fatstaks-dubsta": {
+    "x": 0.7813,
+    "y": 0.5224,
+    "photo": "/images/locations/ride-benefactor-fatstaks-dubsta.webp",
+    "label": "Starfish Island",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-250",
+    "confidence": "high"
+  },
+  "ride-principe-burnished-alvino": {
+    "x": 0.79,
+    "y": 0.5163,
+    "photo": "/images/locations/ride-principe-burnished-alvino.webp",
+    "label": "Starfish Island",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-242",
+    "confidence": "high"
+  },
+  "ride-piccia-big-cat-furia": {
+    "x": 0.7938,
+    "y": 0.5079,
+    "photo": "/images/locations/ride-piccia-big-cat-furia.webp",
+    "label": "Starfish Island",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-101",
+    "confidence": "high"
+  },
+  "ride-benefactor-gilded-dubsta": {
+    "x": 0.7742,
+    "y": 0.5162,
+    "photo": "/images/locations/ride-benefactor-gilded-dubsta.webp",
+    "label": "Starfish Island",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-128",
+    "confidence": "high"
+  },
+  "ride-invetero-vice-vinyl-coquette": {
+    "x": 0.7764,
+    "y": 0.4853,
+    "photo": "/images/locations/ride-invetero-vice-vinyl-coquette.webp",
+    "label": "Vespucci Island",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-144",
+    "confidence": "high"
+  },
+  "ride-pfister-pink-licorice-astron": {
+    "x": 0.7688,
+    "y": 0.4831,
+    "photo": "/images/locations/ride-pfister-pink-licorice-astron.webp",
+    "label": "Rialto Islands",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-229",
+    "confidence": "medium"
+  },
+  "ride-pfister-bubblegum-growler": {
+    "x": 0.7686,
+    "y": 0.4831,
+    "photo": "/images/locations/ride-pfister-bubblegum-growler.webp",
+    "label": "Rialto Islands",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-230",
+    "confidence": "high"
+  },
+  "ride-progen-royal-ruby-emerus": {
+    "x": 0.7684,
+    "y": 0.4807,
+    "photo": "/images/locations/ride-progen-royal-ruby-emerus.webp",
+    "label": "Vespucci Island",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-044",
+    "confidence": "high"
+  },
+  "ride-buckingham-princess-jubilee": {
+    "x": 0.7545,
+    "y": 0.4781,
+    "photo": "/images/locations/ride-buckingham-princess-jubilee.webp",
+    "label": "Rialto Islands",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-145",
+    "confidence": "high"
+  },
+  "ride-maibatsu-nugget-boomazoom": {
+    "x": 0.7488,
+    "y": 0.479,
+    "photo": null,
+    "label": "Rialto Islands",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-226",
+    "confidence": "high"
+  },
+  "ride-pegassi-lustrous-toros": {
+    "x": 0.7929,
+    "y": 0.4773,
+    "photo": "/images/locations/ride-pegassi-lustrous-toros.webp",
+    "label": "Rialto Islands",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-140",
+    "confidence": "high"
+  },
+  "ride-annis-chameleon-elegy": {
+    "x": 0.8323,
+    "y": 0.4838,
+    "photo": null,
+    "label": "Ocean Beach",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-231",
+    "confidence": "high"
+  },
+  "ride-declasse-seafoam-picador": {
+    "x": 0.8516,
+    "y": 0.4802,
+    "photo": null,
+    "label": "Ocean Beach",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-228",
+    "confidence": "high"
+  },
+  "ride-pegassi-gold-rush-tempesta": {
+    "x": 0.866,
+    "y": 0.4997,
+    "photo": null,
+    "label": "Ocean Beach",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-240",
+    "confidence": "high"
+  },
+  "ride-albany-cereza-manana": {
+    "x": 0.862,
+    "y": 0.518,
+    "photo": null,
+    "label": "Ocean Beach",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-246",
+    "confidence": "high"
+  },
+  "ride-pfister-hornet-growler": {
+    "x": 0.842,
+    "y": 0.5485,
+    "photo": "/images/locations/ride-pfister-hornet-growler.webp",
+    "label": "Ocean Beach",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-141",
+    "confidence": "high"
+  },
+  "ride-maibatsu-speedy-boomazoom": {
+    "x": 0.7336,
+    "y": 0.5389,
+    "photo": null,
+    "label": "Little Cuba",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-254",
+    "confidence": "high"
+  },
+  "ride-buckingham-dragonfly-volatus": {
+    "x": 0.7046,
+    "y": 0.5498,
+    "photo": null,
+    "label": "Downtown, Vice City",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-265",
+    "confidence": "high"
+  },
+  "ride-dundreary-cherry-bomb-chino": {
+    "x": 0.6448,
+    "y": 0.5307,
+    "photo": null,
+    "label": "Little Cuba",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-054",
+    "confidence": "high"
+  },
+  "ride-buckingham-atlantic-volatus": {
+    "x": 0.6105,
+    "y": 0.5548,
+    "photo": null,
+    "label": "Vice City International Airport",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-266",
+    "confidence": "high"
+  },
+  "ride-bravado-love-fist-youga": {
+    "x": 0.5738,
+    "y": 0.5432,
+    "photo": null,
+    "label": "Vice City International Airport",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-258",
+    "confidence": "high"
+  },
+  "ride-buckingham-love-fist-shamal": {
+    "x": 0.5731,
+    "y": 0.5428,
+    "photo": null,
+    "label": "Vice City International Airport",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-256",
+    "confidence": "high"
+  },
+  "ride-lapwing-booty-bang-nimbus": {
+    "x": 0.5656,
+    "y": 0.5413,
+    "photo": null,
+    "label": "Vice City International Airport",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-255",
+    "confidence": "high"
+  },
+  "ride-declasse-blue-silk-walton": {
+    "x": 0.6351,
+    "y": 0.4794,
+    "photo": null,
+    "label": "Rockridge",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-227",
+    "confidence": "high"
+  },
+  "ride-declasse-flamingo-bobcat": {
+    "x": 0.2177,
+    "y": 0.5647,
+    "photo": "/images/locations/ride-declasse-flamingo-bobcat.webp",
+    "label": "Belpoint",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-267",
+    "confidence": "high"
+  },
+  "ride-vapid-darkling-dominator": {
+    "x": 0.2938,
+    "y": 0.4262,
+    "photo": "/images/locations/ride-vapid-darkling-dominator.webp",
+    "label": "Gellhorn International Raceway",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-204",
+    "confidence": "high"
+  },
+  "ride-annis-drifter-elegy": {
+    "x": 0.2961,
+    "y": 0.4193,
+    "photo": "/images/locations/ride-annis-drifter-elegy.webp",
+    "label": "Gellhorn International Raceway",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-116",
+    "confidence": "high"
+  },
+  "ride-dundreary-sal-s-chino": {
+    "x": 0.3173,
+    "y": 0.4088,
+    "photo": null,
+    "label": "Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-203",
+    "confidence": "high"
+  },
+  "ride-maibatsu-yesteryear-boomazoom": {
+    "x": 0.3188,
+    "y": 0.4068,
+    "photo": "/images/locations/ride-maibatsu-yesteryear-boomazoom.webp",
+    "label": "Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-122",
+    "confidence": "high"
+  },
+  "ride-walter-ghost-cruiser": {
+    "x": 0.3248,
+    "y": 0.3903,
+    "photo": "/images/locations/ride-walter-ghost-cruiser.webp",
+    "label": "Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-037",
+    "confidence": "high"
+  },
+  "ride-emperor-moses-sultan": {
+    "x": 0.3161,
+    "y": 0.3823,
+    "photo": null,
+    "label": "Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-200",
+    "confidence": "high"
+  },
+  "ride-bf-beer-buggy-bandito": {
+    "x": 0.2397,
+    "y": 0.3746,
+    "photo": "/images/locations/ride-bf-beer-buggy-bandito.webp",
+    "label": "Wild Hog Point",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-126",
+    "confidence": "high"
+  },
+  "ride-maibatsu-pharaoh-sanchez": {
+    "x": 0.2384,
+    "y": 0.3942,
+    "photo": "/images/locations/ride-maibatsu-pharaoh-sanchez.webp",
+    "label": "Wild Hog Point",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-094",
+    "confidence": "high"
+  },
+  "ride-airgator-will-o-the-wisp-airboat": {
+    "x": 0.4882,
+    "y": 0.4452,
+    "photo": null,
+    "label": "Buckskin Swamp",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-207",
+    "confidence": "high"
+  },
+  "ride-airgator-kowaachobee-airboat": {
+    "x": 0.4867,
+    "y": 0.46,
+    "photo": "/images/locations/ride-airgator-kowaachobee-airboat.webp",
+    "label": "Buckskin Swamp",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-213",
+    "confidence": "high"
+  },
+  "ride-maibatsu-camo-caddy": {
+    "x": 0.5026,
+    "y": 0.4686,
+    "photo": null,
+    "label": "Buckskin Swamp",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-220",
+    "confidence": "high"
+  },
+  "ride-airgator-big-game-airboat": {
+    "x": 0.5198,
+    "y": 0.4666,
+    "photo": null,
+    "label": "Emerald Springs",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-218",
+    "confidence": "high"
+  },
+  "ride-ubermacht-glitterbomb-apoc": {
+    "x": 0.6398,
+    "y": 0.4077,
+    "photo": null,
+    "label": "Belville",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-202",
+    "confidence": "high"
+  },
+  "ride-gallivanter-pink-sunset-baller": {
+    "x": 0.6578,
+    "y": 0.413,
+    "photo": "/images/locations/ride-gallivanter-pink-sunset-baller.webp",
+    "label": "Belville",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-119",
+    "confidence": "high"
+  },
+  "ride-ocelot-bloodless-jugular": {
+    "x": 0.6444,
+    "y": 0.3932,
+    "photo": "/images/locations/ride-ocelot-bloodless-jugular.webp",
+    "label": "Belville",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-038",
+    "confidence": "high"
+  },
+  "ride-buckingham-bourbon-windsor": {
+    "x": 0.709,
+    "y": 0.4465,
+    "photo": "/images/locations/ride-buckingham-bourbon-windsor.webp",
+    "label": "Sound4Sound, Stockyard",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-040",
+    "confidence": "high"
+  },
+  "ride-dinka-crushed-velvet-double-t": {
+    "x": 0.7102,
+    "y": 0.4486,
+    "photo": null,
+    "label": "Stockyard",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-208",
+    "confidence": "high"
+  },
+  "ride-benefactor-dwnply-s-schutzen": {
+    "x": 0.7051,
+    "y": 0.4555,
+    "photo": null,
+    "label": "Stockyard",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-210",
+    "confidence": "high"
+  },
+  "ride-vapid-anarchist-dominator": {
+    "x": 0.7061,
+    "y": 0.4635,
+    "photo": "/images/locations/ride-vapid-anarchist-dominator.webp",
+    "label": "Bayside, Vice City",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-216",
+    "confidence": "high"
+  },
+  "ride-pegassi-charred-toros": {
+    "x": 0.6857,
+    "y": 0.457,
+    "photo": "/images/locations/ride-pegassi-charred-toros.webp",
+    "label": "La Perle",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-041",
+    "confidence": "high"
+  },
+  "ride-declasse-tap-tap-walton": {
+    "x": 0.6728,
+    "y": 0.463,
+    "photo": null,
+    "label": "La Perle",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-214",
+    "confidence": "high"
+  },
+  "ride-dinka-diy-chavos": {
+    "x": 0.6813,
+    "y": 0.4689,
+    "photo": null,
+    "label": "La Perle",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-221",
+    "confidence": "high"
+  },
+  "ride-calder-dot-matrix-dibnah": {
+    "x": 0.7635,
+    "y": 0.4676,
+    "photo": "/images/locations/ride-calder-dot-matrix-dibnah.webp",
+    "label": "Rialto Islands",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-219",
+    "confidence": "high"
+  },
+  "ride-benefactor-red-queen-dubsta": {
+    "x": 0.7624,
+    "y": 0.432,
+    "photo": null,
+    "label": "Leaf Links",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-205",
+    "confidence": "high"
+  },
+  "ride-vapid-brimstone-golfer": {
+    "x": 0.7928,
+    "y": 0.4244,
+    "photo": "/images/locations/ride-vapid-brimstone-golfer.webp",
+    "label": "Leaf Links",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-039",
+    "confidence": "high"
+  },
+  "ride-gallivanter-big-shot-baller-std": {
+    "x": 0.8445,
+    "y": 0.4329,
+    "photo": null,
+    "label": "Washington Beach",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-206",
+    "confidence": "high"
+  },
+  "ride-western-oxygen-zombie-bobber": {
+    "x": 0.8387,
+    "y": 0.4489,
+    "photo": null,
+    "label": "Washington Beach",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-209",
+    "confidence": "high"
+  },
+  "ride-western-malibu-zombie-bobber": {
+    "x": 0.8549,
+    "y": 0.4637,
+    "photo": null,
+    "label": "Vice Beach",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-217",
+    "confidence": "high"
+  },
+  "ride-pegassi-valiant-tempesta": {
+    "x": 0.8547,
+    "y": 0.4679,
+    "photo": "/images/locations/ride-pegassi-valiant-tempesta.webp",
+    "label": "Vice Beach",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-042",
+    "confidence": "high"
+  },
+  "ride-piccia-dragon-gate-furia": {
+    "x": 0.8671,
+    "y": 0.4633,
+    "photo": null,
+    "label": "Vice Beach",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-215",
+    "confidence": "high"
+  },
+  "ride-albany-cotton-candy-devanity": {
+    "x": 0.7883,
+    "y": 0.3714,
+    "photo": null,
+    "label": "Waning Sands",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-198",
+    "confidence": "high"
+  },
+  "ride-ascot-queen-bee-paragon": {
+    "x": 0.7858,
+    "y": 0.3692,
+    "photo": "/images/locations/ride-ascot-queen-bee-paragon.webp",
+    "label": "Waning Sands",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-196",
+    "confidence": "high"
+  },
+  "ride-buckingham-gold-scarab-windsor": {
+    "x": 0.7816,
+    "y": 0.3626,
+    "photo": null,
+    "label": "Waning Sands",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-129",
+    "confidence": "high"
+  },
+  "ride-maibatsu-lowrider-caddy": {
+    "x": 0.7748,
+    "y": 0.3556,
+    "photo": null,
+    "label": "Dwindle Wood",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-192",
+    "confidence": "high"
+  },
+  "ride-maibatsu-donk-boomazoom": {
+    "x": 0.7748,
+    "y": 0.3551,
+    "photo": "/images/locations/ride-maibatsu-donk-boomazoom.webp",
+    "label": "Vinewood Beach",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-191",
+    "confidence": "high"
+  },
+  "ride-maibatsu-donk-caddy": {
+    "x": 0.7721,
+    "y": 0.3527,
+    "photo": null,
+    "label": "Dwindle Wood",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-189",
+    "confidence": "high"
+  },
+  "ride-maibatsu-lowrider-boomazoom": {
+    "x": 0.7711,
+    "y": 0.3505,
+    "photo": null,
+    "label": "Dwindle Wood",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-187",
+    "confidence": "high"
+  },
+  "ride-maibatsu-pink-champagne-caddy": {
+    "x": 0.7406,
+    "y": 0.3584,
+    "photo": null,
+    "label": "Waning Sands",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-194",
+    "confidence": "high"
+  },
+  "ride-maibatsu-memorial-sanchez": {
+    "x": 0.7304,
+    "y": 0.367,
+    "photo": null,
+    "label": "Waning Sands",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-195",
+    "confidence": "high"
+  },
+  "ride-classique-rampant-stallion": {
+    "x": 0.7068,
+    "y": 0.3372,
+    "photo": null,
+    "label": "Waning Sands",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-181",
+    "confidence": "high"
+  },
+  "ride-lapwing-black-dragon-mallard": {
+    "x": 0.6829,
+    "y": 0.3293,
+    "photo": null,
+    "label": "Waning Sands",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-177",
+    "confidence": "high"
+  },
+  "ride-buckingham-black-dragon-maverick": {
+    "x": 0.6823,
+    "y": 0.3288,
+    "photo": null,
+    "label": "Waning Sands",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-176",
+    "confidence": "high"
+  },
+  "ride-maibatsu-berserker-sanchez": {
+    "x": 0.6824,
+    "y": 0.3284,
+    "photo": null,
+    "label": "Waning Sands",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-175",
+    "confidence": "high"
+  },
+  "ride-maibatsu-glamor-caddy": {
+    "x": 0.6973,
+    "y": 0.3038,
+    "photo": null,
+    "label": "Mount Hailes Country Club",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-169",
+    "confidence": "high"
+  },
+  "ride-maibatsu-jackals-sanchez": {
+    "x": 0.7083,
+    "y": 0.2994,
+    "photo": null,
+    "label": "Waning Sands",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-168",
+    "confidence": "high"
+  },
+  "ride-maibatsu-celebration-caddy": {
+    "x": 0.6711,
+    "y": 0.279,
+    "photo": null,
+    "label": "Mount Hailes Country Club",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-164",
+    "confidence": "high"
+  },
+  "ride-maibatsu-punk-putter-caddy": {
+    "x": 0.6597,
+    "y": 0.2832,
+    "photo": null,
+    "label": "Mount Hailes Country Club",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-166",
+    "confidence": "high"
+  },
+  "ride-pegassi-gold-rope-infernus": {
+    "x": 0.5568,
+    "y": 0.3214,
+    "photo": null,
+    "label": "Ambrosia",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-022",
+    "confidence": "high"
+  },
+  "ride-willard-getaway-grouse": {
+    "x": 0.5581,
+    "y": 0.3301,
+    "photo": null,
+    "label": "Ambrosia",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-178",
+    "confidence": "high"
+  },
+  "ride-lcc-final-chapter-avarus": {
+    "x": 0.5608,
+    "y": 0.3334,
+    "photo": null,
+    "label": "Ambrosia",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-180",
+    "confidence": "high"
+  },
+  "ride-bravado-copperheads-gauntlet": {
+    "x": 0.5676,
+    "y": 0.3366,
+    "photo": "/images/locations/ride-bravado-copperheads-gauntlet.webp",
+    "label": "Ambrosia",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-026",
+    "confidence": "high"
+  },
+  "ride-bravado-allegiance-dorado": {
+    "x": 0.5588,
+    "y": 0.344,
+    "photo": null,
+    "label": "Ambrosia",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-183",
+    "confidence": "high"
+  },
+  "ride-bravado-devil-s-rope-gauntlet": {
+    "x": 0.5547,
+    "y": 0.3442,
+    "photo": "/images/locations/ride-bravado-devil-s-rope-gauntlet.webp",
+    "label": "Ambrosia",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-027",
+    "confidence": "high"
+  },
+  "ride-vapid-old-glory-caracara": {
+    "x": 0.5552,
+    "y": 0.3477,
+    "photo": null,
+    "label": "Ambrosia",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-186",
+    "confidence": "high"
+  },
+  "ride-jobuilt-1776-phantom": {
+    "x": 0.5739,
+    "y": 0.3515,
+    "photo": null,
+    "label": "Ambrosia",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-188",
+    "confidence": "high"
+  },
+  "ride-maibatsu-sweet-land-caddy": {
+    "x": 0.5852,
+    "y": 0.3567,
+    "photo": null,
+    "label": "Ambrosia",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-193",
+    "confidence": "high"
+  },
+  "ride-nagasaki-hung-carbon-rs": {
+    "x": 0.6141,
+    "y": 0.358,
+    "photo": "/images/locations/ride-nagasaki-hung-carbon-rs.webp",
+    "label": "Belville",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-031",
+    "confidence": "high"
+  },
+  "ride-buckingham-cellerica-shamal": {
+    "x": 0.6355,
+    "y": 0.3706,
+    "photo": null,
+    "label": "Belville",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-197",
+    "confidence": "high"
+  },
+  "ride-western-searing-zombie-bobber": {
+    "x": 0.6586,
+    "y": 0.3602,
+    "photo": "/images/locations/ride-western-searing-zombie-bobber.webp",
+    "label": "Belville",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-033",
+    "confidence": "high"
+  },
+  "ride-rugger-henshaw-rhode": {
+    "x": 0.5939,
+    "y": 0.3279,
+    "photo": null,
+    "label": "Lake Leonida",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-174",
+    "confidence": "high"
+  },
+  "ride-karin-trash-rebel": {
+    "x": 0.535,
+    "y": 0.3461,
+    "photo": null,
+    "label": "Ambrosia",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-185",
+    "confidence": "high"
+  },
+  "ride-sirius-holdout-sungrazer": {
+    "x": 0.5281,
+    "y": 0.3596,
+    "photo": "/images/locations/ride-sirius-holdout-sungrazer.webp",
+    "label": "Ambrosia",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-032",
+    "confidence": "high"
+  },
+  "ride-bravado-revenant-gauntlet": {
+    "x": 0.4887,
+    "y": 0.3353,
+    "photo": "/images/locations/ride-bravado-revenant-gauntlet.webp",
+    "label": "Ambrosia",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-096",
+    "confidence": "high"
+  },
+  "ride-vapid-beer-monster-marshall": {
+    "x": 0.4844,
+    "y": 0.3013,
+    "photo": null,
+    "label": "Thrillbilly Mud Club",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-020",
+    "confidence": "high"
+  },
+  "ride-bf-sludge-wraith-injection": {
+    "x": 0.4917,
+    "y": 0.2952,
+    "photo": null,
+    "label": "Thrillbilly Mud Club",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-019",
+    "confidence": "high"
+  },
+  "ride-declasse-trippin-picador": {
+    "x": 0.3992,
+    "y": 0.3433,
+    "photo": null,
+    "label": "Frogswater",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-182",
+    "confidence": "high"
+  },
+  "ride-karin-cheshire-rebel": {
+    "x": 0.3679,
+    "y": 0.3244,
+    "photo": "/images/locations/ride-karin-cheshire-rebel.webp",
+    "label": "Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-105",
+    "confidence": "high"
+  },
+  "ride-mer-can-love-buggy-outlaw": {
+    "x": 0.3255,
+    "y": 0.3241,
+    "photo": "/images/locations/ride-mer-can-love-buggy-outlaw.webp",
+    "label": "Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-110",
+    "confidence": "high"
+  },
+  "ride-declasse-beer-nuts-yosemite": {
+    "x": 0.3253,
+    "y": 0.3236,
+    "photo": "/images/locations/ride-declasse-beer-nuts-yosemite.webp",
+    "label": "Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-146",
+    "confidence": "high"
+  },
+  "ride-declasse-mud-crasher-rancher": {
+    "x": 0.3187,
+    "y": 0.3277,
+    "photo": "/images/locations/ride-declasse-mud-crasher-rancher.webp",
+    "label": "Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-117",
+    "confidence": "high"
+  },
+  "ride-bravado-circles-of-hell-youga": {
+    "x": 0.3217,
+    "y": 0.3298,
+    "photo": null,
+    "label": "Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-024",
+    "confidence": "high"
+  },
+  "ride-vapid-driveshaft-marshall": {
+    "x": 0.3208,
+    "y": 0.3311,
+    "photo": "/images/locations/ride-vapid-driveshaft-marshall.webp",
+    "label": "Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-113",
+    "confidence": "high"
+  },
+  "ride-shitzu-shining-sea-squalo": {
+    "x": 0.3077,
+    "y": 0.3302,
+    "photo": null,
+    "label": "Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-179",
+    "confidence": "high"
+  },
+  "ride-karin-busted-cheater-rebel": {
+    "x": 0.2824,
+    "y": 0.3623,
+    "photo": "/images/locations/ride-karin-busted-cheater-rebel.webp",
+    "label": "Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-034",
+    "confidence": "high"
+  },
+  "ride-lapwing-silver-bullet-mallard": {
+    "x": 0.2654,
+    "y": 0.3725,
+    "photo": null,
+    "label": "Wild Hog Point",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-199",
+    "confidence": "high"
+  },
+  "ride-declasse-fruit-outlet-walton": {
+    "x": 0.3075,
+    "y": 0.3664,
+    "photo": "/images/locations/ride-declasse-fruit-outlet-walton.webp",
+    "label": "Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-035",
+    "confidence": "high"
+  },
+  "ride-maibatsu-partytime-caddy": {
+    "x": 0.3079,
+    "y": 0.3668,
+    "photo": "/images/locations/ride-maibatsu-partytime-caddy.webp",
+    "label": "Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-104",
+    "confidence": "high"
+  },
+  "ride-del-perro-candyman-scorcher": {
+    "x": 0.3093,
+    "y": 0.3671,
+    "photo": "/images/locations/ride-del-perro-candyman-scorcher.webp",
+    "label": "Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-139",
+    "confidence": "high"
+  },
+  "ride-vapid-truth-justice-caracara": {
+    "x": 0.3133,
+    "y": 0.3688,
+    "photo": "/images/locations/ride-vapid-truth-justice-caracara.webp",
+    "label": "Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-036",
+    "confidence": "high"
+  },
+  "ride-dinka-she-s-all-that-blista": {
+    "x": 0.3185,
+    "y": 0.3733,
+    "photo": "/images/locations/ride-dinka-she-s-all-that-blista.webp",
+    "label": "Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-132",
+    "confidence": "high"
+  },
+  "ride-del-perro-glacier-erode": {
+    "x": 0.3193,
+    "y": 0.3532,
+    "photo": null,
+    "label": "Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-190",
+    "confidence": "high"
+  },
+  "ride-maibatsu-spec-ops-boomazoom": {
+    "x": 0.4266,
+    "y": 0.278,
+    "photo": null,
+    "label": "Manifest Canyon",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-163",
+    "confidence": "high"
+  },
+  "ride-bottcher-meteor-duster": {
+    "x": 0.4478,
+    "y": 0.2711,
+    "photo": null,
+    "label": "North Kelly County",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-162",
+    "confidence": "high"
+  },
+  "ride-declasse-flower-powered-rancher": {
+    "x": 0.5765,
+    "y": 0.2294,
+    "photo": "/images/locations/ride-declasse-flower-powered-rancher.webp",
+    "label": "Mount Kalaga National Park",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-014",
+    "confidence": "high"
+  },
+  "ride-declasse-broken-oak-bobcat": {
+    "x": 0.6252,
+    "y": 0.2571,
+    "photo": null,
+    "label": "North Leonard County",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-161",
+    "confidence": "high"
+  },
+  "ride-declasse-truther-burrito": {
+    "x": 0.6734,
+    "y": 0.2416,
+    "photo": "/images/locations/ride-declasse-truther-burrito.webp",
+    "label": "Millport",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-015",
+    "confidence": "high"
+  },
+  "ride-bravado-driveshaft-youga": {
+    "x": 0.6683,
+    "y": 0.2344,
+    "photo": null,
+    "label": "Millport",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-160",
+    "confidence": "high"
+  },
+  "ride-lcc-hellraiser-avarus": {
+    "x": 0.6629,
+    "y": 0.2294,
+    "photo": null,
+    "label": "Millport",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-159",
+    "confidence": "high"
+  },
+  "ride-western-emerald-zombie-bobber": {
+    "x": 0.3665,
+    "y": 0.2163,
+    "photo": "/images/locations/ride-western-emerald-zombie-bobber.webp",
+    "label": "Grayson",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-157",
+    "confidence": "high"
+  },
+  "ride-declasse-gravekeeper-walton": {
+    "x": 0.372,
+    "y": 0.2165,
+    "photo": "/images/locations/ride-declasse-gravekeeper-walton.webp",
+    "label": "Grayson",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-158",
+    "confidence": "high"
+  },
+  "ride-bravado-third-eye-youga": {
+    "x": 0.3736,
+    "y": 0.2131,
+    "photo": "/images/locations/ride-bravado-third-eye-youga.webp",
+    "label": "Grayson",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-012",
+    "confidence": "high"
+  },
+  "ride-maibatsu-myways-manchez": {
+    "x": 0.4453,
+    "y": 0.1848,
+    "photo": "/images/locations/ride-maibatsu-myways-manchez.webp",
+    "label": "Grayson",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-007",
+    "confidence": "high"
+  },
+  "ride-maibatsu-tactical-caddy": {
+    "x": 0.46,
+    "y": 0.1884,
+    "photo": null,
+    "label": "Moreau",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-154",
+    "confidence": "high"
+  },
+  "ride-western-dirt-rocket-zombie-bobber": {
+    "x": 0.4865,
+    "y": 0.2019,
+    "photo": null,
+    "label": "Mount Kalaga",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-155",
+    "confidence": "high"
+  },
+  "ride-classique-apocalypse-stallion": {
+    "x": 0.5636,
+    "y": 0.1792,
+    "photo": null,
+    "label": "Mount Kalaga",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-152",
+    "confidence": "high"
+  },
+  "ride-willard-thirsty-grouse": {
+    "x": 0.5195,
+    "y": 0.1572,
+    "photo": null,
+    "label": "Moreau",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-151",
+    "confidence": "high"
+  },
+  "ride-vapid-grady-s-slamvan": {
+    "x": 0.5003,
+    "y": 0.1555,
+    "photo": "/images/locations/ride-vapid-grady-s-slamvan.webp",
+    "label": "Moreau",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-003",
+    "confidence": "high"
+  },
+  "ride-willard-preacher-s-moocher": {
+    "x": 0.4817,
+    "y": 0.1505,
+    "photo": null,
+    "label": "Moreau",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-150",
+    "confidence": "high"
+  },
+  "ride-declasse-martha-s-vamos": {
+    "x": 0.4742,
+    "y": 0.143,
+    "photo": "/images/locations/ride-declasse-martha-s-vamos.webp",
+    "label": "Bonanza",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-001",
+    "confidence": "high"
+  },
+  "ride-nagasaki-tormentor-street-blazer": {
+    "x": 0.4751,
+    "y": 0.1345,
+    "photo": "/images/locations/ride-nagasaki-tormentor-street-blazer.webp",
+    "label": "Bonanza",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-143",
+    "confidence": "high"
+  },
+  "ride-del-perro-midsummer-erode": {
+    "x": 0.4662,
+    "y": 0.1503,
+    "photo": null,
+    "label": "Bonanza",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-002",
+    "confidence": "high"
+  },
+  "ride-albany-verdant-buccaneer": {
+    "x": 0.6455,
+    "y": 0.1992,
+    "photo": null,
+    "label": "Millport",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-010",
+    "confidence": "high"
+  },
+  "ride-vapid-finns-reclaimer": {
+    "x": 0.6563,
+    "y": 0.2043,
+    "photo": "/images/locations/ride-vapid-finns-reclaimer.webp",
+    "label": "Millport",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-011",
+    "confidence": "high"
+  },
+  "la-llorona": {
+    "x": 0.5557,
+    "y": 0.18,
+    "photo": null,
+    "label": "Road north of Killtelligence Provisions",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs#easter-egg-042",
+    "confidence": "high"
+  },
+  "scared-shit": {
+    "x": 0.6947,
+    "y": 0.5035,
+    "photo": null,
+    "label": "Big House Storage, Crosstown",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs#easter-egg-038",
+    "confidence": "high"
+  },
+  "mario-caps": {
+    "x": 0.4692,
+    "y": 0.1863,
+    "photo": "/images/locations/mario-caps.webp",
+    "label": "Lawton Co. Paper Mill ruins, Moreau",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs#easter-egg-044",
+    "confidence": "high"
+  },
+  "fountain-of-youth": {
+    "x": 0.2897,
+    "y": 0.5413,
+    "photo": "/images/locations/fountain-of-youth.webp",
+    "label": "Park gazebo, Capri",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs#hidden-package-129",
+    "confidence": "high"
+  },
+  "frampton-bunker": {
+    "x": 0.6179,
+    "y": 0.1324,
+    "photo": "/images/locations/frampton-bunker.webp",
+    "label": "Eastern Frampton Island",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs#easter-egg-064",
+    "confidence": "high"
+  },
+  "tall-grass": {
+    "x": 0.6394,
+    "y": 0.3524,
+    "photo": "/images/locations/tall-grass.webp",
+    "label": "Cane fields north of Belville",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs#easter-egg-093",
+    "confidence": "high"
+  },
+  "stash-motel-door": {
+    "x": 0.86,
+    "y": 0.5186,
+    "photo": null,
+    "label": "Sunlite Motel, Ocean Beach",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-011",
+    "confidence": "high"
+  },
+  "stash-antenna-rv": {
+    "x": 0.5786,
+    "y": 0.482,
+    "photo": "/images/locations/stash-antenna-rv.webp",
+    "label": "Antenna trailer lot, Balsero",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-028",
+    "confidence": "high"
+  },
+  "stash-trailer-postcards": {
+    "x": 0.4839,
+    "y": 0.7745,
+    "photo": "/images/locations/stash-trailer-postcards.webp",
+    "label": "Cottonmouth Lake trailer",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=safe#safe-041",
+    "confidence": "high"
+  },
+  "stash-boatworks-map": {
+    "x": 0.2883,
+    "y": 0.3488,
+    "photo": "/images/locations/stash-boatworks-map.webp",
+    "label": "La Cascara Motel, Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=safe#safe-009",
+    "confidence": "high"
+  },
+  "stash-rhett-note": {
+    "x": 0.5089,
+    "y": 0.7559,
+    "photo": null,
+    "label": "Sunrise RV Park dock",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=safe#safe-039",
+    "confidence": "high"
+  },
+  "stash-lab-notepad": {
+    "x": 0.659,
+    "y": 0.3602,
+    "photo": null,
+    "label": "Farm Fix Meth Lab, Belville",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=safe#safe-012",
+    "confidence": "high"
+  },
+  "stash-black-flag": {
+    "x": 0.6037,
+    "y": 0.3518,
+    "photo": "/images/locations/stash-black-flag.webp",
+    "label": "The Thirsty Wolf, Lake Leonida",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=safe#safe-011",
+    "confidence": "high"
+  },
+  "stash-safehouse-email": {
+    "x": 0.4372,
+    "y": 0.678,
+    "photo": "/images/locations/stash-safehouse-email.webp",
+    "label": "Watson Bay safehouse",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=safe#safe-034",
+    "confidence": "high"
+  },
+  "stash-fridge-note": {
+    "x": 0.6532,
+    "y": 0.4812,
+    "photo": null,
+    "label": "Janjak's Garage, La Perle",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=safe#safe-022",
+    "confidence": "high"
+  },
+  "stash-sneaker-safe": {
+    "x": 0.6704,
+    "y": 0.4676,
+    "photo": null,
+    "label": "Drip Drops, La Perle",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=safe#safe-018",
+    "confidence": "high"
+  },
+  "stash-three-codes": {
+    "x": 0.6613,
+    "y": 0.5204,
+    "photo": "/images/locations/stash-three-codes.webp",
+    "label": "Casa Guardia, Little Cuba",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=safe#safe-027",
+    "confidence": "high"
+  },
+  "stash-roof-hatch": {
+    "x": 0.5851,
+    "y": 0.5049,
+    "photo": "/images/locations/stash-roof-hatch.webp",
+    "label": "Leonida Carrier Warehouse, Balsero",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=safe#safe-023",
+    "confidence": "high"
+  },
+  "stash-backroom-email": {
+    "x": 0.7091,
+    "y": 0.4783,
+    "photo": null,
+    "label": "Stormy, Bayside",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=safe#safe-053",
+    "confidence": "high"
+  },
+  "stash-hole-18": {
+    "x": 0.6602,
+    "y": 0.284,
+    "photo": null,
+    "label": "Mount Hailes Country Club",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=safe#safe-112",
+    "confidence": "high"
+  },
+  "stash-black-eagle": {
+    "x": 0.5663,
+    "y": 0.4728,
+    "photo": null,
+    "label": "Black Eagle Warehouse, Balsero",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-050",
+    "confidence": "high"
+  },
+  "stash-motel-garage": {
+    "x": 0.6735,
+    "y": 0.5829,
+    "photo": "/images/locations/stash-motel-garage.webp",
+    "label": "Sunrise Motel, Tequesta",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-037",
+    "confidence": "high"
+  },
+  "stash-hanging-couch": {
+    "x": 0.3144,
+    "y": 0.363,
+    "photo": "/images/locations/stash-hanging-couch.webp",
+    "label": "Dunk's trailer, Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-078",
+    "confidence": "high"
+  },
+  "stash-spy-wreck": {
+    "x": 0.3736,
+    "y": 0.859,
+    "photo": "/images/locations/stash-spy-wreck.webp",
+    "label": "Spy ship wreck, Permit Keys",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-002",
+    "confidence": "high"
+  },
+  "stash-beached-smuggler": {
+    "x": 0.3365,
+    "y": 0.8187,
+    "photo": "/images/locations/stash-beached-smuggler.webp",
+    "label": "Beached smuggler boat, Permit Keys",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-003",
+    "confidence": "high"
+  },
+  "stash-floating-debris": {
+    "x": 0.2485,
+    "y": 0.7927,
+    "photo": "/images/locations/stash-floating-debris.webp",
+    "label": "Sunken boat off the Riquezas Keys",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-039",
+    "confidence": "high"
+  },
+  "stash-paraglider": {
+    "x": 0.2555,
+    "y": 0.5719,
+    "photo": "/images/locations/stash-paraglider.webp",
+    "label": "Bobcat Bight",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-076",
+    "confidence": "high"
+  },
+  "stash-stilt-house": {
+    "x": 0.5547,
+    "y": 0.8478,
+    "photo": "/images/locations/stash-stilt-house.webp",
+    "label": "Gun Nut House, Key Lento",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-038",
+    "confidence": "high"
+  },
+  "stash-cabin-fireplace": {
+    "x": 0.5032,
+    "y": 0.1505,
+    "photo": "/images/locations/stash-cabin-fireplace.webp",
+    "label": "Outlaw's Cabin, Moreau",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-067",
+    "confidence": "high"
+  },
+  "kirk": {
+    "x": 0.566,
+    "y": 0.7236,
+    "photo": null,
+    "label": "Skeeter's bar, Hamlet",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=bar#bar-012",
+    "confidence": "medium"
+  },
+  "freddie": {
+    "x": 0.5761,
+    "y": 0.2799,
+    "photo": null,
+    "label": "Freddie's compound, Lake Leonida",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-165",
+    "confidence": "medium"
+  },
+  "kyle": {
+    "x": 0.3863,
+    "y": 0.3734,
+    "photo": "/images/locations/kyle.webp",
+    "label": "Starlet Motel, Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=safehouses#safehouse-003",
+    "confidence": "medium"
+  },
+  "missing-persons": {
+    "x": 0.3863,
+    "y": 0.3734,
+    "photo": "/images/locations/missing-persons.webp",
+    "label": "Starlet Motel, Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=safehouses#safehouse-003",
+    "confidence": "medium"
+  },
+  "alien-dreams": {
+    "x": 0.3689,
+    "y": 0.3669,
+    "photo": "/images/locations/alien-dreams.webp",
+    "label": "Dirt road west of the Starlet Motel",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=random-event#random-event-063",
+    "confidence": "high"
+  },
+  "satan": {
+    "x": 0.3223,
+    "y": 0.33,
+    "photo": null,
+    "label": "Red-lit garage, north Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs#easter-egg-005",
+    "confidence": "high"
+  },
+  "manhunt": {
+    "x": 0.569,
+    "y": 0.1354,
+    "photo": null,
+    "label": "Hyde Island",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs#easter-egg-043",
+    "confidence": "high"
+  },
+  "mushroom": {
+    "x": 0.6425,
+    "y": 0.2025,
+    "photo": "/images/locations/mushroom.webp",
+    "label": "Construction camp, Lake Tallaloko",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs#easter-egg-098",
+    "confidence": "high"
+  },
+  "no-paws": {
+    "x": 0.5873,
+    "y": 0.5186,
+    "photo": null,
+    "label": "Balsero (one reported spot)",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=random-event#random-event-065",
+    "confidence": "low"
+  },
+  "russo-bunkers": {
+    "x": 0.6595,
+    "y": 0.563,
+    "photo": "/images/locations/russo-bunkers.webp",
+    "label": "Friends of Freedom memorial, Downtown",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=waink-landmark#waink-landmark-020",
+    "confidence": "high"
+  },
+  "crab-outpost": {
+    "x": 0.4764,
+    "y": 0.7329,
+    "photo": "/images/locations/crab-outpost.webp",
+    "label": "Research outpost, Pelican Valley",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-024",
+    "confidence": "high"
+  },
+  "cool-dog": {
+    "x": 0.4773,
+    "y": 0.7861,
+    "photo": "/images/locations/cool-dog.webp",
+    "label": "Open water by Gambit Bay",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=random-event#random-event-038",
+    "confidence": "medium"
+  },
+  "tenebrae-lux": {
+    "x": 0.5819,
+    "y": 0.8019,
+    "photo": "/images/locations/tenebrae-lux.webp",
+    "label": "Jason's house, Key Lento",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=safehouses#safehouse-001",
+    "confidence": "high"
+  },
+  "egg-tower": {
+    "x": 0.5691,
+    "y": 0.6497,
+    "photo": "/images/locations/egg-tower.webp",
+    "label": "Antenna mast, Bluegrass",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs#hidden-package-076",
+    "confidence": "high"
+  },
+  "ghost-ship": {
+    "x": 0.7778,
+    "y": 0.2369,
+    "photo": "/images/locations/ghost-ship.webp",
+    "label": "St. Lucia Lighthouse, Little Hardin Island",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs#easter-egg-073",
+    "confidence": "high"
+  },
+  "tallaloko-room": {
+    "x": 0.3526,
+    "y": 0.2739,
+    "photo": "/images/locations/tallaloko-room.webp",
+    "label": "Monument of Leonidan Supremacy (start)",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=waink-sculpture#waink-sculpture-004",
+    "confidence": "medium"
+  },
+  "doms-charger": {
+    "x": 0.3843,
+    "y": 0.206,
+    "photo": "/images/locations/doms-charger.webp",
+    "label": "Sid Thompson's house, Grayson",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-156",
+    "confidence": "high"
+  },
+  "brians-penumbra": {
+    "x": 0.7717,
+    "y": 0.4774,
+    "photo": "/images/locations/brians-penumbra.webp",
+    "label": "Villa garage, Vespucci Island",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn#standout-vehicle-086",
+    "confidence": "high"
+  },
+  "vanessas-growler": {
+    "x": 0.6714,
+    "y": 0.4729,
+    "photo": "/images/locations/vanessas-growler.webp",
+    "label": "Del Rio Boulevard garage, La Perle",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-112",
+    "confidence": "high"
+  },
+  "marbelle": {
+    "x": 0.693,
+    "y": 0.5062,
+    "photo": "/images/locations/marbelle.webp",
+    "label": "Marbelle Hotel, Crosstown",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs#easter-egg-010",
+    "confidence": "high"
+  },
+  "guardian": {
+    "x": 0.6444,
+    "y": 0.5286,
+    "photo": null,
+    "label": "Saber Shipping Yard, Little Cuba",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-044",
+    "confidence": "high"
+  },
+  "portal-2002": {
+    "x": 0.5645,
+    "y": 0.8252,
+    "photo": "/images/locations/portal-2002.webp",
+    "label": "Badger R&D tower, Key Lento",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs#easter-egg-081",
+    "confidence": "high"
+  },
+  "capri-cops": {
+    "x": 0.2829,
+    "y": 0.5288,
+    "photo": "/images/locations/capri-cops.webp",
+    "label": "Capri town center",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=random-event#random-event-319",
+    "confidence": "high"
+  },
+  "pentagram": {
+    "x": 0.3043,
+    "y": 0.5141,
+    "photo": "/images/locations/pentagram.webp",
+    "label": "Warehouse by Tortoise Lake, Capri",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=random-event#random-event-074",
+    "confidence": "medium"
+  },
+  "project-rumba": {
+    "x": 0.3656,
+    "y": 0.6126,
+    "photo": "/images/locations/project-rumba.webp",
+    "label": "IAA Black Site, Big Pine",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-071",
+    "confidence": "high"
+  },
+  "shirley": {
+    "x": 0.5853,
+    "y": 0.8025,
+    "photo": "/images/locations/shirley.webp",
+    "label": "Shirley's house, Key Lento",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=random-event#random-event-075",
+    "confidence": "high"
+  },
+  "sniper-of-la-perle": {
+    "x": 0.6911,
+    "y": 0.4812,
+    "photo": "/images/locations/sniper-of-la-perle.webp",
+    "label": "First tape, La Perle",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=playlist#playlist-004",
+    "confidence": "medium"
+  },
+  "vault-radio": {
+    "x": 0.6851,
+    "y": 0.5159,
+    "photo": "/images/locations/vault-radio.webp",
+    "label": "The Vault, Downtown",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=nightclub#nightclub-005",
+    "confidence": "medium"
+  },
+  "ghost-cat": {
+    "x": 0.3757,
+    "y": 0.211,
+    "photo": "/images/locations/ghost-cat.webp",
+    "label": "Church in Grayson",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs#easter-egg-101",
+    "confidence": "high"
+  },
+  "clown-elevator": {
+    "x": 0.8164,
+    "y": 0.5113,
+    "photo": "/images/locations/clown-elevator.webp",
+    "label": "Haymarket building, Ocean Beach",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=random-event#random-event-186",
+    "confidence": "high"
+  },
+  "gentrifier": {
+    "x": 0.5509,
+    "y": 0.6971,
+    "photo": "/images/locations/gentrifier.webp",
+    "label": "Backyard trailer, Hamlet",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=hidden-packages#hidden-package-085",
+    "confidence": "medium"
+  },
+  "in-the-beginning": {
+    "x": 0.8633,
+    "y": 0.5067,
+    "photo": null,
+    "label": "Ocean View Rooftop Bar, Ocean Beach",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=bar#bar-057",
+    "confidence": "high"
+  },
+  "stash-rooftop-kit": {
+    "x": 0.8284,
+    "y": 0.4338,
+    "photo": null,
+    "label": "Trinity Apartments, Washington Island",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=landmark#landmark-040",
+    "confidence": "high"
+  },
+  "stash-tower-top": {
+    "x": 0.5633,
+    "y": 0.826,
+    "photo": "/images/locations/stash-tower-top.webp",
+    "label": "Badger R&D tower, Key Lento",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=weapon-spawn#weapon-spawn-005",
+    "confidence": "high"
+  },
+  "stash-manatee-motel": {
+    "x": 0.539,
+    "y": 0.7352,
+    "photo": "/images/locations/stash-manatee-motel.webp",
+    "label": "Manatee Motel, Pelican Valley",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-013",
+    "confidence": "high"
+  },
+  "stash-hunter-cabin": {
+    "x": 0.5026,
+    "y": 0.7328,
+    "photo": "/images/locations/stash-hunter-cabin.webp",
+    "label": "Hunter's cabin, Pelican Valley",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-025",
+    "confidence": "high"
+  },
+  "stash-fishing-shacks": {
+    "x": 0.4425,
+    "y": 0.75,
+    "photo": "/images/locations/stash-fishing-shacks.webp",
+    "label": "Fishing Shacks, Wetman Bay",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-014",
+    "confidence": "high"
+  },
+  "stash-radar-base": {
+    "x": 0.4146,
+    "y": 0.6585,
+    "photo": "/images/locations/stash-radar-base.webp",
+    "label": "Mill Station Radar Base",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-029",
+    "confidence": "high"
+  },
+  "stash-weed-grow": {
+    "x": 0.389,
+    "y": 0.5929,
+    "photo": "/images/locations/stash-weed-grow.webp",
+    "label": "Industrial Weed Grow",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-025",
+    "confidence": "medium"
+  },
+  "stash-sandbar-warehouse": {
+    "x": 0.3836,
+    "y": 0.6866,
+    "photo": "/images/locations/stash-sandbar-warehouse.webp",
+    "label": "Palmer Fishing Warehouse, Bobcat Keys",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-063",
+    "confidence": "high"
+  },
+  "stash-community-center": {
+    "x": 0.6256,
+    "y": 0.6323,
+    "photo": null,
+    "label": "Kamar Devon Community Center",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-004",
+    "confidence": "medium"
+  },
+  "stash-recording-studio": {
+    "x": 0.7098,
+    "y": 0.4469,
+    "photo": null,
+    "label": "Sound4Sound Studio, Stockyard",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-005",
+    "confidence": "high"
+  },
+  "stash-trap-house": {
+    "x": 0.6839,
+    "y": 0.457,
+    "photo": "/images/locations/stash-trap-house.webp",
+    "label": "La Perle Trap House",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-057",
+    "confidence": "high"
+  },
+  "stash-two-safes": {
+    "x": 0.7668,
+    "y": 0.4806,
+    "photo": "/images/locations/stash-two-safes.webp",
+    "label": "Vespucci Mansion",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-075",
+    "confidence": "high"
+  },
+  "stash-building-supply": {
+    "x": 0.5401,
+    "y": 0.3484,
+    "photo": "/images/locations/stash-building-supply.webp",
+    "label": "Irons Building Supply, Ambrosia",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-030",
+    "confidence": "high"
+  },
+  "stash-biker-garage": {
+    "x": 0.5566,
+    "y": 0.3436,
+    "photo": null,
+    "label": "Hog Stars Garage, Ambrosia",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-027",
+    "confidence": "high"
+  },
+  "stash-yellow-train": {
+    "x": 0.4859,
+    "y": 0.183,
+    "photo": "/images/locations/stash-yellow-train.webp",
+    "label": "Derailed train, Moreau",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-035",
+    "confidence": "high"
+  },
+  "stash-barn-trunk": {
+    "x": 0.4739,
+    "y": 0.1432,
+    "photo": "/images/locations/stash-barn-trunk.webp",
+    "label": "Old barn, Bonanza",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-009",
+    "confidence": "high"
+  },
+  "hamlet-screams": {
+    "x": 0.5715,
+    "y": 0.7106,
+    "photo": "/images/locations/hamlet-screams.webp",
+    "label": "Warehouse south of Hamlet",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-006",
+    "confidence": "medium"
+  },
+  "drunk-jimmy": {
+    "x": 0.5565,
+    "y": 0.8439,
+    "photo": "/images/locations/drunk-jimmy.webp",
+    "label": "Bar in Key Lento",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=random-event#random-event-346",
+    "confidence": "medium"
+  },
+  "iguana-cull": {
+    "x": 0.3426,
+    "y": 0.3579,
+    "photo": "/images/locations/iguana-cull.webp",
+    "label": "Woods east of Port Gellhorn",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=random-event#random-event-062",
+    "confidence": "medium"
+  },
+  "tractor-revenge": {
+    "x": 0.4925,
+    "y": 0.3887,
+    "photo": "/images/locations/tractor-revenge.webp",
+    "label": "Kelly County farm road",
+    "credit": "GTABase",
+    "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=random-event#random-event-047",
+    "confidence": "low"
+  }
+}

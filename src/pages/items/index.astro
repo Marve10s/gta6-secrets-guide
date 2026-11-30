@@ -1,0 +1,22 @@
+---
+import CategoryTiles from "../../components/CategoryTiles.astro";
+import Lettering from "../../components/Lettering.astro";
+import Page from "../../layouts/Page.astro";
+
+const title = "What you can get";
+---
+
+<Page
+  title={title}
+  description="Every car, weapon, stat boost and prize you can get in Leonida, with pictures, how to get each one and whether you can keep it."
+  section="items"
+  phrases={[title]}
+>
+  <main id="main" class="page">
+    <header class="page-head">
+      <h1><Lettering text={title} /></h1>
+      <p class="lede">Pick a kind of thing. You'll see every one with a picture, how to get it and whether you can keep it.</p>
+    </header>
+    <CategoryTiles />
+  </main>
+</Page>

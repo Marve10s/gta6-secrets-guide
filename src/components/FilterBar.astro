@@ -1,0 +1,56 @@
+---
+import Icon from "./Icon.astro";
+import type { IconName } from "../data/icons";
+
+type Props = {
+  name: string;
+  label: string;
+  options: { value: string; label: string; icon: IconName; count: number }[];
+  total: number;
+  hide: { name: string; label: string };
+};
+
+const { name, label, options, total, hide } = Astro.props;
+---
+
+<div class="toolbar" data-filter-bar hidden={total === 0}>
+  {
+    options.length > 1 && (
+      <div class="filter" role="group" aria-label={label} data-filter={name}>
+        <button type="button" class="filter-chip" data-filter-all aria-pressed="true">
+          <span>All</span>
+          <span class="filter-count" data-filter-count>
+            {total}
+          </span>
+        </button>
+        {options.map((option) => (
+          <button
+            type="button"
+            class="filter-chip"
+            data-filter-value={option.value}
+            aria-pressed="false"
+            hidden={option.count === 0}
+          >
+            <Icon name={option.icon} />
+            <span>{option.label}</span>
+            <span class="filter-count" data-filter-count>
+              {option.count}
+            </span>
+          </button>
+        ))}
+      </div>
+    )
+  }
+  <label class="done toolbar-hide">
+    <input type="checkbox" data-hide-done={hide.name} />
+    <span class="done-box" aria-hidden="true"></span>
+    <span class="done-text">{hide.label}</span>
+  </label>
+</div>
+<p class="locked-note filter-empty" data-filter-empty hidden>
+  <Icon name="none" />
+  <span>Nothing here matches your filters.</span>
+  <button type="button" class="button" data-filter-reset>
+    <span>Show everything</span>
+  </button>
+</p>

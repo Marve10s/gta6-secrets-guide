@@ -1,0 +1,34 @@
+---
+import Icon from "./Icon.astro";
+import MapPin from "./MapPin.astro";
+import { fullMap } from "../data/locations";
+---
+
+<dialog class="map-box" data-map-box data-view="close" aria-labelledby="map-box-title">
+  <div class="map-box-bar">
+    <h2 class="map-box-title" id="map-box-title">
+      <Icon name="pin" />
+      <span data-map-box-title></span>
+    </h2>
+    <button type="button" class="map-box-button" data-map-box-zoom aria-pressed="false">
+      <Icon name="map" />
+      <span>Whole map</span>
+    </button>
+    <button type="button" class="map-box-button map-box-close" data-map-box-close>
+      <span>Close</span>
+    </button>
+  </div>
+  <div class="map-box-scroll" data-map-box-scroll tabindex="0" role="group" aria-label="Map of Leonida. Scroll to look around.">
+    <div class="map-box-sheet" data-map-box-sheet>
+      <img
+        src={fullMap.src}
+        alt={fullMap.alt}
+        width={fullMap.width}
+        height={fullMap.height}
+        loading="lazy"
+        decoding="async"
+      />
+      <MapPin />
+    </div>
+  </div>
+</dialog>

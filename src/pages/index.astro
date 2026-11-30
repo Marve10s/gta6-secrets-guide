@@ -1,0 +1,174 @@
+---
+import CategoryTiles from "../components/CategoryTiles.astro";
+import Icon from "../components/Icon.astro";
+import Lettering from "../components/Lettering.astro";
+import RegionRows from "../components/RegionRows.astro";
+import { regionPath, regions, siteTitle, sortedEntries, tallyCounts } from "../data/catalog";
+import { itemsPath } from "../data/items";
+import Page from "../layouts/Page.astro";
+import { finishedChapter, startChapter, storyChapters, tallyList, tallySentence } from "../scripts/guide";
+
+const allCounts = tallyCounts(sortedEntries);
+---
+
+<Page
+  title={null}
+  description="A fan guide to Leonida: every secret by region, and every car, weapon and prize you can get, with how to get it."
+  section="home"
+  phrases={[siteTitle]}
+>
+  <header class="hero">
+    <div class="collage">
+      <div class="collage-col">
+        <div class="panel panel-gas">
+          <img
+            src="/images/hero-gas-station.webp"
+            alt="A neon-trimmed gas station at dusk with the Vice City skyline behind it."
+            width="1100"
+            height="619"
+          />
+        </div>
+        <div class="panel panel-airboat">
+          <img
+            src="/images/hero-airboat.webp"
+            alt="An airboat seen from directly above, cutting through dark water and lily pads."
+            width="1100"
+            height="619"
+            loading="lazy"
+          />
+        </div>
+      </div>
+
+      <div class="collage-col collage-mid">
+        <div class="panel panel-sign">
+          <img
+            src="/images/hero-vice-city-sign.webp"
+            alt="The giant Vice City sign lit from below at dusk, with a small jet banking overhead."
+            width="1100"
+            height="619"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="masthead">
+          <img
+            class="masthead-logo"
+            src="/images/gta-vi-logo.png"
+            alt="Grand Theft Auto VI"
+            width="807"
+            height="540"
+          />
+          <h1><Lettering text={siteTitle} /></h1>
+          <p class="masthead-tag"><span>Unofficial fan guide</span></p>
+          <p class="masthead-line">Every secret in Leonida, and everything you can get: cars, weapons, cash and more.</p>
+        </div>
+        <div class="panel panel-helicopter">
+          <img
+            src="/images/hero-helicopter.webp"
+            alt="A red and white helicopter flying low over wooded hills at golden hour."
+            width="1100"
+            height="619"
+            loading="lazy"
+          />
+        </div>
+      </div>
+
+      <div class="collage-col">
+        <div class="panel panel-towers">
+          <img
+            src="/images/hero-bayfront-towers.webp"
+            alt="Two curved apartment towers on the Vice City waterfront, with boats crossing the bay."
+            width="1100"
+            height="619"
+            loading="lazy"
+          />
+        </div>
+        <div class="panel panel-iguana">
+          <img
+            src="/images/hero-iguana.webp"
+            alt="A green iguana on a rock, with a small island and turquoise water behind it."
+            width="1100"
+            height="619"
+          />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="band" id="chapter" aria-labelledby="chapter-title">
+      <div class="home-chapter">
+      <div class="home-chapter-text">
+        <h2 id="chapter-title">Which chapter are you on?</h2>
+        <p>We only show what you can reach, so nothing later in the story is spoiled.</p>
+      </div>
+      <div class="chapter-picker" role="group" aria-label="The chapter you have reached">
+        {
+          storyChapters.map((chapter) => (
+            <button
+              type="button"
+              class="chapter-button chapter-number"
+              data-chapter-set={chapter}
+              aria-pressed={chapter === startChapter ? "true" : "false"}
+            >
+              <span class="sr-only">Chapter </span>
+              <span>{chapter}</span>
+            </button>
+          ))
+        }
+        <button type="button" class="chapter-button" data-chapter-set={finishedChapter} aria-pressed="false">
+          <span>Story finished</span>
+        </button>
+      </div>
+      <noscript><p>Turn on JavaScript to change chapter.</p></noscript>
+      </div>
+    </section>
+
+    <section class="atlas" id="map" aria-labelledby="atlas-title">
+      <div class="atlas-map">
+        <img
+          src="/images/map/leonida-map.webp"
+          alt="The official map of the state of Leonida: Vice City and Vice Beach on the east coast, Port Gellhorn and Capri on the west, Lummox County in the north and the keys trailing off to the south."
+          width="1300"
+          height="1780"
+          loading="lazy"
+        />
+        {
+          regions.map(({ guide, items }) => {
+            const counts = tallyCounts(items);
+            return (
+              <a
+                class:list={["pin", { "is-locked": counts.open === 0 }]}
+                href={regionPath(guide.slug)}
+                style={`--x:${guide.pin.x}%;--y:${guide.pin.y}%`}
+                data-tally={tallyList(items)}
+                tabindex="-1"
+                aria-hidden="true"
+              >
+                <span class="pin-count" data-tally-open>
+                  {counts.open}
+                </span>
+                {guide.pin.label && <span class="pin-label">{guide.pin.label}</span>}
+              </a>
+            );
+          })
+        }
+      </div>
+
+      <div class="atlas-index">
+        <h2 class="display" id="atlas-title">Regions</h2>
+        <p class="section-note">Pick a place to see its secrets and what you can get there.</p>
+        <p class="chapter-result" data-tally={tallyList(sortedEntries)} aria-live="polite">
+          <span data-tally-sentence>{tallySentence(allCounts.open, 0, allCounts.later)}</span>
+        </p>
+        <RegionRows />
+        <a class="map-link" href="/images/map/leonida-map-full.webp"><Icon name="map" /><span>Open the full-size map</span></a>
+      </div>
+    </section>
+
+    <section class="band" id="items" aria-labelledby="items-title">
+      <h2 class="display" id="items-title"><a href={itemsPath}>What you can get</a></h2>
+      <p class="section-note">Pick a kind of thing to see every one, with a picture and how to get it.</p>
+      <CategoryTiles />
+    </section>
+  </main>
+</Page>

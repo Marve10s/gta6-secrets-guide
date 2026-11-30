@@ -1,0 +1,12 @@
+---
+type Props = { approximate?: boolean; style?: string };
+
+const { approximate = false, style } = Astro.props;
+---
+
+<span class:list={["map-pin", "crop-point", { "is-approximate": approximate }]} style={style} aria-hidden="true">
+  <svg viewBox="0 0 32 42" focusable="false">
+    <path d="M16 1.5C8 1.5 1.5 7.8 1.5 15.7 1.5 26.2 16 40.5 16 40.5s14.5-14.3 14.5-24.8C30.5 7.8 24 1.5 16 1.5Z"></path>
+    <circle cx="16" cy="15.6" r="5.4"></circle>
+  </svg>
+</span>
