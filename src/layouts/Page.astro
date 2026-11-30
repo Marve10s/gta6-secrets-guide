@@ -116,7 +116,11 @@ const structured = [
       const start = () => {
         stop.abort();
         stop = new AbortController();
-        document.documentElement.classList.add("has-guide");
+        const root = document.documentElement;
+        root.classList.add("has-guide");
+        const shade = () => root.toggleAttribute("data-scrolled", scrollY > 24);
+        shade();
+        addEventListener("scroll", shade, { passive: true, signal: stop.signal });
         startSheet(stop.signal);
         startGuide(stop.signal);
         startMaps(stop.signal);
