@@ -8,6 +8,8 @@ import { kindIcons } from "./visuals";
 
 export const siteTitle = "Off the Map";
 
+export const game = "GTA 6";
+
 export type Section = "home" | "regions" | "items";
 
 export const whoLabels = {
@@ -60,11 +62,6 @@ export const chapterOptions = [
   ...storyChapters.map((chapter) => ({ value: chapter, label: `Chapter ${chapter}` })),
   { value: finishedChapter, label: "Story finished" },
 ];
-
-export const byChapter = (items: Entry[]) =>
-  storyChapters
-    .map((chapter) => ({ chapter, items: items.filter((entry) => entry.chapter === chapter) }))
-    .filter((group) => group.items.length > 0);
 
 export const tallyCounts = (items: { chapter: number }[]) => {
   const open = items.filter((item) => item.chapter <= startChapter).length;

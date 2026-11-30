@@ -18,9 +18,13 @@ const sections = rules
   : [];
 ---
 
-<section class="legend" aria-labelledby="legend-title">
-  <h2 id="legend-title">How to take and keep a {one}</h2>
-  <ol class="legend-steps">
+<details class="guide" id="keep-rules">
+  <summary>
+    <Icon name="key" />
+    <span>How to take and keep a {one}</span>
+    <Icon name="chevron" class="reveal-arrow" />
+  </summary>
+  <ol class="guide-steps">
     <li>
       <h3>Get in</h3>
       {
@@ -83,17 +87,11 @@ const sections = rules
   </ol>
   {
     rules && (
-      <details class="legend-more" id="keep-rules">
-        <summary>
-          <Icon name="steps" />
-          <span>All the rules: where to register, what it costs, selling</span>
-          <Icon name="chevron" />
-        </summary>
-        <div class="legend-rules">
+      <div class="guide-body">
           {sections.map(({ title, section }) => (
             <section>
               <h3>{title}</h3>
-              <dl class="fold-facts">
+              <dl class="notes">
                 {section.rows.map((row) => (
                   <div>
                     <dt>{row.label}</dt>
@@ -102,7 +100,7 @@ const sections = rules
                 ))}
               </dl>
               {section.notes.length > 0 && (
-                <ul class="fold-list">
+                <ul class="bullets">
                   {section.notes.map((note) => (
                     <li>{note}</li>
                   ))}
@@ -112,7 +110,7 @@ const sections = rules
           ))}
           <section>
             <h3>Every kind of security</h3>
-            <dl class="fold-facts">
+            <dl class="notes">
               {[...rules.lockLevels, ...rules.trackerLevels].map((level) => (
                 <div>
                   <dt>{level.name}</dt>
@@ -126,7 +124,7 @@ const sections = rules
           {rules.conflicts.length > 0 && (
             <section>
               <h3>Where guides disagree</h3>
-              <ul class="fold-list">
+              <ul class="bullets">
                 {rules.conflicts.map((conflict) => (
                   <li>{conflict}</li>
                 ))}
@@ -136,7 +134,7 @@ const sections = rules
           {rules.sources.length > 0 && (
             <section>
               <h3>Guides</h3>
-              <ul class="sources">
+              <ul class="links">
                 {sourceLinks(rules.sources).map((source) => (
                   <li>
                     <a href={source.url} rel="noopener" target="_blank">
@@ -147,8 +145,7 @@ const sections = rules
               </ul>
             </section>
           )}
-        </div>
-      </details>
+      </div>
     )
   }
-</section>
+</details>

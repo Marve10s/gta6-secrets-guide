@@ -1,0 +1,65 @@
+---
+import Icon from "./Icon.astro";
+import Loot from "./Loot.astro";
+import Shot from "./Shot.astro";
+import { rewardsFor, secretPath, titleOf, whoLabels } from "../data/catalog";
+import { entryPicture } from "../data/pictures";
+import { kindLabels, type Entry } from "../data/types";
+import { kindIcons, teaserIcon, whenIcon, whoIcons } from "../data/visuals";
+import { startChapter } from "../scripts/guide";
+
+type Props = { entry: Entry };
+
+const { entry } = Astro.props;
+const anyTime = /any/i.test(entry.when);
+const rewards = rewardsFor(entry);
+const prize = rewards[0];
+---
+
+<li
+  class="tile-slot"
+  data-facet={entry.kind}
+  data-item-chapter={entry.chapter}
+  data-done-mark={entry.id}
+  hidden={entry.chapter > startChapter}
+>
+  <a class="tile" href={secretPath(entry)} data-peek={entry.id}>
+    <span class="tile-media">
+      <Shot picture={entryPicture(entry, true)} icon={teaserIcon(prize)} kind={prize.kind} />
+      <span class="tag" data-kind={entry.kind}>
+        <Icon name={kindIcons[entry.kind]} />
+        <span>{kindLabels[entry.kind]}</span>
+      </span>
+      <span class="tile-done">
+        <Icon name="check" />
+        <span>Done</span>
+      </span>
+    </span>
+    <span class="tile-title">{titleOf(entry)}</span>
+    <Loot rewards={rewards} limit={2} />
+    {
+      (!anyTime || entry.who !== "Either" || entry.missable) && (
+        <span class="tile-notes">
+          {!anyTime && (
+            <span class="tile-note">
+              <Icon name={whenIcon(entry.when)} />
+              <span>{entry.when}</span>
+            </span>
+          )}
+          {entry.who !== "Either" && (
+            <span class="tile-note">
+              <Icon name={whoIcons[entry.who]} />
+              <span>{whoLabels[entry.who]}</span>
+            </span>
+          )}
+          {entry.missable && (
+            <span class="tile-note is-warning">
+              <Icon name="missable" />
+              <span>Can be missed</span>
+            </span>
+          )}
+        </span>
+      )
+    }
+  </a>
+</li>

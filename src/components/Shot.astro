@@ -1,0 +1,41 @@
+---
+import Icon from "./Icon.astro";
+import MapPin from "./MapPin.astro";
+import type { IconName } from "../data/icons";
+import { fullMap } from "../data/locations";
+import type { Picture } from "../data/pictures";
+import type { RewardKind } from "../data/rewards";
+
+type Props = { picture: Picture; icon: IconName; kind: RewardKind; alt?: string; eager?: boolean };
+
+const { picture, icon, kind, alt = "", eager = false } = Astro.props;
+---
+
+<span
+  class:list={["shot", `shot-${picture?.type ?? "none"}`]}
+  data-reward-kind={picture ? undefined : kind}
+  style={picture?.type === "prize" ? `background-image:url("${picture.src}")` : undefined}
+>
+  {
+    picture && picture.type !== "map" && (
+      <img src={picture.src} alt={alt} loading={eager ? "eager" : "lazy"} decoding="async" />
+    )
+  }
+  {
+    picture?.type === "map" && (
+      <span class="crop" style={picture.crop}>
+        <img
+          class="crop-map"
+          src={fullMap.src}
+          alt={alt}
+          width={fullMap.width}
+          height={fullMap.height}
+          loading={eager ? "eager" : "lazy"}
+          decoding="async"
+        />
+        <MapPin approximate={picture.approximate} style={picture.point} />
+      </span>
+    )
+  }
+  {!picture && <Icon name={icon} class="shot-icon" />}
+</span>

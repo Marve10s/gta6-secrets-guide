@@ -1,15 +1,16 @@
 ---
 import type { InferGetStaticPropsType } from "astro";
-import ChapterGroups from "../../components/ChapterGroups.astro";
+import FilterBar from "../../components/FilterBar.astro";
 import Icon from "../../components/Icon.astro";
 import Lettering from "../../components/Lettering.astro";
+import MissionGrid from "../../components/MissionGrid.astro";
 import RegionBanner from "../../components/RegionBanner.astro";
 import RegionItems from "../../components/RegionItems.astro";
 import RegionMap from "../../components/RegionMap.astro";
 import RegionPostcards from "../../components/RegionPostcards.astro";
-import FilterBar from "../../components/FilterBar.astro";
-import { kindFilters, regions, tallyCounts } from "../../data/catalog";
+import { game, kindFilters, regionPath, regions, tallyCounts } from "../../data/catalog";
 import { regionItems } from "../../data/items";
+import { regionPicture } from "../../data/regions";
 import Page from "../../layouts/Page.astro";
 import { tallyList, tallySentence } from "../../scripts/guide";
 
@@ -19,20 +20,23 @@ type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { guide, items } = Astro.props.region;
 const counts = tallyCounts(items);
-const itemCount = regionItems(guide.name).reduce((sum, group) => sum + group.found.length, 0);
+const vehicles = regionItems(guide.name)
+  .filter(({ category }) => category.stats === "vehicle")
+  .reduce((sum, group) => sum + group.found.length, 0);
 ---
 
 <Page
-  title={guide.name}
-  description={`Secrets in ${guide.name}, and every car, weapon and prize you can get there.`}
+  title={`${guide.name} secrets in ${game}: hidden missions, stashes and unique vehicles`}
+  description={`${items.length} hidden missions, mysteries and stashes in ${guide.name} in ${game}${vehicles > 0 ? `, plus ${vehicles} unique vehicles parked there` : ""}. Map pins, photos, steps and rewards, hidden until your chapter.`}
+  image={regionPicture(guide).src}
+  crumbs={[
+    { name: "Regions", path: "/regions/" },
+    { name: guide.name, path: regionPath(guide.slug) },
+  ]}
   section="regions"
   phrases={[guide.name]}
 >
   <main id="main" class="page">
-    <nav class="crumbs" aria-label="Breadcrumb">
-      <a href="/regions/">Regions</a>
-      <span aria-current="page">{guide.name}</span>
-    </nav>
     <header class="region-head">
       <RegionBanner guide={guide} />
       <h1><Lettering text={guide.name} /></h1>
@@ -41,21 +45,8 @@ const itemCount = regionItems(guide.name).reduce((sum, group) => sum + group.fou
           <Icon name="pin" />
           <span data-tally-sentence>{tallySentence(counts.open, 0, counts.later)}</span>
         </span>
-        {guide.photo && <span class="region-caption">Pictured: {guide.photo.caption}</span>}
       </p>
-      {
-        itemCount > 0 && (
-          <p class="region-links">
-            <a class="jump" href="#items">
-              <Icon name="star" />
-              <span>Items you can get here</span>
-              <Icon name="chevron" />
-            </a>
-          </p>
-        )
-      }
     </header>
-    <RegionMap guide={guide} entries={items} />
     <FilterBar
       name="kinds"
       label="Filter by kind of secret"
@@ -63,7 +54,8 @@ const itemCount = regionItems(guide.name).reduce((sum, group) => sum + group.fou
       total={counts.open}
       hide={{ name: "secrets", label: "Hide done" }}
     />
-    <ChapterGroups items={items} />
+    <MissionGrid items={items} />
+    <RegionMap guide={guide} entries={items} />
     <RegionItems region={guide.name} />
     <nav class="elsewhere" aria-labelledby="elsewhere-title">
       <h2 id="elsewhere-title">Other regions</h2>

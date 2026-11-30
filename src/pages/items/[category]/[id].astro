@@ -1,0 +1,49 @@
+---
+import type { InferGetStaticPropsType } from "astro";
+import Icon from "../../../components/Icon.astro";
+import ItemDetail from "../../../components/ItemDetail.astro";
+import { game } from "../../../data/catalog";
+import { itemPages } from "../../../data/items";
+import Page from "../../../layouts/Page.astro";
+
+export const getStaticPaths = () =>
+  itemPages.map(({ category, item }) => ({ params: { category: category.id, id: item.id }, props: { category, item } }));
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { category, item } = Astro.props;
+const first = item.origins[0];
+const place = first.source === "parked" ? `Parked at ${first.title}.` : `Won in a secret in ${first.region}.`;
+const rating = item.overall === null ? "" : `Rated ${item.overall.toFixed(1)} out of 10 overall.`;
+const vehicle = category.stats === "vehicle";
+const description = [
+  `${item.name}, a ${item.className.toLowerCase()} in ${game}.`,
+  place,
+  `Available from chapter ${item.chapter}.`,
+  rating,
+  vehicle ? "Map pin, how to take it and whether you can keep it." : "Map pin, how to get it and its stats.",
+]
+  .filter(Boolean)
+  .join(" ");
+---
+
+<Page
+  title={`${game} ${item.name}: ${vehicle ? "location and how to keep it" : "location and stats"}`}
+  description={description}
+  section="items"
+  phrases={[]}
+  image={item.image?.src}
+  crumbs={[
+    { name: "What you can get", path: "/items/" },
+    { name: category.title, path: category.path },
+    { name: item.name, path: item.href },
+  ]}
+>
+  <main id="main" class="page page-narrow">
+    <a class="back" href={category.path}>
+      <Icon name="chevron" />
+      <span>{category.title}</span>
+    </a>
+    <ItemDetail item={item} heading="h1" gate={false} />
+  </main>
+</Page>

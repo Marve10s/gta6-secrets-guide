@@ -11,17 +11,17 @@ const found = upgradeGuides.find((section) => section.kind === kind);
 
 {
   found && (
-    <details class="legend-more upgrade-guide" id="upgrade-guide">
+    <details class="guide" id="upgrade-guide">
       <summary>
         <Icon name="wrench" />
         <span>How upgrading {many} works</span>
-        <Icon name="chevron" />
+        <Icon name="chevron" class="reveal-arrow" />
       </summary>
-      <div class="legend-rules">
+      <div class="guide-body">
         {found.guide.steps.length > 0 && (
           <section>
             <h3>Steps</h3>
-            <ol class="steps fold-steps">
+            <ol class="steps">
               {found.guide.steps.map((step) => (
                 <li>{step}</li>
               ))}
@@ -31,7 +31,7 @@ const found = upgradeGuides.find((section) => section.kind === kind);
         {found.guide.where.length > 0 && (
           <section>
             <h3>Where</h3>
-            <dl class="fold-facts">
+            <dl class="notes">
               {found.guide.where.map((shop) => (
                 <div>
                   <dt>{shop.name}</dt>
@@ -67,7 +67,7 @@ const found = upgradeGuides.find((section) => section.kind === kind);
         {found.guide.tips.length > 0 && (
           <section>
             <h3>Tips</h3>
-            <ul class="fold-list">
+            <ul class="bullets">
               {found.guide.tips.map((tip) => (
                 <li>{tip}</li>
               ))}
@@ -77,7 +77,7 @@ const found = upgradeGuides.find((section) => section.kind === kind);
         {found.guide.sources.length > 0 && (
           <section>
             <h3>Guides</h3>
-            <ul class="sources">
+            <ul class="links">
               {sourceLinks(found.guide.sources).map((source) => (
                 <li>
                   <a href={source.url} rel="noopener" target="_blank">

@@ -1,0 +1,37 @@
+---
+import Icon from "./Icon.astro";
+import MissionCard from "./MissionCard.astro";
+import type { Entry, Kind } from "../data/types";
+import { plural, startChapter, storyChapters } from "../scripts/guide";
+
+type Props = { items: Entry[] };
+
+const { items } = Astro.props;
+const kindOrder: Kind[] = ["side-job", "mystery", "ride", "loot"];
+const ordered = [...items].sort((a, b) => kindOrder.indexOf(a.kind) - kindOrder.indexOf(b.kind));
+const later = storyChapters
+  .filter((chapter) => chapter > startChapter)
+  .map((chapter) => ({ chapter, count: items.filter((entry) => entry.chapter === chapter).length }))
+  .filter((group) => group.count > 0);
+---
+
+<ul class="tiles">
+  {ordered.map((entry) => <MissionCard entry={entry} />)}
+</ul>
+{
+  later.length > 0 && (
+    <ul class="later">
+      {later.map(({ chapter, count }) => (
+        <li class="later-row" data-lock-chapter={chapter}>
+          <Icon name="lock" />
+          <span class="later-text">
+            {plural(count, "secret")} {count === 1 ? "unlocks" : "unlock"} in chapter {chapter}
+          </span>
+          <button type="button" class="ghost" data-chapter-set={chapter}>
+            I've reached chapter {chapter}
+          </button>
+        </li>
+      ))}
+    </ul>
+  )
+}

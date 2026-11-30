@@ -1955,11 +1955,13 @@
   "la-llorona": {
     "x": 0.5557,
     "y": 0.18,
-    "photo": null,
+    "photo": "/images/locations/la-llorona.webp",
     "label": "Road north of Killtelligence Provisions",
     "credit": "GTABase",
     "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs#easter-egg-042",
-    "confidence": "high"
+    "confidence": "high",
+    "photoCredit": "Ragib Rawnak, NoobFeed",
+    "photoSourceUrl": "https://www.noobfeed.com/articles/gta-6-ghost-lady-easter-egg"
   },
   "scared-shit": {
     "x": 0.6947,
@@ -2009,11 +2011,13 @@
   "stash-motel-door": {
     "x": 0.86,
     "y": 0.5186,
-    "photo": null,
+    "photo": "/images/locations/stash-motel-door.webp",
     "label": "Sunlite Motel, Ocean Beach",
     "credit": "GTABase",
     "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-011",
-    "confidence": "high"
+    "confidence": "high",
+    "photoCredit": "u/vegetastolemygirl on Reddit",
+    "photoSourceUrl": "https://www.reddit.com/r/Scarface/comments/1y3j84c/look_what_i_found_in_gta_6/"
   },
   "stash-antenna-rv": {
     "x": 0.5786,
@@ -2045,11 +2049,13 @@
   "stash-rhett-note": {
     "x": 0.5089,
     "y": 0.7559,
-    "photo": null,
+    "photo": "/images/locations/stash-rhett-note.webp",
     "label": "Sunrise RV Park dock",
     "credit": "GTABase",
     "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=safe#safe-039",
-    "confidence": "high"
+    "confidence": "high",
+    "photoCredit": "Hasan, gta6map.net",
+    "photoSourceUrl": "https://www.gta6map.net/wiki/gta-6/guides/gta-6-how-to-rob-sunrise-rv-park"
   },
   "stash-lab-notepad": {
     "x": 0.659,
@@ -2081,11 +2087,13 @@
   "stash-fridge-note": {
     "x": 0.6532,
     "y": 0.4812,
-    "photo": null,
+    "photo": "/images/locations/stash-fridge-note.webp",
     "label": "Janjak's Garage, La Perle",
     "credit": "GTABase",
     "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=safe#safe-022",
-    "confidence": "high"
+    "confidence": "high",
+    "photoCredit": "Lorenzo Bruno, gta6heists.com",
+    "photoSourceUrl": "https://www.gta6heists.com/robberies/janjaks-garage"
   },
   "stash-sneaker-safe": {
     "x": 0.6704,
@@ -2135,11 +2143,13 @@
   "stash-black-eagle": {
     "x": 0.5663,
     "y": 0.4728,
-    "photo": null,
+    "photo": "/images/locations/stash-black-eagle.webp",
     "label": "Black Eagle Warehouse, Balsero",
     "credit": "GTABase",
     "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#weapon-spawn-050",
-    "confidence": "high"
+    "confidence": "high",
+    "photoCredit": "Brent Koepp, VICE",
+    "photoSourceUrl": "https://www.vice.com/en/article/black-eagle-warehouse-gta-6-safe-code/"
   },
   "stash-motel-garage": {
     "x": 0.6735,
@@ -2216,20 +2226,24 @@
   "kirk": {
     "x": 0.566,
     "y": 0.7236,
-    "photo": null,
+    "photo": "/images/locations/kirk.webp",
     "label": "Skeeter's bar, Hamlet",
     "credit": "GTABase",
     "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=bar#bar-012",
-    "confidence": "medium"
+    "confidence": "medium",
+    "photoCredit": "Dan, GTABase",
+    "photoSourceUrl": "https://www.gtabase.com/gta-6/map/?feature=bar#bar-012"
   },
   "freddie": {
     "x": 0.5761,
     "y": 0.2799,
-    "photo": null,
+    "photo": "/images/locations/freddie.webp",
     "label": "Freddie's compound, Lake Leonida",
     "credit": "GTABase",
     "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle#standout-vehicle-165",
-    "confidence": "medium"
+    "confidence": "medium",
+    "photoCredit": "GTABase",
+    "photoSourceUrl": "https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses"
   },
   "kyle": {
     "x": 0.3863,
@@ -2261,11 +2275,13 @@
   "satan": {
     "x": 0.3223,
     "y": 0.33,
-    "photo": null,
+    "photo": "/images/locations/satan.webp",
     "label": "Red-lit garage, north Port Gellhorn",
     "credit": "GTABase",
     "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs#easter-egg-005",
-    "confidence": "high"
+    "confidence": "high",
+    "photoCredit": "Ali Amir, KeenGamer",
+    "photoSourceUrl": "https://www.keengamer.com/articles/guides/gta-6-satan-mission-walkthrough-and-hellspawn-shotgun/"
   },
   "manhunt": {
     "x": 0.569,
@@ -2396,11 +2412,13 @@
   "guardian": {
     "x": 0.6444,
     "y": 0.5286,
-    "photo": null,
+    "photo": "/images/locations/guardian.webp",
     "label": "Saber Shipping Yard, Little Cuba",
     "credit": "GTABase",
     "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-044",
-    "confidence": "high"
+    "confidence": "high",
+    "photoCredit": "Lorenzo Bruno, gta6heists.com",
+    "photoSourceUrl": "https://www.gta6heists.com/robberies/saber-shipping-yard"
   },
   "portal-2002": {
     "x": 0.5645,
@@ -2504,11 +2522,13 @@
   "stash-rooftop-kit": {
     "x": 0.8284,
     "y": 0.4338,
-    "photo": null,
+    "photo": "/images/locations/stash-rooftop-kit.webp",
     "label": "Trinity Apartments, Washington Island",
     "credit": "GTABase",
     "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=landmark#landmark-040",
-    "confidence": "high"
+    "confidence": "high",
+    "photoCredit": "Melissa Sarnowski, DualShockers",
+    "photoSourceUrl": "https://www.dualshockers.com/gta-6-dexters-apartment/"
   },
   "stash-tower-top": {
     "x": 0.5633,
@@ -2585,11 +2605,13 @@
   "stash-recording-studio": {
     "x": 0.7098,
     "y": 0.4469,
-    "photo": null,
+    "photo": "/images/locations/stash-recording-studio.webp",
     "label": "Sound4Sound Studio, Stockyard",
     "credit": "GTABase",
     "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-005",
-    "confidence": "high"
+    "confidence": "high",
+    "photoCredit": "Lorenzo Bruno, gta6heists.com",
+    "photoSourceUrl": "https://www.gta6heists.com/robberies/sound4sound-studio"
   },
   "stash-trap-house": {
     "x": 0.6839,
@@ -2621,11 +2643,13 @@
   "stash-biker-garage": {
     "x": 0.5566,
     "y": 0.3436,
-    "photo": null,
+    "photo": "/images/locations/stash-biker-garage.webp",
     "label": "Hog Stars Garage, Ambrosia",
     "credit": "GTABase",
     "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon#unique-weapon-027",
-    "confidence": "high"
+    "confidence": "high",
+    "photoCredit": "Christian Gallos, Item Level",
+    "photoSourceUrl": "https://itemlevel.net/gta-6-how-to-clear-hog-stars-garage-all-key-valuables-locations-safe-code/"
   },
   "stash-yellow-train": {
     "x": 0.4859,
@@ -2680,5 +2704,115 @@
     "credit": "GTABase",
     "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=random-event#random-event-047",
     "confidence": "low"
+  },
+  "bottle-messages": {
+    "x": null,
+    "y": null,
+    "photo": "/images/locations/bottle-messages.webp",
+    "label": null,
+    "credit": null,
+    "sourceUrl": null,
+    "confidence": null,
+    "photoCredit": "GTABase",
+    "photoSourceUrl": "https://www.gtabase.com/gta-6/map/?feature=message-bottle#message-bottle-001"
+  },
+  "don-gone-pickups": {
+    "x": null,
+    "y": null,
+    "photo": "/images/locations/don-gone-pickups.webp",
+    "label": null,
+    "credit": null,
+    "sourceUrl": null,
+    "confidence": null,
+    "photoCredit": "Josh West, GamesRadar+",
+    "photoSourceUrl": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/22/"
+  },
+  "day-release-sunglasses": {
+    "x": null,
+    "y": null,
+    "photo": "/images/locations/day-release-sunglasses.webp",
+    "label": null,
+    "credit": null,
+    "sourceUrl": null,
+    "confidence": null,
+    "photoCredit": "Ant, viced.gg",
+    "photoSourceUrl": "https://viced.gg/missions/day-release"
+  },
+  "gone-fishing-trailer": {
+    "x": null,
+    "y": null,
+    "photo": "/images/locations/gone-fishing-trailer.webp",
+    "label": null,
+    "credit": null,
+    "sourceUrl": null,
+    "confidence": null,
+    "photoCredit": "GTABase",
+    "photoSourceUrl": "https://www.gtabase.com/gta-6/missions/gone-fishing"
+  },
+  "stash-purple-smoke": {
+    "x": null,
+    "y": null,
+    "photo": "/images/locations/stash-purple-smoke.webp",
+    "label": null,
+    "credit": null,
+    "sourceUrl": null,
+    "confidence": null,
+    "photoCredit": "The Click",
+    "photoSourceUrl": "https://www.theclick.gg/gta-6-meteorite-crash-site/"
+  },
+  "final-flush": {
+    "x": null,
+    "y": null,
+    "photo": "/images/locations/final-flush.webp",
+    "label": null,
+    "credit": null,
+    "sourceUrl": null,
+    "confidence": null,
+    "photoCredit": "GTABase",
+    "photoSourceUrl": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs"
+  },
+  "dodos": {
+    "x": null,
+    "y": null,
+    "photo": "/images/locations/dodos.webp",
+    "label": null,
+    "credit": null,
+    "sourceUrl": null,
+    "confidence": null,
+    "photoCredit": "u/Nothing12700 on Reddit",
+    "photoSourceUrl": "https://www.reddit.com/r/GTA/comments/1y7x4ti/can_you_kill_free_the_chimpanzee_protestors/"
+  },
+  "gene-ride-home": {
+    "x": null,
+    "y": null,
+    "photo": "/images/locations/gene-ride-home.webp",
+    "label": null,
+    "credit": null,
+    "sourceUrl": null,
+    "confidence": null,
+    "photoCredit": "Virat Fumakia, Sportskeeda",
+    "photoSourceUrl": "https://www.sportskeeda.com/gta/what-happens-help-gene-gta-6-all-choices-outcomes"
+  },
+  "safe-word-practice": {
+    "x": null,
+    "y": null,
+    "photo": "/images/locations/safe-word-practice.webp",
+    "label": null,
+    "credit": null,
+    "sourceUrl": null,
+    "confidence": null,
+    "photoCredit": "GTABase",
+    "photoSourceUrl": "https://www.gtabase.com/gta-6/missions/safe-word"
+  },
+  "stash-gravel-yard": {
+    "x": null,
+    "y": null,
+    "photo": "/images/locations/stash-gravel-yard.webp",
+    "label": null,
+    "credit": null,
+    "sourceUrl": null,
+    "confidence": null,
+    "photoCredit": "Abdalla, games.gg",
+    "photoSourceUrl": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-hamlet-warehouse-location-early-game-money/"
   }
 }

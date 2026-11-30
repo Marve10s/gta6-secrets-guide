@@ -89,19 +89,17 @@ const renderBoard = (board: HTMLElement, view: ItemsView) => {
     box.checked = view.onlyNow;
   });
 
-  const lockedTiles = all("[data-locked-tile]", board);
-  lockedTiles.forEach((tile) => {
-    tile.hidden = Number(tile.dataset.itemChapter) <= view.chapter || !inGroup(tile);
-  });
-  const locked = lockedTiles.filter((tile) => !tile.hidden).length;
-
-  all("[data-locked-group]", board).forEach((group) => {
-    const members = all("[data-locked-tile]", group).filter((tile) => !tile.hidden).length;
-    group.hidden = members === 0;
-    all("[data-locked-count]", group).forEach((line) => {
+  const lockedCounts = all("[data-locked-group]", board).map((row) => {
+    const reached = Number(row.dataset.lockChapter) <= view.chapter;
+    const groups = (row.dataset.lockedGroup ?? "").split(" ").filter(Boolean);
+    const members = reached ? 0 : groups.filter((group) => picked === null || group === picked).length;
+    row.hidden = members === 0;
+    all("[data-locked-count]", row).forEach((line) => {
       line.textContent = count(members, board);
     });
+    return members;
   });
+  const locked = lockedCounts.reduce((sum, members) => sum + members, 0);
 
   all("[data-items-locked]", board).forEach((section) => {
     section.hidden = view.onlyNow || locked === 0;
@@ -137,20 +135,13 @@ const openLinkedRules = () => {
   if (target instanceof HTMLDetailsElement) target.open = true;
 };
 
-export const openLinkedItem = (actions: ItemsActions) => {
+export const openLinkedItem = () => {
   openLinkedRules();
   const card = linkedCard();
-  const board = card?.closest<HTMLElement>("[data-items]");
-  if (!card || !board) return;
-  if (card.hidden) actions.group(boardName(board), null);
-  if (card.hidden) actions.onlyNow(false);
-  if (card.hidden) return;
-  const details = card.querySelector("details");
-  if (details) details.open = true;
-  card.scrollIntoView();
+  if (card) document.dispatchEvent(new CustomEvent("sheet:open", { detail: card.id }));
 };
 
-export const bindItems = (actions: ItemsActions) => {
+export const bindItems = (actions: ItemsActions, signal: AbortSignal) => {
   all("[data-items]").forEach((board) => {
     const name = boardName(board);
 
@@ -182,13 +173,7 @@ export const bindItems = (actions: ItemsActions) => {
     });
   });
 
-  all<HTMLDetailsElement>("[data-item] > details").forEach((details) => {
-    details.addEventListener("toggle", () => {
-      if (details.open) details.closest("[data-item]")?.scrollIntoView({ block: "nearest" });
-    });
-  });
-
-  window.addEventListener("hashchange", () => openLinkedItem(actions));
+  window.addEventListener("hashchange", () => openLinkedItem(), { signal });
 };
 
 export const linkedView = (board: string | undefined) => {

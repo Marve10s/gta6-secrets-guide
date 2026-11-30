@@ -1,0 +1,24 @@
+---
+import Lettering from "../components/Lettering.astro";
+import { siteTitle } from "../data/catalog";
+import Page from "../layouts/Page.astro";
+---
+
+<Page
+  title="Page not found"
+  description="This page is not on the map. Go back to the guide."
+  section="regions"
+  phrases={[siteTitle]}
+  index={false}
+>
+  <main id="main" class="page page-narrow">
+    <header class="page-head">
+      <h1><Lettering text={siteTitle} /></h1>
+      <p class="lede">This page is not on the map.</p>
+    </header>
+    <p class="lost">
+      <a class="button" href="/">Go to the guide</a>
+      <a href="/regions/">See all regions</a>
+    </p>
+  </main>
+</Page>

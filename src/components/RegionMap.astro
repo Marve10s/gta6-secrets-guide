@@ -63,6 +63,7 @@ const sideOf = (x: number) => {
           <a
             class:list={["region-pin", "crop-point", { "is-approximate": pin.approximate }]}
             href={pin.href}
+            data-peek={pin.id}
             style={pointStyle(pin)}
             data-pin-kind={pin.kind}
             data-side={sideOf(pin.x)}

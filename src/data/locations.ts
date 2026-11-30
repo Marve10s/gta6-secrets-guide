@@ -44,12 +44,15 @@ const spot = (value: unknown) => {
   const photo = photoPath(value.photo);
   if (!pin && !photo) return null;
   const sourceUrl = text(value.sourceUrl);
+  const photoSourceUrl = text(value.photoSourceUrl) ?? sourceUrl;
   return {
     pin,
     photo,
     label: text(value.label),
     credit: text(value.credit),
     sourceUrl: sourceUrl && URL.canParse(sourceUrl) ? sourceUrl : null,
+    photoCredit: text(value.photoCredit) ?? text(value.credit),
+    photoSourceUrl: photoSourceUrl && URL.canParse(photoSourceUrl) ? photoSourceUrl : null,
     approximate: isLow(value.confidence),
   };
 };

@@ -23,9 +23,6 @@ export const storyChapters = Array.from({ length: lastChapter }, (_, index) => i
 
 export const plural = (count: number, word: string) => `${count} ${word}${count === 1 ? "" : "s"}`;
 
-export const shownLine = (shown: number, total: number, word: string) =>
-  shown === total ? plural(total, word) : `${shown} of ${plural(total, word)}`;
-
 export const chapterName = (chapter: number) =>
   chapter >= finishedChapter ? "the end of the story" : `chapter ${chapter}`;
 
@@ -37,9 +34,6 @@ const tallyWords = {
 export type TallyKind = keyof typeof tallyWords;
 
 const tallyKind = (value: string | undefined): TallyKind => (value === "items" ? "items" : "secrets");
-
-export const lockedLine = (count: number, chapter: number, kind: TallyKind = "secrets") =>
-  `${plural(count, tallyWords[kind].thing)} ${count === 1 ? "unlocks" : "unlock"} in chapter ${chapter}`;
 
 export const tallyNote = (open: number, done: number, later: number, kind: TallyKind = "secrets") => {
   if (open === 0) return "unlocks later";
@@ -125,10 +119,9 @@ const all = <T extends HTMLElement = HTMLElement>(selector: string, scope: Paren
 const toggled = (list: string[], value: string, on: boolean) =>
   on ? [...list.filter((item) => item !== value), value] : list.filter((item) => item !== value);
 
-export const startGuide = () => {
+export const startGuide = (signal: AbortSignal) => {
   let state = load();
   const root = document.documentElement;
-  const lockedTitle = document.title;
 
   const renderGate = () => {
     all("[data-unlock-chapter]").forEach((element) => {
@@ -137,10 +130,6 @@ export const startGuide = () => {
     all("[data-lock-chapter]").forEach((element) => {
       element.hidden = state.chapter >= Number(element.dataset.lockChapter);
     });
-    const unlockTitle = root.dataset.unlockTitle;
-    if (unlockTitle) {
-      document.title = state.chapter >= Number(root.dataset.unlockTitleChapter) ? unlockTitle : lockedTitle;
-    }
   };
 
   const renderTallies = () => {
@@ -240,18 +229,6 @@ export const startGuide = () => {
       box.checked = state.hiding.includes(box.dataset.hideDone ?? "");
     });
 
-    all("[data-filter-group]").forEach((group) => {
-      const members = all("[data-facet]", group);
-      const open = members.filter((item) => Number(item.dataset.itemChapter) <= state.chapter);
-      const visible = members.filter((item) => shown.has(item)).length;
-      const locked = Number(group.dataset.groupChapter ?? startChapter) > state.chapter;
-      group.hidden = !locked && visible === 0;
-      all("[data-shown-count]", group).forEach((count) => {
-        const word = count.dataset.shownCount ?? "";
-        count.textContent = locked ? plural(members.length, word) : shownLine(visible, open.length, word);
-      });
-    });
-
     all("[data-filter-bar]").forEach((bar) => {
       bar.hidden = reachable.length === 0;
     });
@@ -309,21 +286,29 @@ export const startGuide = () => {
     select.addEventListener("change", () => setChapter(Number(select.value)));
   });
 
-  all<HTMLButtonElement>("[data-chapter-set]").forEach((button) => {
-    button.addEventListener("click", () => setChapter(Number(button.dataset.chapterSet)));
-  });
+  const closest = <T extends HTMLElement>(event: Event, selector: string) =>
+    event.target instanceof Element ? event.target.closest<T>(selector) : null;
 
-  all<HTMLInputElement>("[data-done-toggle]").forEach((box) => {
-    box.addEventListener("change", () => {
+  document.addEventListener(
+    "click",
+    (event) => {
+      const button = closest<HTMLButtonElement>(event, "[data-chapter-set]");
+      if (button) setChapter(Number(button.dataset.chapterSet));
+    },
+    { signal },
+  );
+
+  document.addEventListener(
+    "change",
+    (event) => {
+      const box = closest<HTMLInputElement>(event, "[data-done-toggle]");
+      if (!box) return;
       state.done = toggled(state.done, box.dataset.doneToggle ?? "", box.checked);
       persist(state);
       render();
-      if (!box.closest("[hidden]")) return;
-      const group = box.closest<HTMLElement>("[data-filter-group]");
-      const next = group ? all(focusable, group).find((element) => !element.closest("[hidden]")) : undefined;
-      (next ?? document.querySelector<HTMLElement>("[data-hide-done]"))?.focus();
-    });
-  });
+    },
+    { signal },
+  );
 
   all<HTMLButtonElement>("[data-filter-value]").forEach((chip) => {
     chip.addEventListener("click", () => {
@@ -354,15 +339,19 @@ export const startGuide = () => {
     });
   });
 
-  all<HTMLDetailsElement>("details[data-reveal]").forEach((reveal) => {
-    reveal.addEventListener("toggle", () => {
+  document.addEventListener(
+    "toggle",
+    (event) => {
+      const reveal = event.target;
+      if (!(reveal instanceof HTMLDetailsElement) || !reveal.matches("[data-reveal]")) return;
       const list = revealList(reveal);
       const id = reveal.dataset.revealId ?? "";
       if (reveal.open === state[list].includes(id)) return;
       state[list] = toggled(state[list], id, reveal.open);
       persist(state);
-    });
-  });
+    },
+    { capture: true, signal },
+  );
 
   const updateItems = (change: () => void) => {
     change();
@@ -385,7 +374,7 @@ export const startGuide = () => {
       }),
   };
 
-  bindItems(itemActions);
+  bindItems(itemActions, signal);
 
   const linked = linkedView(document.querySelector<HTMLElement>("[data-items]")?.dataset.items);
   if (linked.board && linked.sort) state.sorts[linked.board] = linked.sort;
@@ -397,18 +386,28 @@ export const startGuide = () => {
     renderSaved();
   };
 
-  window.addEventListener("storage", (event) => {
-    if (event.key === storageKey) reload();
-  });
+  window.addEventListener(
+    "storage",
+    (event) => {
+      if (event.key === storageKey) reload();
+    },
+    { signal },
+  );
 
-  window.addEventListener("pageshow", (event) => {
-    if (event.persisted) reload();
-  });
+  window.addEventListener(
+    "pageshow",
+    (event) => {
+      if (event.persisted) reload();
+    },
+    { signal },
+  );
+
+  document.addEventListener("guide:refresh", () => renderSaved(), { signal });
 
   root.classList.add("has-guide");
   renderSaved();
   all("[data-facet]")
     .find((item) => item.id !== "" && item.id === linkedId)
     ?.scrollIntoView();
-  openLinkedItem(itemActions);
+  openLinkedItem();
 };

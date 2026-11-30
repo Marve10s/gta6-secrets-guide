@@ -513,3 +513,32 @@ The map pins in `src/data/locations.json` use GTABase's marker coordinates, fitt
 | `locations/drunk-jimmy.webp` | [Jimmy the Drunk](https://www.gtabase.com/gta-6/map/?feature=random-event#random-event-346) | sean brooks |
 | `locations/iguana-cull.webp` | [Iguana Target Practice](https://www.gtabase.com/gta-6/map/?feature=random-event#random-event-062) | Blake McGuire |
 | `locations/tractor-revenge.webp` | [Caleb, the Drunk Tractor Driver](https://www.gtabase.com/gta-6/map/?feature=random-event#random-event-047) | HomieVercetti |
+
+### Photos from players and guide sites
+
+Added on 2026-11-30 for 22 secrets that GTABase's map had no photo for. Each is an in-game screenshot, © Rockstar Games, taken by the player or site named below. Each was resized to at most 900 px wide and converted to WebP. Nothing else was changed, and no image with a watermark or drawn-on arrows was used. None of these sources has granted a licence. The same Rockstar tolerance policy described under Terms applies, so keep the credit and the link, and remove a photo if the person or site that took it asks. The page shows each credit under the photo, read from `photoCredit` and `photoSourceUrl` in `src/data/locations.json`.
+
+| File | Source page | Shot by |
+| --- | --- | --- |
+| `locations/bottle-messages.webp` | [gtabase.com](https://www.gtabase.com/gta-6/map/?feature=message-bottle#message-bottle-001) | GTABase |
+| `locations/day-release-sunglasses.webp` | [viced.gg](https://viced.gg/missions/day-release) | Ant, viced.gg |
+| `locations/dodos.webp` | [reddit.com](https://www.reddit.com/r/GTA/comments/1y7x4ti/can_you_kill_free_the_chimpanzee_protestors/) | u/Nothing12700 on Reddit |
+| `locations/don-gone-pickups.webp` | [gamesradar.com](https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/22/) | Josh West, GamesRadar+ |
+| `locations/final-flush.webp` | [gtabase.com](https://www.gtabase.com/gta-6/map/?feature=easter-eggs) | GTABase |
+| `locations/freddie.webp` | [gtabase.com](https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses) | GTABase |
+| `locations/gene-ride-home.webp` | [sportskeeda.com](https://www.sportskeeda.com/gta/what-happens-help-gene-gta-6-all-choices-outcomes) | Virat Fumakia, Sportskeeda |
+| `locations/gone-fishing-trailer.webp` | [gtabase.com](https://www.gtabase.com/gta-6/missions/gone-fishing) | GTABase |
+| `locations/guardian.webp` | [gta6heists.com](https://www.gta6heists.com/robberies/saber-shipping-yard) | Lorenzo Bruno, gta6heists.com |
+| `locations/kirk.webp` | [gtabase.com](https://www.gtabase.com/gta-6/map/?feature=bar#bar-012) | Dan, GTABase |
+| `locations/la-llorona.webp` | [noobfeed.com](https://www.noobfeed.com/articles/gta-6-ghost-lady-easter-egg) | Ragib Rawnak, NoobFeed |
+| `locations/safe-word-practice.webp` | [gtabase.com](https://www.gtabase.com/gta-6/missions/safe-word) | GTABase |
+| `locations/satan.webp` | [keengamer.com](https://www.keengamer.com/articles/guides/gta-6-satan-mission-walkthrough-and-hellspawn-shotgun/) | Ali Amir, KeenGamer |
+| `locations/stash-biker-garage.webp` | [itemlevel.net](https://itemlevel.net/gta-6-how-to-clear-hog-stars-garage-all-key-valuables-locations-safe-code/) | Christian Gallos, Item Level |
+| `locations/stash-black-eagle.webp` | [vice.com](https://www.vice.com/en/article/black-eagle-warehouse-gta-6-safe-code/) | Brent Koepp, VICE |
+| `locations/stash-fridge-note.webp` | [gta6heists.com](https://www.gta6heists.com/robberies/janjaks-garage) | Lorenzo Bruno, gta6heists.com |
+| `locations/stash-gravel-yard.webp` | [games.gg](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-hamlet-warehouse-location-early-game-money/) | Abdalla, games.gg |
+| `locations/stash-motel-door.webp` | [reddit.com](https://www.reddit.com/r/Scarface/comments/1y3j84c/look_what_i_found_in_gta_6/) | u/vegetastolemygirl on Reddit |
+| `locations/stash-purple-smoke.webp` | [theclick.gg](https://www.theclick.gg/gta-6-meteorite-crash-site/) | The Click |
+| `locations/stash-recording-studio.webp` | [gta6heists.com](https://www.gta6heists.com/robberies/sound4sound-studio) | Lorenzo Bruno, gta6heists.com |
+| `locations/stash-rhett-note.webp` | [gta6map.net](https://www.gta6map.net/wiki/gta-6/guides/gta-6-how-to-rob-sunrise-rv-park) | Hasan, gta6map.net |
+| `locations/stash-rooftop-kit.webp` | [dualshockers.com](https://www.dualshockers.com/gta-6-dexters-apartment/) | Melissa Sarnowski, DualShockers |

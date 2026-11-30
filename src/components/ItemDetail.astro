@@ -1,0 +1,339 @@
+---
+import Icon from "./Icon.astro";
+import Shot from "./Shot.astro";
+import SpotVisuals from "./SpotVisuals.astro";
+import StatusList from "./StatusList.astro";
+import type { Item } from "../data/items";
+import { guideNamed, originSpot, type Spot } from "../data/locations";
+import { itemPicture } from "../data/pictures";
+import { upgradeGuides } from "../data/upgrades";
+import { startChapter } from "../scripts/guide";
+
+type Props = { item: Item; heading: "h1" | "h2"; gate: boolean };
+
+const { item, heading: Heading, gate } = Astro.props;
+const gated = gate && item.chapter > startChapter;
+const hasStats = item.scores.length > 0;
+const page = `/items/${item.category}/`;
+const hasUpgradeGuide = upgradeGuides.some((section) => section.kind === item.kind);
+const upgrade = item.upgrade;
+const upgradeVerdict = { true: "Can be upgraded.", false: "Can't be upgraded.", null: "Not confirmed." };
+const upgradeLine = upgrade && (upgrade.where[0] ?? upgradeVerdict[`${upgrade.canUpgrade}`]);
+const upgradeNotes = upgrade ? [...upgrade.where.slice(1), ...upgrade.notes] : [];
+const access = item.access;
+const credit = item.image?.credit;
+const keyStatus = item.statuses.find((status) => status.icon === "key")?.text ?? "";
+const firstSentence = (text: string) => text.match(/^.*?[.!?](?=\s|$)/)?.[0] ?? text;
+const takeLine = (how: string | null, spot: Spot | null, title: string) => {
+  if (how) return firstSentence(how);
+  const go = spot?.pin ? "Go to the pin" : `Go to ${spot?.label ?? title}`;
+  if (/^needs/i.test(keyStatus)) return `${go} and open it with the Key Cloner.`;
+  if (/^may/i.test(keyStatus)) return `${go}. Bring the Key Cloner in case it's keyless.`;
+  return `${go} and drive it away.`;
+};
+const secretId = (href: string) => href.match(/^\/secrets\/([^/]+)\/$/)?.[1];
+const ways = item.origins.map((origin) => {
+  const spot = originSpot(item, origin);
+  return { origin, spot, later: origin.chapter > item.chapter, guide: guideNamed(origin.region) };
+});
+---
+
+<article class="detail" data-done-mark={item.parkedId}>
+  {
+    gated && (
+      <section class="detail-lock" data-lock-chapter={item.chapter}>
+        <span class="detail-lock-icon">
+          <Icon name="lock" />
+        </span>
+        <Heading class="detail-title" data-focus-target tabindex="-1">Locked until chapter {item.chapter}</Heading>
+        <p class="detail-lock-text">Its name and picture stay hidden until you get there.</p>
+        <button type="button" class="button" data-chapter-set={item.chapter}>
+          I've reached chapter {item.chapter}
+        </button>
+      </section>
+    )
+  }
+
+  <div class="detail-open" data-unlock-chapter={gate ? item.chapter : undefined} hidden={gated}>
+    <div class="detail-hero">
+      <Shot picture={itemPicture(item)} icon={item.icon} kind={item.kind} alt={item.image?.alt ?? ""} eager />
+      <span class="tile-done">
+        <Icon name="check" />
+        <span>Got it</span>
+      </span>
+    </div>
+
+    <p class="detail-kind" data-reward-kind={item.kind}>
+      <Icon name={item.icon} />
+      <span>{item.className}</span>
+    </p>
+    <Heading class="detail-title" data-focus-target tabindex="-1">{item.name}</Heading>
+    {!hasStats && <p class="detail-lede">{item.teaser}</p>}
+    <StatusList statuses={item.statuses} />
+
+    {
+      item.ranked && (
+        <dl class="stats detail-stats">
+          {item.scores.map((score) => (
+            <div class="stat">
+              <dt>{score.label}</dt>
+              <dd>
+                <span
+                  class="stat-bar"
+                  style={`--fill:${Math.min(100, (score.value ?? 0) * 10).toFixed(1)}%`}
+                  aria-hidden="true"
+                />
+                <span class="stat-value">
+                  {score.value === null ? (
+                    <Fragment>
+                      <span aria-hidden="true">–</span>
+                      <span class="sr-only">not published</span>
+                    </Fragment>
+                  ) : (
+                    <Fragment>
+                      {score.value.toFixed(1)}
+                      <span class="sr-only"> out of 10</span>
+                    </Fragment>
+                  )}
+                </span>
+              </dd>
+            </div>
+          ))}
+          {item.extras.map((extra) => (
+            <div class="stat stat-plain">
+              <dt>{extra.label}</dt>
+              <dd>
+                <span class="stat-value">{extra.text}</span>
+              </dd>
+            </div>
+          ))}
+        </dl>
+      )
+    }
+
+    {
+      ways.map(({ origin, spot, later, guide }) => (
+        <Fragment>
+          {later && (
+            <p class="later-row" data-lock-chapter={origin.chapter}>
+              <Icon name="lock" />
+              <span class="later-text">Another way unlocks in chapter {origin.chapter}</span>
+            </p>
+          )}
+          <section
+            class="detail-part"
+            data-unlock-chapter={later ? origin.chapter : undefined}
+            hidden={later && origin.chapter > startChapter}
+          >
+            <h3>{origin.source === "parked" ? "Where it's parked" : "How to get it"}</h3>
+            {origin.source === "parked" ? (
+              <p class="detail-do">{takeLine(origin.how, spot, origin.title)}</p>
+            ) : (
+              <p class="detail-do">
+                You win it in a secret:{" "}
+                <a href={origin.href} data-peek={secretId(origin.href)}>
+                  {origin.title}
+                </a>
+                .
+              </p>
+            )}
+            <div class:list={["way", { "way-duo": spot?.photo }]}>
+              <SpotVisuals spot={spot} place={origin.title} guide={guide} />
+            </div>
+          </section>
+        </Fragment>
+      ))
+    }
+
+    <details class="reveal">
+      <summary>
+        <Icon name="steps" />
+        <span class="reveal-show">More details</span>
+        <span class="reveal-hide">Fewer details</span>
+        <Icon name="chevron" class="reveal-arrow" />
+      </summary>
+      <div class="reveal-body">
+        {
+          item.origins.map((origin) => {
+            const later = origin.chapter > item.chapter;
+            return (
+              <section
+                class="more-part"
+                data-unlock-chapter={later ? origin.chapter : undefined}
+                hidden={later && origin.chapter > startChapter}
+              >
+                <h4>{origin.source === "parked" ? `Parked: ${origin.title}` : `Secret: ${origin.title}`}</h4>
+                <ul class="pills">
+                  <li class="pill">
+                    <Icon name="chapter" />
+                    <span>
+                      Chapter {origin.chapter}
+                      {!origin.chapterKnown && " (a guess, no guide confirms it)"}
+                    </span>
+                  </li>
+                  {origin.who && <li class="pill">{origin.who}</li>}
+                  {origin.when && <li class="pill">{origin.when}</li>}
+                  {origin.missable && <li class="pill is-warning">Can be missed</li>}
+                </ul>
+                {origin.steps.length > 0 && (
+                  <ol class="steps">
+                    {origin.steps.map((step) => (
+                      <li>{step}</li>
+                    ))}
+                  </ol>
+                )}
+                {(origin.where || origin.how || origin.note) && (
+                  <dl class="notes">
+                    {origin.where && (
+                      <div>
+                        <dt>Where</dt>
+                        <dd>{origin.where}</dd>
+                      </div>
+                    )}
+                    {origin.how && (
+                      <div>
+                        <dt>How</dt>
+                        <dd>{origin.how}</dd>
+                      </div>
+                    )}
+                    {origin.note && (
+                      <div>
+                        <dt>Good to know</dt>
+                        <dd>{origin.note}</dd>
+                      </div>
+                    )}
+                  </dl>
+                )}
+                {origin.sources.length > 0 && (
+                  <ul class="links">
+                    {origin.sources.map((source) => (
+                      <li>
+                        <a href={source.url} rel="noopener" target="_blank">
+                          {source.label}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </section>
+            );
+          })
+        }
+
+        {
+          access && (
+            <section class="more-part">
+              <h4>Can I keep it?</h4>
+              {access.facts.length > 0 ? (
+                <dl class="notes">
+                  {access.facts.map((fact) => (
+                    <div>
+                      <dt>{fact.label}</dt>
+                      <dd>{fact.text}</dd>
+                    </div>
+                  ))}
+                </dl>
+              ) : (
+                <p>No guide confirms its security or whether it can be registered yet.</p>
+              )}
+              {access.steps.length > 0 && (
+                <ol class="steps">
+                  {access.steps.map((step) => (
+                    <li>{step}</li>
+                  ))}
+                </ol>
+              )}
+              {access.notes.map((note) => (
+                <p>{note}</p>
+              ))}
+              <ul class="links">
+                <li>
+                  <a href={`${page}#keep-rules`}>All the rules for keeping a vehicle</a>
+                </li>
+                {access.source && (
+                  <li>
+                    <a href={access.source.url} rel="noopener" target="_blank">
+                      {access.source.label}
+                    </a>
+                  </li>
+                )}
+              </ul>
+            </section>
+          )
+        }
+
+        {
+          item.detail && (
+            <section class="more-part">
+              <h4>Good to know</h4>
+              <p>{item.detail}</p>
+            </section>
+          )
+        }
+
+        {
+          (upgrade || hasUpgradeGuide) && (
+            <section class="more-part">
+              <h4>Upgrade</h4>
+              <p>{upgradeLine ?? "No guide covers upgrades for this exact one yet."}</p>
+              {upgradeNotes.length > 0 && (
+                <ul class="bullets">
+                  {upgradeNotes.map((note) => (
+                    <li>{note}</li>
+                  ))}
+                </ul>
+              )}
+              {hasUpgradeGuide && (
+                <ul class="links">
+                  <li>
+                    <a href={`${page}#upgrade-guide`}>How upgrading works</a>
+                  </li>
+                </ul>
+              )}
+            </section>
+          )
+        }
+
+        {item.baseModel && <p class="credit">These are the stats of the standard model.</p>}
+        {
+          item.statsSource && (
+            <p class="credit">
+              Stats:{" "}
+              <a href={item.statsSource.url} rel="noopener" target="_blank">
+                {item.statsSource.label}
+              </a>
+            </p>
+          )
+        }
+        {
+          credit && (
+            <p class="credit">
+              Image:{" "}
+              {item.image?.sourceUrl ? (
+                <a href={item.image.sourceUrl} rel="noopener" target="_blank">
+                  {credit}
+                </a>
+              ) : (
+                credit
+              )}
+            </p>
+          )
+        }
+      </div>
+    </details>
+
+    {
+      item.parkedId && (
+        <label class="check detail-check">
+          <input type="checkbox" data-done-toggle={item.parkedId} />
+          <span class="check-box" aria-hidden="true">
+            <Icon name="check" />
+          </span>
+          <span>
+            I've got this one<span class="sr-only">: {item.name}</span>
+          </span>
+        </label>
+      )
+    }
+  </div>
+</article>

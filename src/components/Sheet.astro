@@ -1,0 +1,11 @@
+---
+import Icon from "./Icon.astro";
+---
+
+<dialog class="sheet" data-sheet aria-label="Details">
+  <button type="button" class="round sheet-close" data-sheet-close>
+    <Icon name="close" />
+    <span class="sr-only">Close</span>
+  </button>
+  <div class="sheet-body" data-sheet-body></div>
+</dialog>

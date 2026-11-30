@@ -13,27 +13,27 @@ type Props = {
 const { name, label, options, total, hide } = Astro.props;
 ---
 
-<div class="toolbar" data-filter-bar hidden={total === 0}>
+<div class="bar" data-filter-bar hidden={total === 0}>
   {
     options.length > 1 && (
-      <div class="filter" role="group" aria-label={label} data-filter={name}>
-        <button type="button" class="filter-chip" data-filter-all aria-pressed="true">
+      <div class="chips" role="group" aria-label={label} data-filter={name}>
+        <button type="button" class="chip" data-filter-all aria-pressed="true">
           <span>All</span>
-          <span class="filter-count" data-filter-count>
+          <span class="chip-count" data-filter-count>
             {total}
           </span>
         </button>
         {options.map((option) => (
           <button
             type="button"
-            class="filter-chip"
+            class="chip"
             data-filter-value={option.value}
             aria-pressed="false"
             hidden={option.count === 0}
           >
             <Icon name={option.icon} />
             <span>{option.label}</span>
-            <span class="filter-count" data-filter-count>
+            <span class="chip-count" data-filter-count>
               {option.count}
             </span>
           </button>
@@ -41,16 +41,13 @@ const { name, label, options, total, hide } = Astro.props;
       </div>
     )
   }
-  <label class="done toolbar-hide">
+  <label class="switch bar-end">
     <input type="checkbox" data-hide-done={hide.name} />
-    <span class="done-box" aria-hidden="true"></span>
-    <span class="done-text">{hide.label}</span>
+    <span class="switch-track" aria-hidden="true"></span>
+    <span>{hide.label}</span>
   </label>
 </div>
-<p class="locked-note filter-empty" data-filter-empty hidden>
-  <Icon name="none" />
+<p class="empty" data-filter-empty hidden>
   <span>Nothing here matches your filters.</span>
-  <button type="button" class="button" data-filter-reset>
-    <span>Show everything</span>
-  </button>
+  <button type="button" class="ghost" data-filter-reset>Show everything</button>
 </p>

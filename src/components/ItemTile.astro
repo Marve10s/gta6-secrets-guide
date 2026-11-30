@@ -1,0 +1,72 @@
+---
+import Icon from "./Icon.astro";
+import Shot from "./Shot.astro";
+import StatusList from "./StatusList.astro";
+import type { Item } from "../data/items";
+import { itemPicture } from "../data/pictures";
+import { startChapter } from "../scripts/guide";
+
+type Props = { item: Item; order: number; chapter?: number; gate?: boolean };
+
+const { item, order, chapter = item.chapter, gate = false } = Astro.props;
+const sortValues = Object.fromEntries(item.scores.map((score) => [`data-sort-${score.key}`, score.value ?? ""]));
+const first = item.origins[0];
+const brief = (text: string) =>
+  text
+    .replace(/^(Needs|May need) a Key Cloner \(you get it in chapter (\d+)\)$/, "$1 Key Cloner, chapter $2")
+    .replace(/^(Needs|May need) a Key Cloner$/, "$1 Key Cloner")
+    .replace(/^Can't keep it until chapter (.+)$/, "Keep from chapter $1")
+    .replace(/^Can't keep it.*$/, "Can't keep")
+    .replace(/^Can keep it$/, "Can keep");
+const flags = item.statuses
+  .filter((status) => status.icon === "key" || status.icon === "missable" || /^Can('t)? keep/.test(status.text))
+  .filter((status) => status.tone !== "plain")
+  .map((status) => ({ ...status, text: brief(status.text) }));
+---
+
+<li
+  class="tile-slot"
+  id={item.id}
+  data-item
+  data-group={item.group.id}
+  data-reward-kind={item.kind}
+  data-item-chapter={chapter}
+  data-get-chapter={item.getChapter}
+  data-unlock-chapter={gate ? chapter : undefined}
+  data-order={order}
+  data-name={item.name}
+  data-done-mark={item.parkedId}
+  hidden={chapter > startChapter}
+  {...sortValues}
+>
+  <a class="tile" href={item.href} data-peek={item.id}>
+    <span class="tile-media">
+      <Shot picture={itemPicture(item)} icon={item.icon} kind={item.kind} />
+      {
+        item.ranked && (
+          <span class="tile-scores">
+            {item.scores.map((score) => (
+              <span class:list={["tile-score", { "is-sorted": score.key === "overall" }]} data-stat={score.key}>
+                <b>{score.value === null ? "–" : score.value.toFixed(1)}</b>
+                <span>{score.label}</span>
+              </span>
+            ))}
+          </span>
+        )
+      }
+      <span class="tile-done">
+        <Icon name="check" />
+        <span>Got it</span>
+      </span>
+    </span>
+    <span class="tile-title">{item.name}</span>
+    <span class="tile-sub">
+      <span>{item.scores.length > 0 ? item.className : item.teaser}</span>
+      <span class="tile-place">
+        <Icon name={first.source === "parked" ? "pin" : "mystery"} />
+        <span>{first.title}</span>
+      </span>
+    </span>
+    {flags.length > 0 && <StatusList statuses={flags} />}
+  </a>
+</li>

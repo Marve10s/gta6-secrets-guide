@@ -26,6 +26,8 @@ const waves = softLine(
 );
 
 const squareIcons = {
+  close: line("M8 8l16 16M24 8 8 24", 3.6),
+  grid: solid("M4 4h10v10H4Zm14 0h10v10H18ZM4 18h10v10H4Zm14 0h10v10H18Z"),
   key: ring(10, 16, 6, 3.4) + line("M16 16h13M23.5 16v5M28.5 16v4", 3.4),
   signal:
     disc(16, 16, 3.2) +

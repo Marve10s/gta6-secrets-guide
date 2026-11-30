@@ -1,0 +1,26 @@
+---
+import Icon from "./Icon.astro";
+import type { Reward } from "../data/rewards";
+import { teaserIcon } from "../data/visuals";
+
+type Props = { rewards: Reward[]; limit?: number };
+
+const { rewards, limit = rewards.length } = Astro.props;
+const shown = rewards.slice(0, limit);
+const extra = rewards.length - shown.length;
+---
+
+<span class="loot">
+  <span class="sr-only">You win:</span>
+  {
+    shown.map((reward) => (
+      <span class="loot-line" data-reward-kind={reward.kind}>
+        <span class="loot-icon">
+          <Icon name={teaserIcon(reward)} />
+        </span>
+        <span>{reward.teaser}</span>
+      </span>
+    ))
+  }
+  {extra > 0 && <span class="loot-more">and {extra} more</span>}
+</span>

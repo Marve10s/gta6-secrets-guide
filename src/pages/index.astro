@@ -3,7 +3,7 @@ import CategoryTiles from "../components/CategoryTiles.astro";
 import Icon from "../components/Icon.astro";
 import Lettering from "../components/Lettering.astro";
 import RegionRows from "../components/RegionRows.astro";
-import { regionPath, regions, siteTitle, sortedEntries, tallyCounts } from "../data/catalog";
+import { game, regionPath, regions, siteTitle, sortedEntries, tallyCounts } from "../data/catalog";
 import { itemsPath } from "../data/items";
 import Page from "../layouts/Page.astro";
 import { finishedChapter, startChapter, storyChapters, tallyList, tallySentence } from "../scripts/guide";
@@ -12,8 +12,8 @@ const allCounts = tallyCounts(sortedEntries);
 ---
 
 <Page
-  title={null}
-  description="A fan guide to Leonida: every secret by region, and every car, weapon and prize you can get, with how to get it."
+  title={`${game} secrets guide: hidden missions, unique cars and weapons`}
+  description={`Spoiler-safe ${game} guide to Leonida: ${sortedEntries.length} hidden missions, mysteries and stashes by region, plus every unique car, weapon and reward, with map pins, photos and steps.`}
   section="home"
   phrases={[siteTitle]}
 >
@@ -161,7 +161,7 @@ const allCounts = tallyCounts(sortedEntries);
           <span data-tally-sentence>{tallySentence(allCounts.open, 0, allCounts.later)}</span>
         </p>
         <RegionRows />
-        <a class="map-link" href="/images/map/leonida-map-full.webp"><Icon name="map" /><span>Open the full-size map</span></a>
+        <a class="map-link" href="/images/map/leonida-map-full.webp" data-astro-reload><Icon name="map" /><span>Open the full-size map</span></a>
       </div>
     </section>
 

@@ -4,13 +4,13 @@ import MapPin from "./MapPin.astro";
 import { cropAround, cropStyle, fullMap, pointStyle, type Spot } from "../data/locations";
 import type { RegionGuide } from "../data/regions";
 
-type Props = { spot: Spot | null; place: string; guide: RegionGuide | null };
+type Props = { spot: Spot | null; place: string; guide: RegionGuide | null; withPhoto?: boolean };
 
-const { spot, place, guide } = Astro.props;
+const { spot, place, guide, withPhoto = true } = Astro.props;
 const pin = spot?.pin ?? null;
 const label = spot?.label ?? place;
 const crop = pin && cropAround([pin], 4 / 3, 0.17);
-const pinCredit = spot && !spot.photo ? spot.credit : null;
+const pinCredit = spot && !(withPhoto && spot.photo) ? spot.credit : null;
 ---
 
 {
@@ -83,18 +83,18 @@ const pinCredit = spot && !spot.photo ? spot.credit : null;
   )
 }
 {
-  spot?.photo && (
+  withPhoto && spot?.photo && (
     <figure class="spot-photo">
       <img src={spot.photo} alt={`The spot in the game: ${label}.`} loading="lazy" decoding="async" />
-      {spot.credit && (
+      {spot.photoCredit && (
         <figcaption class="spot-credit">
           Photo:{" "}
-          {spot.sourceUrl ? (
-            <a href={spot.sourceUrl} rel="noopener" target="_blank">
-              {spot.credit}
+          {spot.photoSourceUrl ? (
+            <a href={spot.photoSourceUrl} rel="noopener" target="_blank">
+              {spot.photoCredit}
             </a>
           ) : (
-            spot.credit
+            spot.photoCredit
           )}
         </figcaption>
       )}

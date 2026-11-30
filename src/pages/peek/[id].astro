@@ -1,0 +1,23 @@
+---
+import type { InferGetStaticPropsType } from "astro";
+import ItemDetail from "../../components/ItemDetail.astro";
+import SecretDetail from "../../components/SecretDetail.astro";
+import { sortedEntries } from "../../data/catalog";
+import { categories } from "../../data/items";
+
+export const partial = true;
+
+export const getStaticPaths = () => [
+  ...sortedEntries.map((entry) => ({ params: { id: entry.id }, props: { entry, item: null } })),
+  ...categories
+    .flatMap((category) => category.items)
+    .map((item) => ({ params: { id: item.id }, props: { entry: null, item } })),
+];
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { entry, item } = Astro.props;
+---
+
+{entry && <SecretDetail entry={entry} heading="h2" gate />}
+{item && <ItemDetail item={item} heading="h2" gate />}

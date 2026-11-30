@@ -1,5 +1,6 @@
 ---
 import Icon from "./Icon.astro";
+import ItemTile from "./ItemTile.astro";
 import { regionItems } from "../data/items";
 import { startChapter, tallyList } from "../scripts/guide";
 
@@ -11,42 +12,37 @@ const groups = regionItems(region);
 
 {
   groups.length > 0 && (
-    <section class="region-items" id="items" aria-labelledby="region-items-title">
-      <h2 id="region-items-title">Items you can get here</h2>
-      <p class="section-note">Tap one to see how to get it and whether you can keep it.</p>
+    <section class="here" id="items" aria-labelledby="here-title">
+      <h2 id="here-title">What you can get here</h2>
       {groups.map(({ category, found, later }) => (
-        <div class="region-group" data-reward-kind={category.kind}>
+        <div class="here-group" data-reward-kind={category.kind}>
           <h3 data-tally={tallyList(found.map(({ item, chapter }) => ({ id: item.id, chapter })))}>
             <Icon name={category.icon} />
-            <a href={category.path}>{category.title}</a>
-            <span class="region-group-count" data-tally-open>
+            <span>{category.title}</span>
+            <span class="here-count" data-tally-open>
               {found.filter(({ chapter }) => chapter <= startChapter).length}
             </span>
+            <a class="here-all" href={category.path}>
+              All {category.title.toLowerCase()} in Leonida
+            </a>
           </h3>
-          <ul class="thumbs">
-            {found.map(({ item, chapter }) => (
-              <li data-unlock-chapter={chapter} hidden={chapter > startChapter}>
-                <a class="thumb" href={item.href}>
-                  <span class:list={["thumb-photo", { "thumb-photo-icon": !item.image }]}>
-                    {item.image ? (
-                      <img src={item.image.src} alt="" loading="lazy" decoding="async" />
-                    ) : (
-                      <Icon name={item.icon} />
-                    )}
-                  </span>
-                  <span class="thumb-name">{item.name}</span>
-                </a>
-              </li>
+          <ul class="tiles tiles-small">
+            {found.map(({ item, chapter }, index) => (
+              <ItemTile item={item} order={index} chapter={chapter} gate />
             ))}
           </ul>
-          {later.map(({ chapter, count }) => (
-            <p class="thumbs-later" data-lock-chapter={chapter}>
-              <Icon name="lock" />
-              <span>
-                {count} more {count === 1 ? "unlocks" : "unlock"} in chapter {chapter}
-              </span>
-            </p>
-          ))}
+          {later.length > 0 && (
+            <ul class="later later-quiet">
+              {later.map(({ chapter, count }) => (
+                <li class="later-row" data-lock-chapter={chapter}>
+                  <Icon name="lock" />
+                  <span class="later-text">
+                    {count} more {count === 1 ? "unlocks" : "unlock"} in chapter {chapter}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
       ))}
     </section>

@@ -660,7 +660,8 @@ const finish = (draft: Draft) => {
   return {
     ...draft,
     kind: def.kind,
-    href: `/items/${draft.category}/#${draft.id}`,
+    href: def.stats ? `/items/${draft.category}/${draft.id}/` : `/items/${draft.category}/#${draft.id}`,
+    ownPage: def.stats !== null,
     image: imageNamed(draft.name),
     upgrade: upgradeNote(draft.name),
     overall: draft.scores.find((score) => score.key === "overall")?.value ?? null,
@@ -728,6 +729,10 @@ export const categories = categoryDefs.map((def) => {
 export type Category = (typeof categories)[number];
 
 export const itemsPath = "/items/";
+
+export const itemPages = categories.flatMap((category) =>
+  category.items.filter((item) => item.ownPage).map((item) => ({ category, item })),
+);
 
 export const regionItems = (region: string) =>
   categories

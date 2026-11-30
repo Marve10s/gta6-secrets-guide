@@ -1,6 +1,9 @@
 import { defineConfig } from "astro/config";
 
+const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+
 export default defineConfig({
+  site: host ? `https://${host}` : "http://localhost:4321",
   redirects: {
     "/rides": "/items/cars/",
     "/rides/[slug]": "/regions/[slug]",

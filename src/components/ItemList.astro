@@ -1,46 +1,28 @@
 ---
 import Icon from "./Icon.astro";
 import { prizeLabels, statKinds } from "../data/catalog";
-import type { Reward, RewardKind } from "../data/rewards";
+import type { Reward } from "../data/rewards";
 import { classOf, itemIcon, itemImage, statRows } from "../data/visuals";
 
 type Props = { rewards: Reward[] };
 
 const { rewards } = Astro.props;
-const pictured: RewardKind[] = ["weapon", "vehicle"];
 ---
 
-<ul class="items">
+<ul class="prizes">
   {
     rewards.map((reward) => {
       const image = itemImage(reward);
       const rows = statRows(reward);
       return (
-        <li class="item" data-reward-kind={reward.kind}>
-          {(image || pictured.includes(reward.kind)) && (
-            <figure class:list={["plate", { "plate-photo": image }]}>
-              {image ? <img src={image.src} alt={image.alt} loading="lazy" decoding="async" /> : <Icon name={itemIcon(reward)} />}
-              {image?.credit && (
-                <figcaption>
-                  Image:{" "}
-                  {image.sourceUrl ? (
-                    <a href={image.sourceUrl} rel="noopener" target="_blank">
-                      {image.credit}
-                    </a>
-                  ) : (
-                    image.credit
-                  )}
-                </figcaption>
-              )}
-            </figure>
-          )}
-          <div class="item-text">
-            <p class="item-kind">
-              <Icon name={itemIcon(reward)} />
-              <span>{classOf(reward) ?? prizeLabels[reward.kind]}</span>
-            </p>
-            <h3>{reward.name}</h3>
-            {reward.detail && <p class="item-detail">{reward.detail}</p>}
+        <li class="prize" data-reward-kind={reward.kind}>
+          <span class:list={["prize-shot", { "prize-shot-photo": image }]}>
+            {image ? <img src={image.src} alt={image.alt} loading="lazy" decoding="async" /> : <Icon name={itemIcon(reward)} />}
+          </span>
+          <div class="prize-text">
+            <p class="prize-kind">{classOf(reward) ?? prizeLabels[reward.kind]}</p>
+            <h4>{reward.name}</h4>
+            {reward.detail && <p class="prize-detail">{reward.detail}</p>}
             {rows.length > 0 ? (
               <dl class="stats">
                 {rows.map((row) => (
@@ -59,7 +41,19 @@ const pictured: RewardKind[] = ["weapon", "vehicle"];
                 ))}
               </dl>
             ) : (
-              statKinds.includes(reward.kind) && !classOf(reward) && <p class="stats-none">Stats not published yet</p>
+              statKinds.includes(reward.kind) && !classOf(reward) && <p class="prize-detail">Stats not published yet</p>
+            )}
+            {image?.credit && (
+              <p class="credit">
+                Image:{" "}
+                {image.sourceUrl ? (
+                  <a href={image.sourceUrl} rel="noopener" target="_blank">
+                    {image.credit}
+                  </a>
+                ) : (
+                  image.credit
+                )}
+              </p>
             )}
           </div>
         </li>

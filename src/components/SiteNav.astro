@@ -1,75 +1,101 @@
 ---
 import Icon from "./Icon.astro";
 import Lettering from "./Lettering.astro";
-import { chapterOptions, siteTitle, type Section } from "../data/catalog";
-import type { IconName } from "../data/icons";
-import { finishedChapter, startChapter, storyChapters } from "../scripts/guide";
+import { chapterOptions, regionPath, regions, siteTitle, tallyCounts, type Section } from "../data/catalog";
+import { categories } from "../data/items";
+import { regionPicture } from "../data/regions";
+import { tallyList } from "../scripts/guide";
 
 type Props = { section: Section };
 
 const { section } = Astro.props;
 const here = Astro.url.pathname.replace(/\/+$/, "");
-const tabs = [
-  { id: "home", href: "/", label: "Home", icon: "home" },
-  { id: "regions", href: "/regions/", label: "Regions", icon: "pin" },
-  { id: "items", href: "/items/", label: "What you can get", icon: "star" },
-] satisfies { id: Section; href: string; label: string; icon: IconName }[];
-const current = (tab: (typeof tabs)[number]) => {
-  if (tab.id !== section) return undefined;
-  return here === tab.href.replace(/\/+$/, "") ? "page" : "true";
-};
+const current = (href: string) => (here === href.replace(/\/+$/, "") ? "page" : undefined);
 ---
 
-<header class="site-nav">
-  <a class="site-nav-brand" href="/">
-    <Lettering text={siteTitle} />
-  </a>
-  <nav class="site-nav-tabs" aria-label="Sections">
-    <ul>
-      {
-        tabs.map((tab) => (
-          <li>
-            <a class="site-nav-tab" href={tab.href} aria-current={current(tab)}>
-              <span class="site-nav-tab-icon">
-                <Icon name={tab.icon} />
-              </span>
-              <span>{tab.label}</span>
-            </a>
-          </li>
-        ))
-      }
-    </ul>
-  </nav>
-  <div class="site-nav-chapter">
-    <div class="site-nav-steps" role="group" aria-label="The chapter you have reached">
-      <span class="site-nav-steps-label" aria-hidden="true">
-        <Icon name="chapter" />
-        <span>Chapter</span>
-      </span>
-      {
-        storyChapters.map((chapter) => (
-          <button
-            type="button"
-            class="site-nav-step"
-            data-chapter-set={chapter}
-            aria-pressed={chapter === startChapter ? "true" : "false"}
-          >
-            <span class="sr-only">Chapter </span>
-            <span>{chapter}</span>
-          </button>
-        ))
-      }
-      <button type="button" class="site-nav-step site-nav-step-end" data-chapter-set={finishedChapter} aria-pressed="false">
-        <span aria-hidden="true">End</span>
-        <span class="sr-only">Story finished</span>
-      </button>
-    </div>
-    <label class="site-nav-pick">
+<header class="top">
+  {
+    section !== "home" && (
+      <a class="top-pill top-brand" href="/">
+        <Lettering text={siteTitle} />
+      </a>
+    )
+  }
+  <div class="top-tools">
+    <button type="button" class="top-pill" popovertarget="browse">
+      <Icon name="grid" />
+      <span>Browse</span>
+    </button>
+    <label class="top-pill top-chapter">
       <Icon name="chapter" />
       <span class="sr-only">The chapter you have reached</span>
       <select data-chapter-select>
         {chapterOptions.map((option) => <option value={option.value}>{option.label}</option>)}
       </select>
+      <Icon name="chevron" class="top-chapter-arrow" />
     </label>
+  </div>
+  <div class="browse" id="browse" popover>
+    <button type="button" class="round browse-close" popovertarget="browse" popovertargetaction="hide">
+      <Icon name="close" />
+      <span class="sr-only">Close</span>
+    </button>
+    <nav class="browse-part" aria-labelledby="browse-regions">
+      <h2 id="browse-regions">Go to a region</h2>
+      <ul class="jumps">
+        {
+          regions.map(({ guide, items }) => (
+            <li>
+              <a
+                class="jump"
+                href={regionPath(guide.slug)}
+                aria-current={current(regionPath(guide.slug))}
+                data-tally={tallyList(items)}
+              >
+                <span class="jump-photo">
+                  <img src={regionPicture(guide).src} alt="" loading="lazy" decoding="async" />
+                  <span class="jump-count">
+                    <Icon name="lock" />
+                    <span data-tally-open>{tallyCounts(items).open}</span>
+                  </span>
+                </span>
+                <span class="jump-name">{guide.name}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+    <nav class="browse-part" aria-labelledby="browse-items">
+      <h2 id="browse-items">Or pick what you want</h2>
+      <ul class="jumps jumps-items">
+        {
+          categories.map((category) => (
+            <li>
+              <a
+                class="jump"
+                href={category.path}
+                aria-current={current(category.path)}
+                data-tally={tallyList(category.items)}
+                data-reward-kind={category.kind}
+              >
+                <span class:list={["jump-photo", { "jump-photo-icon": !category.cover }]}>
+                  {category.cover ? (
+                    <img src={category.cover.src} alt="" loading="lazy" decoding="async" />
+                  ) : (
+                    <Icon name={category.icon} />
+                  )}
+                  <span class="jump-count">
+                    <Icon name="lock" />
+                    <span data-tally-open>{tallyCounts(category.items).open}</span>
+                  </span>
+                </span>
+                <span class="jump-name">{category.title}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
   </div>
 </header>
